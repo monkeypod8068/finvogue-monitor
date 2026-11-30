@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-01 08:07",
+ "edition": "朝版",
+ "us_date": "2026-11-30",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）を継続。VIXが22を下回り、S&P500は200日線まであと約0.2%。期間構造は0.970で好転の分かれ目ちょうど。",
+ "summary": [
+  "段階1（注意）が続く。米株は月末に反発、VIXは22を下回った。",
+  "次の分かれ目はVIX期間構造。0.97未満で好転、1.0超えで悪化。",
+  "VIX/VIX3Mは0.970。S&P500の200日線まであと約0.2%。"
+ ],
+ "analysis_html": "<p>米国の指標は11/30の終値です。最も格付けの低い社債（CCC格）の利回り差は11/27時点の値です。</p><p>判定は<b>段階1（注意）</b>のままです。11/30の米国株は月末にAI・ハイテク株が買い戻され、S&amp;P500が+0.65%、ナスダック総合が+1.45%。それでもS&amp;P500とナスダックは2008年以来の弱い11月となりました。VIXは21.96まで下がり、ストレス判定「VIXが22以上」が消灯しました。</p><p>好転側では、S&amp;P500が200日線まであと約0.2%、VIX期間構造（VIX/VIX3M）は0.970と、底打ちサイン「期間構造の逆転が解消」の基準（0.97未満）にほぼ並んでいます。一方、信用指標（HYG/IEF）は60日安値まであと約0.6%と近いままで、CCC格の利回り差も1,400bp台と高止まりしています。回復サインはまだ1つも点いていません。</p><h3>見ているポイント</h3><ul><li>VIX/VIX3Mが0.97を下回れば底打ちサイン3つがそろう。1.0を超えると逆転に戻る。</li><li>S&amp;P500が200日線を回復できるか。</li><li>今夜はISM製造業景況指数と求人件数。半導体大手CEOの議会訪問（火・木）、雇用統計（金）、FOMC（12/9）。日本では日銀総裁が12月の利上げに含みを持たせた。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "VIX期間構造（VIX/VIX3M）",
+   "distance": "0.970。0.97未満までほぼゼロ",
+   "meaning": "0.97未満で底打ちサイン点灯、1.0超え（あと約3%）で逆転",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.6%下",
+   "meaning": "割れて期間構造も1.0以上なら段階3の条件に近づく",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.2%上",
+   "meaning": "回復すれば段階3の条件が成り立ちにくくなる",
+   "dir": "good"
+  },
+  {
+   "label": "VIXと22",
+   "distance": "あと約0.2%上",
+   "meaning": "再び22以上でストレス判定が点灯",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約2%上",
+   "meaning": "回復すれば回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VVIXと底打ち基準（約117）",
+   "distance": "あと約16%上",
+   "meaning": "上回るとVVIXのピークアウトが消灯",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008（Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+  },
+  {
+   "title": "Stocks Rally Into Month-End November 30, 2026（Vista Partners）",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+  },
+  {
+   "title": "日経225先物テクニカルポイント（1日夜間取引終了時点）（株探）",
+   "url": "https://s.kabutan.jp/news/n202612010084/"
+  },
+  {
+   "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」（日本経済新聞）",
+   "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/"
+  }
+ ]
+}
