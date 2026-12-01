@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-02 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-01",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）を継続。半導体が反発しVIXは19台へ低下、底打ちサインは3つすべて点灯。米10年債利回りは5%台に再上昇。",
+ "summary": [
+  "段階1（注意）が続く。半導体が反発し、VIXは19台に低下。",
+  "底打ちサインは3つとも点灯。次は信用指標の50日線回復。",
+  "VIX期間構造は0.927。0.90未満で回復サインが点灯。"
+ ],
+ "analysis_html": "<p>米国の指標は12/1の終値、日経平均も12/1の終値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/1の米国株は3日続伸し、S&amp;P500は+0.8%で200日線を回復、半導体ETF（SMH）は+4.0%と大きく反発しました。NVIDIAの新製品発表や半導体株の買い戻しが支えです。VIXは19.26（-12%）まで下がり、VIX/VIX3Mは0.927と0.97を下回ったため、底打ちサイン「期間構造の逆転が解消」が点灯。底打ちサインは3つすべてが点灯しています。</p><p>一方で、米10年債利回りは求人件数（JOLTS）の上振れなどで約13bp上がって5%を超え、来週のFOMCでの利上げ観測が強まっています。信用指標（HYG/IEF）は200日線付近にとどまり、50日線まであと約1%。最も格付けの低い社債の利回り差も高止まりしたままで、回復サインはまだ1つも点いていません。</p><h3>見ているポイント</h3><ul><li>信用指標（HYG/IEF）が50日線を回復できるか。利回り上昇が続くと重しになりやすい。</li><li>VIX/VIX3Mが0.90を下回るか（あと約3%）。下回れば回復サインが点灯。</li><li>12/4の米雇用統計、12/8〜9のFOMC、日本は12/17〜18の日銀会合。NVIDIAのCEOは木曜に議会の公聴会に出席予定。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1%上",
+   "meaning": "回復すれば回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "0.927。あと約3%低下",
+   "meaning": "0.90未満で回復サイン点灯。0.97以上に戻ると警戒",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.3%下",
+   "meaning": "割れて期間構造も1.0以上なら段階3の条件がそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.6%下",
+   "meaning": "再び割れるとストレス判定が点灯",
+   "dir": "bad"
+  },
+  {
+   "label": "VIXと200日線",
+   "distance": "あと約2%下",
+   "meaning": "下回れば回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約7%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": false
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nvidia leads chip rebound as QQQ gains 1.8% and stocks rise for a third day（Unusual Whales）",
+   "url": "https://unusualwhales.com/news/stock-market-close-nvidia-chip-rebound-third-day-2026-12-01"
+  },
+  {
+   "title": "Stock Market Today Live, December 1, 2026（StockTitan）",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+  },
+  {
+   "title": "Treasury 10-Year Yield Spikes to 5.06% after Labor Market Data（Wolf Street）",
+   "url": "https://wolfstreet.com/2026/12/01/treasury-10-year-yield-spikes-to-5-06-after-labor-market-data-job-openings-jump-layoffs-discharges-plunge/"
+  },
+  {
+   "title": "Release Schedule December 2026（米労働統計局）",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "title": "日銀、12月利上げの公算大と示唆（IUX24）",
+   "url": "https://www.iux24.com/ja/news/bank-of-japan-governor-kazuo-ueda-signals-strong-possibility-of-december-rate-hike-20261130/"
+  }
+ ]
+}
