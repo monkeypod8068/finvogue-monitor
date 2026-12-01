@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-01 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-11-30",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）を継続。日経平均は4日続伸も売買代金は細る。今夜はVIX期間構造0.97とS&P500の200日線が分かれ目。",
+ "summary": [
+  "段階1（注意）が続く。東京は小幅高、米先物も小高い。",
+  "今夜の分かれ目はVIX期間構造。0.97未満で好転、1.0超えで悪化。",
+  "VIX/VIX3Mは0.970。S&P500の200日線まであと約0.2%。"
+ ],
+ "analysis_html": "<p>米国の指標とVIXは11/30の終値、日経平均と高配当株ETFは12/1の終値です。ドル円・株価指数先物・原油は取引中の暫定値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/1の日経平均は+0.47%の60,356円で4日続伸、TOPIXも+0.68%。一時は下げましたが、半導体部品の増産を発表したイビデンなどが買われました。ただし東証プライムの売買代金は約8.3兆円（時価総額比0.65%）と前日から減り、日経平均は200日線をあと約3%下回ったままです。</p><p>米国の先物はS&amp;P500が+0.3%、ナスダック100が+0.4%程度と小高い水準です。好転側では、VIX/VIX3Mが0.970と底打ちサイン「期間構造の逆転が解消」の基準（0.97未満）にほぼ並び、S&amp;P500は200日線まであと約0.2%。悪化側では、信用指標（HYG/IEF）が60日安値まであと約0.6%と近く、VIXは22まであと約0.2%です。</p><h3>今夜の見どころ</h3><ul><li>ISM製造業景況指数と求人件数（JOLTS）。週末の雇用統計に向けた労働市場の手がかり。</li><li>NVIDIAのCEOが米議員と非公開で会合。木曜には上院銀行委員会で証言予定で、半導体株の振れに注意。</li><li>FOMC（12/9）は利上げがほぼ織り込み済み。日本は日銀会合（12/18）での利上げが意識される。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "VIX期間構造（VIX/VIX3M）",
+   "distance": "0.970。0.97未満までほぼゼロ",
+   "meaning": "0.97未満で底打ちサイン点灯、1.0超え（あと約3%）で逆転",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.6%下",
+   "meaning": "割れて期間構造も1.0以上なら段階3の条件がそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.2%上",
+   "meaning": "回復すればストレス判定が1つ消灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIXと22",
+   "distance": "あと約0.2%上",
+   "meaning": "再び22以上でストレス判定が点灯",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約2%上",
+   "meaning": "回復すれば回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Japan's Nikkei rises following Wall Street tech gains; Ibiden surges（Business Recorder / Reuters）",
+   "url": "https://www.brecorder.com/news/40451534/japans-nikkei-rises-following-wall-street-tech-gains-ibiden-surges"
+  },
+  {
+   "title": "東証終値、285円高（新潟日報）",
+   "url": "https://www.niigata-nippo.co.jp/articles/-/953142"
+  },
+  {
+   "title": "Morning Bid: Santa rally coming to town?（Investing.com / Reuters）",
+   "url": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467"
+  },
+  {
+   "title": "Stock market next week: Outlook for Nov. 30-Dec. 4, 2026（CNBC）",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  }
+ ]
+}

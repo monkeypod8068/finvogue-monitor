@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01 08:07",
- "edition": "朝版",
+ "updated": "2026-12-01 19:36",
+ "edition": "夕方版",
  "us_date": "2026-11-30",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）を継続。VIXが22を下回り、S&P500は200日線まであと約0.2%。期間構造は0.970で好転の分かれ目ちょうど。",
+ "headline": "段階1（注意）を継続。日経平均は4日続伸も売買代金は細る。今夜はVIX期間構造0.97とS&P500の200日線が分かれ目。",
  "summary": [
-  "段階1（注意）が続く。米株は月末に反発、VIXは22を下回った。",
-  "次の分かれ目はVIX期間構造。0.97未満で好転、1.0超えで悪化。",
+  "段階1（注意）が続く。東京は小幅高、米先物も小高い。",
+  "今夜の分かれ目はVIX期間構造。0.97未満で好転、1.0超えで悪化。",
   "VIX/VIX3Mは0.970。S&P500の200日線まであと約0.2%。"
  ],
- "analysis_html": "<p>米国の指標は11/30の終値です。最も格付けの低い社債（CCC格）の利回り差は11/27時点の値です。</p><p>判定は<b>段階1（注意）</b>のままです。11/30の米国株は月末にAI・ハイテク株が買い戻され、S&amp;P500が+0.65%、ナスダック総合が+1.45%。それでもS&amp;P500とナスダックは2008年以来の弱い11月となりました。VIXは21.96まで下がり、ストレス判定「VIXが22以上」が消灯しました。</p><p>好転側では、S&amp;P500が200日線まであと約0.2%、VIX期間構造（VIX/VIX3M）は0.970と、底打ちサイン「期間構造の逆転が解消」の基準（0.97未満）にほぼ並んでいます。一方、信用指標（HYG/IEF）は60日安値まであと約0.6%と近いままで、CCC格の利回り差も1,400bp台と高止まりしています。回復サインはまだ1つも点いていません。</p><h3>見ているポイント</h3><ul><li>VIX/VIX3Mが0.97を下回れば底打ちサイン3つがそろう。1.0を超えると逆転に戻る。</li><li>S&amp;P500が200日線を回復できるか。</li><li>今夜はISM製造業景況指数と求人件数。半導体大手CEOの議会訪問（火・木）、雇用統計（金）、FOMC（12/9）。日本では日銀総裁が12月の利上げに含みを持たせた。</li></ul>",
+ "analysis_html": "<p>米国の指標とVIXは11/30の終値、日経平均と高配当株ETFは12/1の終値です。ドル円・株価指数先物・原油は取引中の暫定値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/1の日経平均は+0.47%の60,356円で4日続伸、TOPIXも+0.68%。一時は下げましたが、半導体部品の増産を発表したイビデンなどが買われました。ただし東証プライムの売買代金は約8.3兆円（時価総額比0.65%）と前日から減り、日経平均は200日線をあと約3%下回ったままです。</p><p>米国の先物はS&amp;P500が+0.3%、ナスダック100が+0.4%程度と小高い水準です。好転側では、VIX/VIX3Mが0.970と底打ちサイン「期間構造の逆転が解消」の基準（0.97未満）にほぼ並び、S&amp;P500は200日線まであと約0.2%。悪化側では、信用指標（HYG/IEF）が60日安値まであと約0.6%と近く、VIXは22まであと約0.2%です。</p><h3>今夜の見どころ</h3><ul><li>ISM製造業景況指数と求人件数（JOLTS）。週末の雇用統計に向けた労働市場の手がかり。</li><li>NVIDIAのCEOが米議員と非公開で会合。木曜には上院銀行委員会で証言予定で、半導体株の振れに注意。</li><li>FOMC（12/9）は利上げがほぼ織り込み済み。日本は日銀会合（12/18）での利上げが意識される。</li></ul>",
  "checkpoints": [
   {
    "label": "VIX期間構造（VIX/VIX3M）",
@@ -21,13 +21,13 @@
   {
    "label": "信用（HYG/IEF）と60日安値",
    "distance": "あと約0.6%下",
-   "meaning": "割れて期間構造も1.0以上なら段階3の条件に近づく",
+   "meaning": "割れて期間構造も1.0以上なら段階3の条件がそろう",
    "dir": "bad"
   },
   {
    "label": "S&P500と200日線",
    "distance": "あと約0.2%上",
-   "meaning": "回復すれば段階3の条件が成り立ちにくくなる",
+   "meaning": "回復すればストレス判定が1つ消灯",
    "dir": "good"
   },
   {
@@ -43,9 +43,9 @@
    "dir": "good"
   },
   {
-   "label": "VVIXと底打ち基準（約117）",
-   "distance": "あと約16%上",
-   "meaning": "上回るとVVIXのピークアウトが消灯",
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
    "dir": "bad"
   }
  ],
@@ -155,20 +155,20 @@
  ],
  "sources": [
   {
-   "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008（Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+   "title": "Japan's Nikkei rises following Wall Street tech gains; Ibiden surges（Business Recorder / Reuters）",
+   "url": "https://www.brecorder.com/news/40451534/japans-nikkei-rises-following-wall-street-tech-gains-ibiden-surges"
   },
   {
-   "title": "Stocks Rally Into Month-End November 30, 2026（Vista Partners）",
-   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+   "title": "東証終値、285円高（新潟日報）",
+   "url": "https://www.niigata-nippo.co.jp/articles/-/953142"
   },
   {
-   "title": "日経225先物テクニカルポイント（1日夜間取引終了時点）（株探）",
-   "url": "https://s.kabutan.jp/news/n202612010084/"
+   "title": "Morning Bid: Santa rally coming to town?（Investing.com / Reuters）",
+   "url": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467"
   },
   {
-   "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」（日本経済新聞）",
-   "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/"
+   "title": "Stock market next week: Outlook for Nov. 30-Dec. 4, 2026（CNBC）",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
   }
  ]
 }
