@@ -1,17 +1,35 @@
 {
- "updated": "2026-12-02 08:07",
- "edition": "朝版",
+ "updated": "2026-12-02 16:54",
+ "edition": "夕方版",
  "us_date": "2026-12-01",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）を継続。半導体が反発しVIXは19台へ低下、底打ちサインは3つすべて点灯。米10年債利回りは5%台に再上昇。",
+ "headline": "段階1（注意）が継続。日経平均は5日続伸も伸び悩み、米国はナスダック先物が約1%安で寄り付き前。",
  "summary": [
-  "段階1（注意）が続く。半導体が反発し、VIXは19台に低下。",
-  "底打ちサインは3つとも点灯。次は信用指標の50日線回復。",
-  "VIX期間構造は0.927。0.90未満で回復サインが点灯。"
+  "段階1（注意）が続く。底打ちサインは3つとも点灯したまま。",
+  "今夜の焦点は半導体の反落の大きさと、米10年債利回りの5%台。",
+  "VIX期間構造は0.927。0.97以上に戻ると底打ちサインが1つ消える。"
  ],
- "analysis_html": "<p>米国の指標は12/1の終値、日経平均も12/1の終値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/1の米国株は3日続伸し、S&amp;P500は+0.8%で200日線を回復、半導体ETF（SMH）は+4.0%と大きく反発しました。NVIDIAの新製品発表や半導体株の買い戻しが支えです。VIXは19.26（-12%）まで下がり、VIX/VIX3Mは0.927と0.97を下回ったため、底打ちサイン「期間構造の逆転が解消」が点灯。底打ちサインは3つすべてが点灯しています。</p><p>一方で、米10年債利回りは求人件数（JOLTS）の上振れなどで約13bp上がって5%を超え、来週のFOMCでの利上げ観測が強まっています。信用指標（HYG/IEF）は200日線付近にとどまり、50日線まであと約1%。最も格付けの低い社債の利回り差も高止まりしたままで、回復サインはまだ1つも点いていません。</p><h3>見ているポイント</h3><ul><li>信用指標（HYG/IEF）が50日線を回復できるか。利回り上昇が続くと重しになりやすい。</li><li>VIX/VIX3Mが0.90を下回るか（あと約3%）。下回れば回復サインが点灯。</li><li>12/4の米雇用統計、12/8〜9のFOMC、日本は12/17〜18の日銀会合。NVIDIAのCEOは木曜に議会の公聴会に出席予定。</li></ul>",
+ "analysis_html": "<p>米国の指標は12/1の終値、日経平均は12/2の終値、先物・ドル円・原油は取引中の暫定値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/2の日経平均は+276円の60,632円で5日続伸。前日の米半導体高を受けて一時61,000円台に乗せましたが、後場は伸び悩みました。プライムの売買代金は約8.7兆円で、時価総額比は0.68%と1%には届かず、投げ売りの兆候は見えません。200日線まではあと約3%です。</p><p>米国の寄り付き前は、ナスダック100先物が約1%安、S&amp;P500先物が約0.4%安。半導体のMarvellが決算後に先行きの弱さで下げ、原油高と米10年債利回り5%台が重しです。来週のFOMCでは利上げがほぼ織り込まれています。</p><p>段階が上がる条件（S&amp;P500や半導体ETFの60日安値割れ）までは距離があり、今夜1日で段階2に進む可能性は低い状況です。焦点は回復サインが点くか、底打ちサインが消えるかです。</p><h3>今夜の見どころ</h3><ul><li>VIX/VIX3Mが0.90未満なら回復サイン点灯、0.97以上なら底打ちサインが消灯。</li><li>VIXが200日線（約18.8）を下回るか。あと約2%。</li><li>信用（HYG/IEF）は50日線まであと約1%、60日安値まであと約1.3%。</li><li>ADP雇用統計、NVIDIA CEOの議会公聴会、金曜の米雇用統計。</li></ul>",
  "checkpoints": [
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97",
+   "distance": "0.927。あと約5%上昇",
+   "meaning": "0.97以上で底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.90",
+   "distance": "あと約3%低下",
+   "meaning": "0.90未満で回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIXと200日線",
+   "distance": "あと約2%下",
+   "meaning": "下回れば回復サインが点灯",
+   "dir": "good"
+  },
   {
    "label": "信用（HYG/IEF）と50日線",
    "distance": "あと約1%上",
@@ -19,28 +37,10 @@
    "dir": "good"
   },
   {
-   "label": "VIX期間構造（VIX/VIX3M）と0.90",
-   "distance": "0.927。あと約3%低下",
-   "meaning": "0.90未満で回復サイン点灯。0.97以上に戻ると警戒",
-   "dir": "good"
-  },
-  {
    "label": "信用（HYG/IEF）と60日安値",
    "distance": "あと約1.3%下",
-   "meaning": "割れて期間構造も1.0以上なら段階3の条件がそろう",
+   "meaning": "割れて期間構造も1.0以上なら段階3の条件に近づく",
    "dir": "bad"
-  },
-  {
-   "label": "S&P500と200日線",
-   "distance": "あと約0.6%下",
-   "meaning": "再び割れるとストレス判定が点灯",
-   "dir": "bad"
-  },
-  {
-   "label": "VIXと200日線",
-   "distance": "あと約2%下",
-   "meaning": "下回れば回復サインが点灯",
-   "dir": "good"
   },
   {
    "label": "S&P500と60日安値",
@@ -155,24 +155,20 @@
  ],
  "sources": [
   {
-   "title": "Nvidia leads chip rebound as QQQ gains 1.8% and stocks rise for a third day（Unusual Whales）",
-   "url": "https://unusualwhales.com/news/stock-market-close-nvidia-chip-rebound-third-day-2026-12-01"
+   "title": "日経平均は続伸、AI・半導体関連株に買いも後場伸び悩む（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261202/880209.html"
   },
   {
-   "title": "Stock Market Today Live, December 1, 2026（StockTitan）",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+   "title": "日経平均サマリー（2日）（OANDA証券）",
+   "url": "https://www.oanda.jp/lab-education/market_news/mn_1046874_202612021753/"
   },
   {
-   "title": "Treasury 10-Year Yield Spikes to 5.06% after Labor Market Data（Wolf Street）",
-   "url": "https://wolfstreet.com/2026/12/01/treasury-10-year-yield-spikes-to-5-06-after-labor-market-data-job-openings-jump-layoffs-discharges-plunge/"
+   "title": "Marvell's soft outlook and $95 oil put Nasdaq futures on the defensive（PreMarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
   },
   {
-   "title": "Release Schedule December 2026（米労働統計局）",
-   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "title": "日銀、12月利上げの公算大と示唆（IUX24）",
-   "url": "https://www.iux24.com/ja/news/bank-of-japan-governor-kazuo-ueda-signals-strong-possibility-of-december-rate-hike-20261130/"
+   "title": "Morning wrap: AI rally meets rising bond yields（XTB）",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-02-12-2026-warren-buffett-dies-at-96"
   }
  ]
 }
