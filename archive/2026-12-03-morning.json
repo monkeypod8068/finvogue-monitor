@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-03 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-02",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。VIXが200日線を下回り回復サインが1つ点灯、半導体は再び下落。",
+ "summary": [
+  "段階1（注意）が続く。VIXが下がり回復サインが1つ点灯した。",
+  "次の焦点は今夜のNVIDIA CEOの議会証言と、4日の米雇用統計。",
+  "VIX期間構造は0.908。0.90未満で回復サインがもう1つ点く。"
+ ],
+ "analysis_html": "<p>米国の指標は12/2の終値、日経平均は12/2の終値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/2の米国はダウが+0.63%と続伸した一方、S&amp;P500は-0.04%とほぼ横ばい、ナスダックは-0.45%。NVIDIAが約3%下げ、半導体ETFは-2.5%で高値から約29%下の水準です。資金は公益・ヘルスケアなど守りの業種に向かいました。米10年債利回りは約5.08%と9月以来の高さで、12/9のFOMCでは利上げが有力視されています。</p><p>一方で恐怖指数のVIXは18.4まで下がり、200日線を下回って回復サインが1つ点灯しました。底打ちサインは3つとも点灯を維持しています。信用面では、最も格付けの低い社債（CCC格）の利回り差が約1,350bpと高止まりしており、まだ縮小の動きは見えません。</p><p>段階が上がる条件（S&amp;P500や半導体ETFの60日安値割れ）までは距離があり、すぐに段階2へ進む状況ではありません。S&amp;P500は200日線まであと約0.5%と近く、ここを割るとストレス判定が1つ増えます。</p><h3>見ているポイント</h3><ul><li>VIX/VIX3Mが0.90未満なら回復サインがもう1つ点灯。あと約1%。</li><li>S&amp;P500が200日線（約7,362）を割るか。あと約0.5%。</li><li>信用（HYG/IEF）は50日線まであと約0.7%上、60日安値まであと約1.6%下。</li><li>日本時間4日0時からNVIDIAのCEOが米上院で輸出管理について証言。4日夜に米雇用統計、9日にFOMC。</li><li>きょうの東京は10年国債入札の結果と長期金利、円安水準（1ドル160円台）と介入への警戒。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.5%下",
+   "meaning": "割れるとストレス判定が1つ増える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "0.908。あと約1%低下",
+   "meaning": "0.90未満で回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.7%上",
+   "meaning": "回復すれば回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約7%上昇",
+   "meaning": "0.97以上で底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.6%下",
+   "meaning": "割れて期間構造も1.0以上なら段階3の条件に近づく",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約7%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": false
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide（Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+  },
+  {
+   "title": "S&P 500 Opens December With Gain, But AI Stocks Retreat as Fed Hike Looms（tl;dr daily news）",
+   "url": "https://tldrdailynews.com/news/business/markets/sandp-500-opens-december-with-gain-but-ai-stocks-retreat-as-fed-hike-looms-oc3jmkxdnk"
+  },
+  {
+   "title": "本日の東京株式市場見通し（メディアIR）",
+   "url": "https://www.media-ir.com/news/?p=190246"
+  },
+  {
+   "title": "日経平均 大引け 5日続伸、後場は伸び悩む（株探ニュース／Yahoo!ファイナンス）",
+   "url": "https://finance.yahoo.co.jp/news/detail/da2a37abb3b61ae495051b54aa0111fee1e803bc"
+  },
+  {
+   "title": "日経平均、エヌビディアCEO公聴会次第で5万5000円割れも（BigGo ファイナンス）",
+   "url": "https://finance.biggo.jp/news/c3147af0-4bef-4536-bcd1-723821005082"
+  }
+ ]
+}
