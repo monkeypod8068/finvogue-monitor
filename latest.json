@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03 08:07",
- "edition": "朝版",
+ "updated": "2026-12-03 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-02",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）が継続。VIXが200日線を下回り回復サインが1つ点灯、半導体は再び下落。",
+ "headline": "段階1（注意）が継続。東京は半導体主導で日経平均が6日続伸も、米先物は軟調でNVIDIA CEO証言待ち。",
  "summary": [
-  "段階1（注意）が続く。VIXが下がり回復サインが1つ点灯した。",
-  "次の焦点は今夜のNVIDIA CEOの議会証言と、4日の米雇用統計。",
-  "VIX期間構造は0.908。0.90未満で回復サインがもう1つ点く。"
+  "段階1（注意）が続く。底打ちサインは3つとも点灯したまま。",
+  "今夜はNVIDIA CEOの上院証言と米ISM非製造業。半導体の反応が分かれ目。",
+  "VIX期間構造は0.908。0.90未満で回復、0.97以上で底打ちサインが消える。"
  ],
- "analysis_html": "<p>米国の指標は12/2の終値、日経平均は12/2の終値です。</p><p>判定は<b>段階1（注意）</b>のままです。12/2の米国はダウが+0.63%と続伸した一方、S&amp;P500は-0.04%とほぼ横ばい、ナスダックは-0.45%。NVIDIAが約3%下げ、半導体ETFは-2.5%で高値から約29%下の水準です。資金は公益・ヘルスケアなど守りの業種に向かいました。米10年債利回りは約5.08%と9月以来の高さで、12/9のFOMCでは利上げが有力視されています。</p><p>一方で恐怖指数のVIXは18.4まで下がり、200日線を下回って回復サインが1つ点灯しました。底打ちサインは3つとも点灯を維持しています。信用面では、最も格付けの低い社債（CCC格）の利回り差が約1,350bpと高止まりしており、まだ縮小の動きは見えません。</p><p>段階が上がる条件（S&amp;P500や半導体ETFの60日安値割れ）までは距離があり、すぐに段階2へ進む状況ではありません。S&amp;P500は200日線まであと約0.5%と近く、ここを割るとストレス判定が1つ増えます。</p><h3>見ているポイント</h3><ul><li>VIX/VIX3Mが0.90未満なら回復サインがもう1つ点灯。あと約1%。</li><li>S&amp;P500が200日線（約7,362）を割るか。あと約0.5%。</li><li>信用（HYG/IEF）は50日線まであと約0.7%上、60日安値まであと約1.6%下。</li><li>日本時間4日0時からNVIDIAのCEOが米上院で輸出管理について証言。4日夜に米雇用統計、9日にFOMC。</li><li>きょうの東京は10年国債入札の結果と長期金利、円安水準（1ドル160円台）と介入への警戒。</li></ul>",
+ "analysis_html": "<p>米国は前日終値ベースで段階1（注意）が継続。半導体ETFは200日線を約14%下回り、高値から約29%下落したまま。一方、底打ちサイン3つはすべて点灯を保ち、VIXは18台と200日線をわずかに下回っている。</p><p>東京では日経平均が977円高の6万1609円と6日続伸。アドバンテスト、ソフトバンクG、東京エレクトロンなどAI・半導体関連が押し上げた。ただしプライムの売買代金は約8.7兆円で、時価総額比は約0.66%と天底シグナルの1%には届かず、日経平均も200日線をまだ約1.4%下回る。</p><p>米国の寄り付き前は、S&amp;P500先物が約0.5%安、ナスダック100先物が約0.4%安（暫定値）。10年債利回りは5%台で高止まりし、12月の利上げ観測が重しになっている。</p><h3>今夜の見どころ</h3><ul><li><b>NVIDIA CEOの上院証言</b>（日本時間4日0時）：半導体の輸出・転売をめぐる質疑。半導体ETFの下げが続くかどうか。</li><li><b>新規失業保険申請・ISM非製造業</b>：利上げ観測と長期金利への影響。</li><li><b>S&amp;P500と200日線</b>：あと約0.5%下で割れ、ストレス判定が1つ増える。</li><li><b>VIX期間構造</b>：0.90未満で回復サインが点灯。0.97以上なら底打ちサインの一部が消える。</li></ul><p>※米国の指標は前日の終値、先物・ドル円・原油は取引中の暫定値です。</p>",
  "checkpoints": [
   {
    "label": "S&P500と200日線",
@@ -25,6 +25,12 @@
    "dir": "good"
   },
   {
+   "label": "VIXと200日線",
+   "distance": "あと約2.5%上",
+   "meaning": "上回ると回復サインが消え、ストレス判定が増える",
+   "dir": "bad"
+  },
+  {
    "label": "信用（HYG/IEF）と50日線",
    "distance": "あと約0.7%上",
    "meaning": "回復すれば回復サインが点灯",
@@ -34,12 +40,6 @@
    "label": "VIX期間構造と0.97",
    "distance": "あと約7%上昇",
    "meaning": "0.97以上で底打ちサイン「逆転の解消」が消える",
-   "dir": "bad"
-  },
-  {
-   "label": "信用（HYG/IEF）と60日安値",
-   "distance": "あと約1.6%下",
-   "meaning": "割れて期間構造も1.0以上なら段階3の条件に近づく",
    "dir": "bad"
   },
   {
@@ -155,24 +155,24 @@
  ],
  "sources": [
   {
-   "title": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide（Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+   "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に6日続伸（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261203/880430.html"
   },
   {
-   "title": "S&P 500 Opens December With Gain, But AI Stocks Retreat as Fed Hike Looms（tl;dr daily news）",
-   "url": "https://tldrdailynews.com/news/business/markets/sandp-500-opens-december-with-gain-but-ai-stocks-retreat-as-fed-hike-looms-oc3jmkxdnk"
+   "title": "日経平均 大引け｜6日続伸、グーグルDC計画でAI半導体株が高い（株探ニュース）",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612031049"
   },
   {
-   "title": "本日の東京株式市場見通し（メディアIR）",
-   "url": "https://www.media-ir.com/news/?p=190246"
+   "title": "Will Jensen Huang's Senate testimony tighten the screws on chip exports?（PreMarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/03/will-jensen-huangs-senate-testimony-tighten-the-screws-on-chip-exports/"
   },
   {
-   "title": "日経平均 大引け 5日続伸、後場は伸び悩む（株探ニュース／Yahoo!ファイナンス）",
-   "url": "https://finance.yahoo.co.jp/news/detail/da2a37abb3b61ae495051b54aa0111fee1e803bc"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of Nvidia CEO hearing（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
-   "title": "日経平均、エヌビディアCEO公聴会次第で5万5000円割れも（BigGo ファイナンス）",
-   "url": "https://finance.biggo.jp/news/c3147af0-4bef-4536-bcd1-723821005082"
+   "title": "Daily Market Outlook, December 3, 2026（Tickmill）",
+   "url": "https://www.tickmill.com/blog/daily-market-outlook-december-3-2026"
   }
  ]
 }
