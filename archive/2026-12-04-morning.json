@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-04 06:48",
+ "edition": "朝版",
+ "us_date": "2026-12-03",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。半導体ETFは3%反発、高ベータ株の反転で回復サインが1つ増えたが、今夜の米雇用統計待ち。",
+ "summary": [
+  "段階1（注意）が続く。回復サインは2つに増え、底打ちサインも3つ点灯。",
+  "今夜は米11月雇用統計、来週9日はFOMC。利上げ観測と長期金利が分かれ目。",
+  "VIX期間構造は0.909。0.90未満で回復サイン、0.97以上で底打ちサインが消える。"
+ ],
+ "analysis_html": "<p>米国3日の終値ベースで段階1（注意）が継続。S&amp;P500は+0.06%とほぼ横ばい、ダウは8日ぶりに反落した一方、半導体ETFは+3.0%と反発した。ただし半導体ETFは200日線をなお約11%下回り、高値からは約27%低い。</p><p>前回からの変化は、高ベータ株が低ボラ株に対して売られすぎから反転したことで、回復サインが2つに増えた。底打ちサイン3つも点灯を保つ。VIXは18.46で、200日線をわずかに下回る。一方、最も格付けの低い社債の利回り差は高止まりしており、信用面の回復はまだ確認できない。</p><p>材料面では、NVIDIAのCEOが議会で半導体の密輸・輸出をめぐり追及を受け、同社株は小幅安。AIが暗号技術を弱めるとの懸念で暗号資産が急落し、サイバーセキュリティ株が急伸した。10年債利回りは約5.07%と高く、来週9日のFOMCでの0.25%利上げがほぼ織り込まれている。</p><h3>見ているポイント</h3><ul><li><b>米11月雇用統計</b>（日本時間4日22:30）：利上げ観測と長期金利への影響。</li><li><b>S&amp;P500と200日線</b>：あと約0.5%下で割れ、ストレス判定が1つ増える。</li><li><b>VIX期間構造</b>：0.90未満で回復サインが点灯。0.97以上なら底打ちサインの一部が消える。</li><li><b>信用（HYG/IEF）と50日線</b>：あと約0.7%上で回復サイン。</li></ul><p>※SKEWは基準日が1日古い値です。</p>",
+ "checkpoints": [
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.5%下",
+   "meaning": "割れるとストレス判定が1つ増える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "0.909。あと約1%低下",
+   "meaning": "0.90未満で回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIXと200日線",
+   "distance": "あと約2%上",
+   "meaning": "上回ると回復サインが1つ消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.7%上",
+   "meaning": "回復すれば回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約7%上昇",
+   "meaning": "0.97以上で底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約7%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": false
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips（Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  },
+  {
+   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood（Reuters／Euronext）",
+   "url": "https://live.euronext.com/en/financial-news/stocks-sixth-day-nvidia-and-fed-concerns-temper-mood"
+  },
+  {
+   "title": "本日の東京株式市場見通し：日経平均6万2000円を探る展開か（Media-IR）",
+   "url": "https://www.media-ir.com/news/?p=190363"
+  }
+ ]
+}
