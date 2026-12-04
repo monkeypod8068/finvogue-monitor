@@ -1,21 +1,27 @@
 {
- "updated": "2026-12-04 06:48",
- "edition": "朝版",
+ "updated": "2026-12-04 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-03",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）が継続。半導体ETFは3%反発、高ベータ株の反転で回復サインが1つ増えたが、今夜の米雇用統計待ち。",
+ "headline": "段階1（注意）が継続。OpenAIの売上未達報道で日経平均は2.7%安、米ナスダック先物も約2%安で、今夜は雇用統計が重なる。",
  "summary": [
-  "段階1（注意）が続く。回復サインは2つに増え、底打ちサインも3つ点灯。",
-  "今夜は米11月雇用統計、来週9日はFOMC。利上げ観測と長期金利が分かれ目。",
-  "VIX期間構造は0.909。0.90未満で回復サイン、0.97以上で底打ちサインが消える。"
+  "段階1（注意）が続く。AI関連株に売りが戻り、日経平均は60,000円を下回った。",
+  "今夜はS&P500が200日線を守れるかと、22:30発表の米雇用統計が焦点。",
+  "VIXは18.46。200日線18.8を超えると回復サインが消え、22以上は警戒。"
  ],
- "analysis_html": "<p>米国3日の終値ベースで段階1（注意）が継続。S&amp;P500は+0.06%とほぼ横ばい、ダウは8日ぶりに反落した一方、半導体ETFは+3.0%と反発した。ただし半導体ETFは200日線をなお約11%下回り、高値からは約27%低い。</p><p>前回からの変化は、高ベータ株が低ボラ株に対して売られすぎから反転したことで、回復サインが2つに増えた。底打ちサイン3つも点灯を保つ。VIXは18.46で、200日線をわずかに下回る。一方、最も格付けの低い社債の利回り差は高止まりしており、信用面の回復はまだ確認できない。</p><p>材料面では、フィラデルフィア半導体株指数が+3.9%と上昇し、押し目買いでAI関連への買いが戻った。一方、NVIDIAのCEOは議会で半導体の密輸・輸出をめぐり追及を受け、同社株は小幅安。AIが暗号技術を弱めるとの懸念で暗号資産が急落し、サイバーセキュリティ株が急伸した。10年債利回りは約5.07%と高く、来週9日のFOMCでの0.25%利上げがほぼ織り込まれている。</p><h3>見ているポイント</h3><ul><li><b>米11月雇用統計</b>（日本時間4日22:30）：利上げ観測と長期金利への影響。</li><li><b>日銀会合</b>（12月17〜18日）：0.25%の利上げ予想が多く、円相場と日本株への影響。</li><li><b>S&amp;P500と200日線</b>：あと約0.5%下で割れ、ストレス判定が1つ増える。</li><li><b>VIX期間構造</b>：0.90未満で回復サインが点灯。0.97以上なら底打ちサインの一部が消える。</li><li><b>信用（HYG/IEF）と50日線</b>：あと約0.7%上で回復サイン。</li></ul><p>大阪取引所の日経平均先物は夜間取引で6万1800円（50円高）。</p><p>※SKEWは基準日が1日古い値です。</p>",
+ "analysis_html": "<p>判定は米国3日の終値ベースで段階1（注意）のまま。底打ちサイン3つと回復サイン2つは点灯を保つ。ただし米国の指標は前日の終値で、先物・ドル円・原油は取引中の暫定値です。</p><p>東京では、生成AI大手OpenAIの売上が社内目標を約2割下回ったとの報道を受け、日経平均は1,665円安（−2.70%）の59,944円と7営業日ぶりに反落し、節目の60,000円を下回った。TOPIXは−1.73%。半導体関連とAI投資の関連株が大きく下げ、東証プライムの売買代金は時価総額の約0.85%に増えたが、底の目安の1%には届いていない。高配当株ETFの下げは−1.3%にとどまり、日経平均に対して守りが優位だった。</p><p>米国の寄り付き前は、S&amp;P500先物が約0.8%安、ナスダック100先物が約1.8%安（暫定）。先物の水準ではS&amp;P500は200日線をわずかに下回っている。</p><h3>今夜の見どころ</h3><ul><li><b>米11月雇用統計</b>（日本時間22:30）：雇用者数の予想は約9万人増、失業率4.1%。来週8〜9日のFOMCでの利上げ観測と長期金利に影響。</li><li><b>S&amp;P500と200日線</b>：あと約0.6%下で割れ、ストレス判定が1つ増える。</li><li><b>VIXと200日線</b>：あと約2%上で回復サインが1つ消え、ストレス判定が1つ増える。22以上はさらに警戒。</li><li><b>VIX期間構造</b>：0.909。0.97以上で底打ちサインの一部が消え、1.0以上は逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1.6%。割れると暴落型の条件の1つがそろう。</li></ul><p>S&amp;P500の60日安値まではあと約7%ある。</p>",
  "checkpoints": [
   {
    "label": "S&P500と200日線",
-   "distance": "あと約0.5%下",
+   "distance": "あと約0.6%下（先物は割れた水準）",
    "meaning": "割れるとストレス判定が1つ増える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIXと200日線",
+   "distance": "あと約2%上",
+   "meaning": "上回ると回復サインが消え、ストレスが1つ増える",
    "dir": "bad"
   },
   {
@@ -25,21 +31,15 @@
    "dir": "good"
   },
   {
-   "label": "VIXと200日線",
-   "distance": "あと約2%上",
-   "meaning": "上回ると回復サインが1つ消える",
+   "label": "VIX期間構造と0.97 / 1.0",
+   "distance": "あと約7% / 約10%上昇",
+   "meaning": "0.97以上で底打ちサインが1つ消え、1.0以上で逆転",
    "dir": "bad"
   },
   {
-   "label": "信用（HYG/IEF）と50日線",
-   "distance": "あと約0.7%上",
-   "meaning": "回復すれば回復サインが点灯",
-   "dir": "good"
-  },
-  {
-   "label": "VIX期間構造と0.97",
-   "distance": "あと約7%上昇",
-   "meaning": "0.97以上で底打ちサイン「逆転の解消」が消える",
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.6%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
    "dir": "bad"
   },
   {
@@ -155,28 +155,16 @@
  ],
  "sources": [
   {
-   "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips（Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+   "title": "日経平均1,665円安、オープンAI報道でAI・半導体株に売り（OANDA証券、記事名の要約）",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/"
   },
   {
-   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus（Yahoo Finance）",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   "title": "【株式市場】大引け、日経平均は1665円安と7日ぶり大幅反落（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=190415"
   },
   {
-   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood（Reuters／Euronext）",
-   "url": "https://live.euronext.com/en/financial-news/stocks-sixth-day-nvidia-and-fed-concerns-temper-mood"
-  },
-  {
-   "title": "本日の東京株式市場見通し：日経平均6万2000円を探る展開か（Media-IR）",
-   "url": "https://www.media-ir.com/news/?p=190363"
-  },
-  {
-   "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap（Bloomberg／swissinfo）",
-   "url": "https://www.swissinfo.ch/eng/asian-stocks-to-track-us-chip-rally,-bitcoin-sinks:-markets-wrap/92485213"
-  },
-  {
-   "title": "2026年12月金融政策決定会合の注目点（国際通貨研究所）",
-   "url": "https://www.iima.or.jp/docs/column/2026/ei2026.40.pdf"
+   "title": "OpenAI revenue miss pulls Nasdaq futures -2.6%, jobs report due Dec 4（PreMarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/04/openai-revenue-miss-drags-nasdaq-futures-down-2-6-while-jobs-data-looms/"
   }
  ]
 }

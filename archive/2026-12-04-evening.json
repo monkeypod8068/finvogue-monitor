@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-04 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-03",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。OpenAIの売上未達報道で日経平均は2.7%安、米ナスダック先物も約2%安で、今夜は雇用統計が重なる。",
+ "summary": [
+  "段階1（注意）が続く。AI関連株に売りが戻り、日経平均は60,000円を下回った。",
+  "今夜はS&P500が200日線を守れるかと、22:30発表の米雇用統計が焦点。",
+  "VIXは18.46。200日線18.8を超えると回復サインが消え、22以上は警戒。"
+ ],
+ "analysis_html": "<p>判定は米国3日の終値ベースで段階1（注意）のまま。底打ちサイン3つと回復サイン2つは点灯を保つ。ただし米国の指標は前日の終値で、先物・ドル円・原油は取引中の暫定値です。</p><p>東京では、生成AI大手OpenAIの売上が社内目標を約2割下回ったとの報道を受け、日経平均は1,665円安（−2.70%）の59,944円と7営業日ぶりに反落し、節目の60,000円を下回った。TOPIXは−1.73%。半導体関連とAI投資の関連株が大きく下げ、東証プライムの売買代金は時価総額の約0.85%に増えたが、底の目安の1%には届いていない。高配当株ETFの下げは−1.3%にとどまり、日経平均に対して守りが優位だった。</p><p>米国の寄り付き前は、S&amp;P500先物が約0.8%安、ナスダック100先物が約1.8%安（暫定）。先物の水準ではS&amp;P500は200日線をわずかに下回っている。</p><h3>今夜の見どころ</h3><ul><li><b>米11月雇用統計</b>（日本時間22:30）：雇用者数の予想は約9万人増、失業率4.1%。来週8〜9日のFOMCでの利上げ観測と長期金利に影響。</li><li><b>S&amp;P500と200日線</b>：あと約0.6%下で割れ、ストレス判定が1つ増える。</li><li><b>VIXと200日線</b>：あと約2%上で回復サインが1つ消え、ストレス判定が1つ増える。22以上はさらに警戒。</li><li><b>VIX期間構造</b>：0.909。0.97以上で底打ちサインの一部が消え、1.0以上は逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1.6%。割れると暴落型の条件の1つがそろう。</li></ul><p>S&amp;P500の60日安値まではあと約7%ある。</p>",
+ "checkpoints": [
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.6%下（先物は割れた水準）",
+   "meaning": "割れるとストレス判定が1つ増える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIXと200日線",
+   "distance": "あと約2%上",
+   "meaning": "上回ると回復サインが消え、ストレスが1つ増える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "0.909。あと約1%低下",
+   "meaning": "0.90未満で回復サインが点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造と0.97 / 1.0",
+   "distance": "あと約7% / 約10%上昇",
+   "meaning": "0.97以上で底打ちサインが1つ消え、1.0以上で逆転",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.6%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約7%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": false
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経平均1,665円安、オープンAI報道でAI・半導体株に売り（OANDA証券、記事名の要約）",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/"
+  },
+  {
+   "title": "【株式市場】大引け、日経平均は1665円安と7日ぶり大幅反落（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=190415"
+  },
+  {
+   "title": "OpenAI revenue miss pulls Nasdaq futures -2.6%, jobs report due Dec 4（PreMarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/04/openai-revenue-miss-drags-nasdaq-futures-down-2-6-while-jobs-data-looms/"
+  }
+ ]
+}
