@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-05 07:37",
+ "edition": "朝版",
+ "us_date": "2026-12-04",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。AI株の急落でS&P500が200日線を割り、VIXは21.67へ。底打ちサイン3つは点灯を保つ。",
+ "summary": [
+  "段階1（注意）が続く。AI株安でS&P500が200日線を割り、VIXは21.7に上昇。",
+  "次の分かれ目はVIX22と、期間構造（VIX/VIX3M）の0.97。",
+  "VIX/VIX3Mは0.961。0.97以上で底打ちサインが1つ消え、1.0で逆転。"
+ ],
+ "analysis_html": "<p>米国4日の終値で判定は段階1（注意）のまま。新たにS&amp;P500の200日線割れとVIXの200日線超えが加わり、回復サインの「VIXが200日線を下回る」は消えた。一方、底打ちサイン3つは点灯を保っている。</p><p>4日はS&amp;P500が−1.47%、半導体ETFが−6.05%。エヌビディアの四半期報告書の提出が遅れるとの報道や、OpenAIの売上が社内目標に届いていないとの報道でAI関連株が大きく売られた。11月の米雇用者数は6,000人減と予想（約9万人増）を下回り、米10年債利回りは5.02%に低下した。景気に左右されにくい業種は上昇し、高配当株ETFや低ボラ株ETFはプラス。売りは時価総額の大きいAI関連に集中した。</p><p>信用面では、HYG/IEFは60日安値まであと約1%。最も格付けの低い社債（CCC格）の利回り差は約1,350bpと高止まりし、縮小の兆しはまだない。</p><h3>見ているポイント</h3><ul><li><b>VIXと22</b>：あと約1.5%上。22以上で警戒が強まり、60日安値割れと重なると段階2（調整拡大）。</li><li><b>VIX期間構造</b>：0.961。あと約1%上の0.97で底打ちサインが1つ消え、1.0以上は逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1%。割れると暴落型の条件の1つがそろう。</li><li><b>S&amp;P500</b>：200日線まで約1%上、60日安値まで約6%下。</li><li><b>来週の予定</b>：米FOMC（結果は日本時間10日。0.25%の利上げがほぼ織り込み済み）、米11月CPI、ブロードコム決算、11日はメジャーSQ。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "VIXと22",
+   "distance": "あと約1.5%上",
+   "meaning": "22以上で警戒強まる。60日安値割れと重なると段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97 / 1.0",
+   "distance": "あと約1% / 約4%上",
+   "meaning": "0.97以上で底打ちサインが1つ消え、1.0以上で逆転",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約1%上",
+   "meaning": "上回るとストレス判定が1つ減る",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFと60日安値",
+   "distance": "あと約11%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wall Street sinks as Nvidia fuels fresh AI jitters（Reuters／The Spokesman-Review）",
+   "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+  },
+  {
+   "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens（AP／The Business Journal）",
+   "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+  },
+  {
+   "title": "Nvidia leads AI sell-off as QQQ falls 2.6% on filing delay report（Unusual Whales）",
+   "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+  },
+  {
+   "title": "来週の日経平均見通し（12/7～12/11）（外為どっとコム マネ育チャンネル）",
+   "url": "https://www.gaitame.com/media/entry/2026/12/04/172827"
+  }
+ ]
+}
