@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-07 19:37",
+ "edition": "夕方版",
+ "us_date": "2026-12-04",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。東京は半導体株安で日経平均が60,000円を下回ったまま続落。米国はFOMC・CPIの週に入る。",
+ "summary": [
+  "段階1（注意）が続く。日経平均は半導体安で続落し5万9623円。",
+  "今夜はVIXの22と、期間構造（VIX/VIX3M）の0.97が分かれ目。",
+  "VIXは21.7、期間構造は0.961。信用（HYG/IEF）は60日安値まで約1%。"
+ ],
+ "analysis_html": "<p>判定は段階1（注意）のまま。米国は先週末4日の終値で、S&amp;P500と半導体ETFが200日線を下回り、VIXは21.67。底打ちサイン3つは点灯を保ち、回復サインは1つ。</p><p>7日の東京は、日経平均が一時790円高まで上げたものの、AI関連の収益性への警戒から東京エレクトロンやアドバンテストなど半導体株が売られ、321円安の5万9623円と続落。TOPIXも0.60%安。プライムの値下がり銘柄は約57%、売買代金は約8.0兆円と先週末より減り、時価総額比は0.63%で底を示す1%には遠い。大型の自社株買いを発表したキオクシアは急伸。日経高配当株50 ETFは小幅高で、日本でも守りの銘柄が相対的に強い。</p><p>米国の株価指数先物は日本時間夕方でほぼ横ばい（S&amp;P500先物は±0%、ナスダック100先物は−0.3%）。今夜は大きな指標や決算が少なく、焦点は9日のFOMC（結果は日本時間10日未明）、10日の11月CPI、9日引け後のブロードコム決算と、エヌビディアの四半期報告書の提出（期限9日）に移る。</p><h3>今夜の見どころ</h3><ul><li><b>VIXと22</b>：あと約1.5%上。22以上で警戒が強まり、60日安値割れと重なると段階2。</li><li><b>VIX期間構造</b>：0.961。あと約1%上の0.97で底打ちサインが1つ消え、1.0以上で逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1%。割れると暴落型の条件の1つがそろう。</li><li><b>S&amp;P500</b>：200日線まで約1%上、60日安値まで約6%下。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "VIXと22",
+   "distance": "あと約1.5%上",
+   "meaning": "22以上で警戒強まる。60日安値割れと重なると段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97 / 1.0",
+   "distance": "あと約1% / 約4%上",
+   "meaning": "0.97以上で底打ちサインが1つ消え、1.0以上で逆転",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約1%上",
+   "meaning": "上回るとストレス判定が1つ減る",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1%上",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%下",
+   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経平均は続落、キオクシア急伸もAI・半導体株安が重し（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261207/880948.html"
+  },
+  {
+   "title": "【株式市場】大引け、日経平均は３２１円安と続落…（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=190640"
+  },
+  {
+   "title": "Stock Market Week Ahead (Dec 7-11)（Regards of Wall Street）",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+  },
+  {
+   "title": "Week In Perspective: Gains Through Thursday, Gone By Friday（TCM Wealth Advisors）",
+   "url": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-gains-through-thursday-gone-by-friday-ai-jitters-hit-ahead-of-fed-week-07-december-26"
+  },
+  {
+   "title": "来週の日経平均見通し（12/7～12/11）（外為どっとコム）",
+   "url": "https://www.gaitame.com/media/entry/2026/12/04/172827"
+  }
+ ]
+}

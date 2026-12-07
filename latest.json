@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05 07:37",
- "edition": "朝版",
+ "updated": "2026-12-07 19:37",
+ "edition": "夕方版",
  "us_date": "2026-12-04",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）が継続。AI株の急落でS&P500が200日線を割り、VIXは21.67へ。底打ちサイン3つは点灯を保つ。",
+ "headline": "段階1（注意）が継続。東京は半導体株安で日経平均が60,000円を下回ったまま続落。米国はFOMC・CPIの週に入る。",
  "summary": [
-  "段階1（注意）が続く。AI株安でS&P500が200日線を割り、VIXは21.7に上昇。",
-  "次の分かれ目はVIX22と、期間構造（VIX/VIX3M）の0.97。",
-  "VIX/VIX3Mは0.961。0.97以上で底打ちサインが1つ消え、1.0で逆転。"
+  "段階1（注意）が続く。日経平均は半導体安で続落し5万9623円。",
+  "今夜はVIXの22と、期間構造（VIX/VIX3M）の0.97が分かれ目。",
+  "VIXは21.7、期間構造は0.961。信用（HYG/IEF）は60日安値まで約1%。"
  ],
- "analysis_html": "<p>米国4日の終値で判定は段階1（注意）のまま。新たにS&amp;P500の200日線割れとVIXの200日線超えが加わり、回復サインの「VIXが200日線を下回る」は消えた。一方、底打ちサイン3つは点灯を保っている。</p><p>4日はS&amp;P500が−1.47%、半導体ETFが−6.05%。エヌビディアの四半期報告書の提出が遅れるとの報道や、OpenAIの売上が社内目標に届いていないとの報道でAI関連株が大きく売られた。11月の米雇用者数は6,000人減と予想（約9万人増）を下回り、米10年債利回りは5.02%に低下した。景気に左右されにくい業種は上昇し、高配当株ETFや低ボラ株ETFはプラス。売りは時価総額の大きいAI関連に集中した。</p><p>信用面では、HYG/IEFは60日安値まであと約1%。最も格付けの低い社債（CCC格）の利回り差は約1,350bpと高止まりし、縮小の兆しはまだない。</p><h3>見ているポイント</h3><ul><li><b>VIXと22</b>：あと約1.5%上。22以上で警戒が強まり、60日安値割れと重なると段階2（調整拡大）。</li><li><b>VIX期間構造</b>：0.961。あと約1%上の0.97で底打ちサインが1つ消え、1.0以上は逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1%。割れると暴落型の条件の1つがそろう。</li><li><b>S&amp;P500</b>：200日線まで約1%上、60日安値まで約6%下。</li><li><b>来週の予定</b>：米FOMC（結果は日本時間10日。0.25%の利上げがほぼ織り込み済み）、米11月CPI、ブロードコム決算、11日はメジャーSQ。</li></ul>",
+ "analysis_html": "<p>判定は段階1（注意）のまま。米国は先週末4日の終値で、S&amp;P500と半導体ETFが200日線を下回り、VIXは21.67。底打ちサイン3つは点灯を保ち、回復サインは1つ。</p><p>7日の東京は、日経平均が一時790円高まで上げたものの、AI関連の収益性への警戒から東京エレクトロンやアドバンテストなど半導体株が売られ、321円安の5万9623円と続落。TOPIXも0.60%安。プライムの値下がり銘柄は約57%、売買代金は約8.0兆円と先週末より減り、時価総額比は0.63%で底を示す1%には遠い。大型の自社株買いを発表したキオクシアは急伸。日経高配当株50 ETFは小幅高で、日本でも守りの銘柄が相対的に強い。</p><p>米国の株価指数先物は日本時間夕方でほぼ横ばい（S&amp;P500先物は±0%、ナスダック100先物は−0.3%）。今夜は大きな指標や決算が少なく、焦点は9日のFOMC（結果は日本時間10日未明）、10日の11月CPI、9日引け後のブロードコム決算と、エヌビディアの四半期報告書の提出（期限9日）に移る。</p><h3>今夜の見どころ</h3><ul><li><b>VIXと22</b>：あと約1.5%上。22以上で警戒が強まり、60日安値割れと重なると段階2。</li><li><b>VIX期間構造</b>：0.961。あと約1%上の0.97で底打ちサインが1つ消え、1.0以上で逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1%。割れると暴落型の条件の1つがそろう。</li><li><b>S&amp;P500</b>：200日線まで約1%上、60日安値まで約6%下。</li></ul>",
  "checkpoints": [
   {
    "label": "VIXと22",
@@ -37,14 +37,14 @@
    "dir": "good"
   },
   {
-   "label": "S&P500と60日安値",
-   "distance": "あと約6%下",
-   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
-   "dir": "bad"
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1%上",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
   },
   {
-   "label": "半導体ETFと60日安値",
-   "distance": "あと約11%下",
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%下",
    "meaning": "割れてVIX22以上なら段階2（調整拡大）",
    "dir": "bad"
   }
@@ -155,19 +155,23 @@
  ],
  "sources": [
   {
-   "title": "Wall Street sinks as Nvidia fuels fresh AI jitters（Reuters／The Spokesman-Review）",
-   "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+   "title": "日経平均は続落、キオクシア急伸もAI・半導体株安が重し（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261207/880948.html"
   },
   {
-   "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens（AP／The Business Journal）",
-   "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+   "title": "【株式市場】大引け、日経平均は３２１円安と続落…（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=190640"
   },
   {
-   "title": "Nvidia leads AI sell-off as QQQ falls 2.6% on filing delay report（Unusual Whales）",
-   "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+   "title": "Stock Market Week Ahead (Dec 7-11)（Regards of Wall Street）",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
   },
   {
-   "title": "来週の日経平均見通し（12/7～12/11）（外為どっとコム マネ育チャンネル）",
+   "title": "Week In Perspective: Gains Through Thursday, Gone By Friday（TCM Wealth Advisors）",
+   "url": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-gains-through-thursday-gone-by-friday-ai-jitters-hit-ahead-of-fed-week-07-december-26"
+  },
+  {
+   "title": "来週の日経平均見通し（12/7～12/11）（外為どっとコム）",
    "url": "https://www.gaitame.com/media/entry/2026/12/04/172827"
   }
  ]
