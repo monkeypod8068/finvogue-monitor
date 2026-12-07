@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-07 19:37",
- "edition": "夕方版",
- "us_date": "2026-12-04",
+ "updated": "2026-12-08 07:49",
+ "edition": "朝版",
+ "us_date": "2026-12-07",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）が継続。東京は半導体株安で日経平均が60,000円を下回ったまま続落。米国はFOMC・CPIの週に入る。",
+ "headline": "段階1（注意）を継続。半導体株の急落でVIXが22を超え、信用指標も60日安値に接近。FOMCとCPIの週に入る。",
  "summary": [
-  "段階1（注意）が続く。日経平均は半導体安で続落し5万9623円。",
-  "今夜はVIXの22と、期間構造（VIX/VIX3M）の0.97が分かれ目。",
-  "VIXは21.7、期間構造は0.961。信用（HYG/IEF）は60日安値まで約1%。"
+  "段階1（注意）が続く。半導体株が約4%下落し、VIXは23台に上昇。",
+  "次の焦点は9日のFOMCと10日のCPI、信用指標の60日安値。",
+  "信用（HYG/IEF）は60日安値まで約0.7%。VIX期間構造は0.977。"
  ],
- "analysis_html": "<p>判定は段階1（注意）のまま。米国は先週末4日の終値で、S&amp;P500と半導体ETFが200日線を下回り、VIXは21.67。底打ちサイン3つは点灯を保ち、回復サインは1つ。</p><p>7日の東京は、日経平均が一時790円高まで上げたものの、AI関連の収益性への警戒から東京エレクトロンやアドバンテストなど半導体株が売られ、321円安の5万9623円と続落。TOPIXも0.60%安。プライムの値下がり銘柄は約57%、売買代金は約8.0兆円と先週末より減り、時価総額比は0.63%で底を示す1%には遠い。大型の自社株買いを発表したキオクシアは急伸。日経高配当株50 ETFは小幅高で、日本でも守りの銘柄が相対的に強い。</p><p>米国の株価指数先物は日本時間夕方でほぼ横ばい（S&amp;P500先物は±0%、ナスダック100先物は−0.3%）。今夜は大きな指標や決算が少なく、焦点は9日のFOMC（結果は日本時間10日未明）、10日の11月CPI、9日引け後のブロードコム決算と、エヌビディアの四半期報告書の提出（期限9日）に移る。</p><h3>今夜の見どころ</h3><ul><li><b>VIXと22</b>：あと約1.5%上。22以上で警戒が強まり、60日安値割れと重なると段階2。</li><li><b>VIX期間構造</b>：0.961。あと約1%上の0.97で底打ちサインが1つ消え、1.0以上で逆転。</li><li><b>信用（HYG/IEF）</b>：60日安値まであと約1%。割れると暴落型の条件の1つがそろう。</li><li><b>S&amp;P500</b>：200日線まで約1%上、60日安値まで約6%下。</li></ul>",
+ "analysis_html": "<p>判定は段階1（注意）のまま。7日の米国は、S&amp;P500が1.02%安の7,222、ナスダック総合が1.49%安、フィラデルフィア半導体指数が3.96%安。エヌビディアが四半期報告書の提出遅延と内部統制の不備を開示したことや、中国向け輸出をめぐる疑念で半導体株が売られ、テスラはスペースXとの合併協議の決裂で10%安となった。</p><p>VIXは23.26に上がり、ストレス判定の「VIXが22以上」が新たに点灯。VIX期間構造（VIX/VIX3M）は0.977に上がり、底打ちサインの「期間構造の逆転が解消」が消えた。底打ちサインは3つ中2つが点灯を保つが、回復サインは0になった。信用面では、最も格付けの低い社債の利回り差が高止まりし、HYG/IEFも60日安値に近づいている。</p><p>今週は9日のFOMC（結果は日本時間10日未明）、10日の11月CPI、9日引け後のブロードコム決算が控える。東京は大阪の日経225先物の夜間終値が5万9060円と、現物終値を約560円下回った。</p><h3>見ているポイント</h3><ul><li><b>信用（HYG/IEF）</b>：60日安値まであと約0.7%。割れると暴落型の条件の1つがそろう。</li><li><b>VIX期間構造</b>：1.0（逆転）まであと約2.4%。0.97を下回れば底打ちサインが再点灯。</li><li><b>S&amp;P500と半導体ETF</b>：60日安値まで約5%と約7%。VIXが22以上のため、割れると段階2。</li></ul>",
  "checkpoints": [
   {
-   "label": "VIXと22",
-   "distance": "あと約1.5%上",
-   "meaning": "22以上で警戒強まる。60日安値割れと重なると段階2",
-   "dir": "bad"
-  },
-  {
-   "label": "VIX期間構造（VIX/VIX3M）と0.97 / 1.0",
-   "distance": "あと約1% / 約4%上",
-   "meaning": "0.97以上で底打ちサインが1つ消え、1.0以上で逆転",
-   "dir": "bad"
-  },
-  {
    "label": "信用（HYG/IEF）と60日安値",
-   "distance": "あと約1%下",
+   "distance": "あと約0.7%下",
    "meaning": "割れると暴落型の条件の1つがそろう",
    "dir": "bad"
   },
   {
-   "label": "S&P500と200日線",
-   "distance": "あと約1%上",
-   "meaning": "上回るとストレス判定が1つ減る",
-   "dir": "good"
-  },
-  {
-   "label": "信用（HYG/IEF）と50日線",
-   "distance": "あと約1%上",
-   "meaning": "上回ると回復サインが1つ増える",
-   "dir": "good"
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約2.4%上",
+   "meaning": "1.0以上で逆転。信用の60日安値割れと重なると暴落型に近づく",
+   "dir": "bad"
   },
   {
    "label": "S&P500と60日安値",
-   "distance": "あと約6%下",
-   "meaning": "割れてVIX22以上なら段階2（調整拡大）",
+   "distance": "あと約5%下",
+   "meaning": "VIXが22以上のため、割れると段階2（調整拡大）",
    "dir": "bad"
+  },
+  {
+   "label": "半導体ETFと60日安値",
+   "distance": "あと約7%下",
+   "meaning": "VIXが22以上のため、割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約0.7%下",
+   "meaning": "下回ると底打ちサイン「期間構造の逆転が解消」が再点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約2%上",
+   "meaning": "上回るとストレス判定が1つ減る",
+   "dir": "good"
   }
  ],
  "signal_groups": [
@@ -71,7 +71,7 @@
     },
     {
      "label": "VIXが22以上",
-     "on": false
+     "on": true
     },
     {
      "label": "VIX期間構造の逆転",
@@ -101,7 +101,7 @@
     },
     {
      "label": "期間構造の逆転が解消",
-     "on": true
+     "on": false
     },
     {
      "label": "VIXが30超えのあと30を下回る",
@@ -131,7 +131,7 @@
     },
     {
      "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
-     "on": true
+     "on": false
     }
    ]
   },
@@ -155,24 +155,24 @@
  ],
  "sources": [
   {
-   "title": "日経平均は続落、キオクシア急伸もAI・半導体株安が重し（財経新聞）",
-   "url": "https://www.zaikei.co.jp/article/20261207/880948.html"
+   "title": "Wall Street Falls on Chip Selloff; Tesla Sinks 10% as Merger Talks Collapse（Seoul Economic Daily）",
+   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
   },
   {
-   "title": "【株式市場】大引け、日経平均は３２１円安と続落…（日本インタビュ新聞）",
-   "url": "https://www.media-ir.com/news/?p=190640"
+   "title": "THE CLOSING BELL: Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10%（AP）",
+   "url": "https://www.947qdr.com/2026/12/07/19770/"
   },
   {
-   "title": "Stock Market Week Ahead (Dec 7-11)（Regards of Wall Street）",
-   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+   "title": "Stock Market Today Live, December 7, 2026（Stocktitan）",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
   },
   {
-   "title": "Week In Perspective: Gains Through Thursday, Gone By Friday（TCM Wealth Advisors）",
-   "url": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-gains-through-thursday-gone-by-friday-ai-jitters-hit-ahead-of-fed-week-07-december-26"
+   "title": "【本日の東京株式市場見通し】米半導体株続落で５万９０００円の攻防へ（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=190702"
   },
   {
-   "title": "来週の日経平均見通し（12/7～12/11）（外為どっとコム）",
-   "url": "https://www.gaitame.com/media/entry/2026/12/04/172827"
+   "title": "株価指数先物【引け後】12月7日（株探）",
+   "url": "https://s.kabutan.jp/news/n202612071277/"
   }
  ]
 }
