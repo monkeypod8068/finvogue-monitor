@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-09 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-08",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。米国株は反発しVIXは22を割り、期間構造の逆転も解消。今夜のFOMCと10日のCPIが焦点。",
+ "summary": [
+  "段階1（注意）が続く。VIX期間構造の逆転が解消し、底打ちサインは2つ点灯。",
+  "次の焦点は今夜のFOMCと10日のCPI。信用指標が60日安値を割るかに注意。",
+  "信用は60日安値まで約0.9%、VIX期間構造は0.957（1.0で逆転）。"
+ ],
+ "analysis_html": "<p>判定は段階1（注意）のまま。8日の米国株はソフトウェア株や大型株が買われて反発し、S&amp;P500は0.5%高、ナスダック総合は0.8%高。一方で半導体ETFはほぼ横ばいで、半導体株は前日の急落からの戻りが鈍かった。VIXは21.8へ下がり、22以上のストレス判定が消えた。VIX期間構造（VIX/VIX3M）は0.957と0.97を下回り、底打ちサイン「期間構造の逆転が解消」が再び点いた。代わりにVVIXのピークアウトは、比較する10日間の高値が入れ替わったことで消灯した。</p><p>米10年債利回りは約5.0%と高止まり。市場は今夜（日本時間10日未明）のFOMCで0.25%の利上げをほぼ織り込んでおり、10日には11月のCPIが控える。最も格付けの低い社債の利回り差は依然として高い水準にあり、信用面の回復はまだ確認できていない。東京は日経平均先物の夜間取引が約330円安で、60,000円の攻防が続く。</p><h3>見ているポイント</h3><ul><li><b>信用（HYG/IEF）</b>：60日安値まであと約0.9%。割れても期間構造が1.0未満なら暴落型にはならない。</li><li><b>VIX期間構造</b>：1.0まであと約4.5%。逆に0.90を下回れば回復サインが1つ点く。</li><li><b>S&amp;P500と半導体ETF</b>：60日安値まで約5%と約7%。</li><li><b>信用の回復</b>：HYG/IEFが50日線まであと約1.2%。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.9%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約4.5%上",
+   "meaning": "1.0以上で逆転。信用の60日安値割れと重なると暴落型",
+   "dir": "bad"
+  },
+  {
+   "label": "VIXと22",
+   "distance": "あと約0.8%上",
+   "meaning": "22以上に戻ると、60日安値割れと重なれば段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約5%下",
+   "meaning": "VIX22以上か期間構造の逆転と重なると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.2%上",
+   "meaning": "上回ると回復サインが1つ点灯",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造と0.90",
+   "distance": "あと約6%下",
+   "meaning": "下回ると回復サイン「期間構造が平常化」が点灯",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  },
+  {
+   "title": "Wall Street opens higher, ending two-day sell-off（AP／Pittsburgh Post-Gazette）",
+   "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/"
+  },
+  {
+   "title": "Tech Leads Rebound Effort Ahead of Likely Fed Hike（Charles Schwab）",
+   "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+  }
+ ]
+}
