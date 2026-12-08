@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08 07:49",
- "edition": "朝版",
+ "updated": "2026-12-08 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-07",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "段階1（注意）を継続。半導体株安でVIXが22超え。信用指標と期間構造が暴落型の条件に近づき、FOMCとCPIの週へ。",
+ "headline": "段階1（注意）が継続。東京は一時1000円超安から反発し60,000円台を回復。米国の先物は小高く、FOMCを前に信用指標が焦点。",
  "summary": [
-  "段階1（注意）が続く。半導体株安でVIXは23台に上昇。",
-  "次の分かれ目は信用指標の60日安値と、9日のFOMC・10日のCPI。",
-  "信用（HYG/IEF）は60日安値まで約0.7%、VIX期間構造は0.977。"
+  "段階1（注意）が続く。東京は半導体株の買い戻しで反発。",
+  "今夜の分かれ目は信用指標（HYG/IEF）の60日安値と期間構造。",
+  "信用は60日安値まで約0.7%、VIX期間構造は0.977（1.0で逆転）。"
  ],
- "analysis_html": "<p>判定は段階1（注意）のまま。7日の米国は、S&amp;P500が1.02%安の7,222、ナスダック総合が1.49%安、半導体ETF（SMH）が3.96%安。エヌビディアが四半期報告書の提出を遅らせ、財務報告の内部統制の不備を開示したことに加え、中国向け輸出をめぐる疑念で半導体株が売られた。テスラはスペースXとの合併協議の終了で10%超下げた。米10年債利回りは5.0%前後で横ばい。</p><p>VIXは23.26に上がり、ストレス判定の「VIXが22以上」が新たに点灯。VIX期間構造（VIX/VIX3M）は0.977に戻り、底打ちサインの「期間構造の逆転が解消」が消えた。底打ちサインは3つ中2つが点灯を保つが、回復サインは0。最も格付けの低い社債の利回り差は高止まりが続く。</p><p>注意したいのは、暴落型（段階3）の条件との距離が縮んでいること。S&amp;P500が200日線を下回っているため、信用（HYG/IEF）の60日安値割れと期間構造の逆転（1.0以上）がそろうと段階3の条件を満たす。今週は8〜9日のFOMC（利上げ観測が根強い）、10日の11月CPIが控える。東京は大阪の日経225先物の夜間終値が5万9060円と、現物終値を約560円下回った。</p><h3>見ているポイント</h3><ul><li><b>信用（HYG/IEF）</b>：60日安値まであと約0.7%。割れると暴落型の条件の1つがそろう。</li><li><b>VIX期間構造</b>：1.0（逆転）まであと約2.4%。0.97を下回れば底打ちサインが再点灯。</li><li><b>S&amp;P500と半導体ETF</b>：60日安値まで約5%と約7%。VIXが22以上のため、割れると段階2。</li></ul>",
+ "analysis_html": "<p>判定は段階1（注意）のまま。8日の東京は、前日の米国の半導体株安を受けて日経平均が一時1000円超下げたが、米国の先物や韓国・台湾株の持ち直しで買い戻され、388円高の6万12円とこの日の高値で引けた。東京エレクトロンとソフトバンクグループの2銘柄で約416円押し上げた一方、プライム市場の値上がり銘柄は47.6%と半分に届かず、売買代金は7.8兆円（時価総額の約0.6%）と静かだった。高配当株ETF（1489）は0.6%安で、日経平均に対して守りの銘柄はやや出遅れた。</p><p>米国の寄り付き前の先物はS&amp;P500が約0.3%高、ナスダック100が約0.5%高（暫定値）。今週は9日のFOMC（利上げ観測が根強い）、10日の11月CPIが控え、今夜は大きな指標は少ない。VIX系の数値は前日の終値のまま。</p><p>警戒したいのは暴落型（段階3）の条件との距離。S&amp;P500が200日線を下回っているため、信用（HYG/IEF）の60日安値割れと期間構造の逆転（1.0以上）がそろうと条件を満たす。逆に期間構造が0.97を下回れば底打ちサインが再び点く。</p><h3>今夜の見どころ</h3><ul><li><b>信用（HYG/IEF）</b>：60日安値まであと約0.7%。</li><li><b>VIX期間構造</b>：1.0まであと約2.4%、0.97まであと約0.7%。</li><li><b>S&amp;P500と半導体ETF</b>：60日安値まで約5%と約7%。VIXが22以上のため、割れると段階2。</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）と60日安値",
@@ -25,6 +25,12 @@
    "dir": "bad"
   },
   {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約0.7%下",
+   "meaning": "下回ると底打ちサイン「期間構造の逆転が解消」が再点灯",
+   "dir": "good"
+  },
+  {
    "label": "S&P500と60日安値",
    "distance": "あと約5%下",
    "meaning": "VIXが22以上のため、割れると段階2（調整拡大）",
@@ -35,12 +41,6 @@
    "distance": "あと約7%下",
    "meaning": "VIXが22以上のため、割れると段階2（調整拡大）",
    "dir": "bad"
-  },
-  {
-   "label": "VIX期間構造と0.97",
-   "distance": "あと約0.7%下",
-   "meaning": "下回ると底打ちサイン「期間構造の逆転が解消」が再点灯",
-   "dir": "good"
   },
   {
    "label": "信用（HYG/IEF）と50日線",
@@ -155,20 +155,20 @@
  ],
  "sources": [
   {
-   "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles（The Motley Fool）",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"
+   "title": "日経平均寄与度ランキング（大引け）～日経平均は3日ぶり反発（財経新聞・フィスコ）",
+   "url": "https://www.zaikei.co.jp/article/20261208/881195.html"
   },
   {
-   "title": "THE CLOSING BELL: Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10%（AP）",
-   "url": "https://www.wptf.com/2026/12/07/19770/"
+   "title": "＜マーケット日報＞ 2026年12月8日（株探ニュース／Yahoo!ファイナンス）",
+   "url": "https://finance.yahoo.co.jp/news/detail/47822345c881f7c68a3ae1a06d7f79a758a72466"
   },
   {
-   "title": "【本日の東京株式市場見通し】米半導体株続落で５万９０００円の攻防へ（日本インタビュ新聞）",
-   "url": "https://www.media-ir.com/news/?p=190702"
+   "title": "Stock market today: futures creep higher as chip stocks recover, Fed meeting looms（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   {
-   "title": "東証大引け、日経平均は続落し5万9623円（財経日報）",
-   "url": "https://news.jkn.co.kr/editions/japanese/post/1149542"
+   "title": "U.S. Stock Futures Fall as Nvidia and Tesla Slide（IC Markets）",
+   "url": "https://www.icmarkets.com.au/blog/u-s-stock-futures-fall-as-nvidia-and-tesla-slide-08th-december-ic-markets/"
   }
  ]
 }

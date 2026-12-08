@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-08 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-07",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "段階1（注意）が継続。東京は一時1000円超安から反発し60,000円台を回復。米国の先物は小高く、FOMCを前に信用指標が焦点。",
+ "summary": [
+  "段階1（注意）が続く。東京は半導体株の買い戻しで反発。",
+  "今夜の分かれ目は信用指標（HYG/IEF）の60日安値と期間構造。",
+  "信用は60日安値まで約0.7%、VIX期間構造は0.977（1.0で逆転）。"
+ ],
+ "analysis_html": "<p>判定は段階1（注意）のまま。8日の東京は、前日の米国の半導体株安を受けて日経平均が一時1000円超下げたが、米国の先物や韓国・台湾株の持ち直しで買い戻され、388円高の6万12円とこの日の高値で引けた。東京エレクトロンとソフトバンクグループの2銘柄で約416円押し上げた一方、プライム市場の値上がり銘柄は47.6%と半分に届かず、売買代金は7.8兆円（時価総額の約0.6%）と静かだった。高配当株ETF（1489）は0.6%安で、日経平均に対して守りの銘柄はやや出遅れた。</p><p>米国の寄り付き前の先物はS&amp;P500が約0.3%高、ナスダック100が約0.5%高（暫定値）。今週は9日のFOMC（利上げ観測が根強い）、10日の11月CPIが控え、今夜は大きな指標は少ない。VIX系の数値は前日の終値のまま。</p><p>警戒したいのは暴落型（段階3）の条件との距離。S&amp;P500が200日線を下回っているため、信用（HYG/IEF）の60日安値割れと期間構造の逆転（1.0以上）がそろうと条件を満たす。逆に期間構造が0.97を下回れば底打ちサインが再び点く。</p><h3>今夜の見どころ</h3><ul><li><b>信用（HYG/IEF）</b>：60日安値まであと約0.7%。</li><li><b>VIX期間構造</b>：1.0まであと約2.4%、0.97まであと約0.7%。</li><li><b>S&amp;P500と半導体ETF</b>：60日安値まで約5%と約7%。VIXが22以上のため、割れると段階2。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.7%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約2.4%上",
+   "meaning": "1.0以上で逆転。信用の60日安値割れと重なると暴落型",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約0.7%下",
+   "meaning": "下回ると底打ちサイン「期間構造の逆転が解消」が再点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約5%下",
+   "meaning": "VIXが22以上のため、割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFと60日安値",
+   "distance": "あと約7%下",
+   "meaning": "VIXが22以上のため、割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.4%上",
+   "meaning": "上回ると回復サインが1つ点灯",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": true
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経平均寄与度ランキング（大引け）～日経平均は3日ぶり反発（財経新聞・フィスコ）",
+   "url": "https://www.zaikei.co.jp/article/20261208/881195.html"
+  },
+  {
+   "title": "＜マーケット日報＞ 2026年12月8日（株探ニュース／Yahoo!ファイナンス）",
+   "url": "https://finance.yahoo.co.jp/news/detail/47822345c881f7c68a3ae1a06d7f79a758a72466"
+  },
+  {
+   "title": "Stock market today: futures creep higher as chip stocks recover, Fed meeting looms（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  },
+  {
+   "title": "U.S. Stock Futures Fall as Nvidia and Tesla Slide（IC Markets）",
+   "url": "https://www.icmarkets.com.au/blog/u-s-stock-futures-fall-as-nvidia-and-tesla-slide-08th-december-ic-markets/"
+  }
+ ]
+}
