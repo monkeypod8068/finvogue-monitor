@@ -26,7 +26,7 @@
   --bg:#fbfaf7; --card:#ffffff; --ink:#1c1b19; --muted:#6d6a63; --faint:#9c988f; --line:#e7e3da;
   --s0:#2f6b4c; --s0bg:#e6f1ea; --s1:#8a6100; --s1bg:#f8eed3;
   --s2:#a3401d; --s2bg:#f9e5dc; --s3bg:#6e1f1f;
-  --bad:#b4441e; --badbg:#fbe9e2; --good:#2f6b4c; --goodbg:#e6f1ea;
+  --bad:#b4441e; --badbg:#fbe9e2; --good:#2f6b4c; --goodbg:#e6f1ea; --heat:#8a5a00; --heatbg:#fbf0d9;
 }
 /* サイト全体を明るい配色に統一（端末がダークモードでも同じ見た目） */
 :root{color-scheme:light}
@@ -110,13 +110,16 @@ details.more[open] summary::before{content:"－ ";}
 .cp .dist{font-weight:700}
 .cp .lab{display:flex;gap:8px;align-items:flex-start}
 .dir{flex:none;font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px;margin-top:2px;white-space:nowrap}
-.dir.bad{color:var(--bad);background:var(--badbg)} .dir.good{color:var(--good);background:var(--goodbg)}
+.dir.bad{color:var(--bad);background:var(--badbg)} .dir.good{color:var(--good);background:var(--goodbg)} .dir.heat{color:var(--heat);background:var(--heatbg)}
+.cp .grp-h{grid-column:1 / -1;font-size:13px;font-weight:700;padding:12px 10px 6px;border-bottom:1px solid var(--line)}
+.cp .grp-h.bad{color:var(--bad)} .cp .grp-h.good{color:var(--good)} .cp .grp-h.heat{color:var(--heat)}
 .cp .row-end{border-bottom:none}
 @media (max-width:620px){
   .cp{display:block}
   .cp .th{display:none}
   .cp > div{border-bottom:none;padding:2px 0}
   .cp .lab{padding-top:12px;font-weight:600}
+  .cp .grp-h{padding:14px 0 6px}
   .cp .dist{font-size:15px}
   .cp .mean{color:var(--muted);font-size:13.5px;padding-bottom:12px;border-bottom:1px solid var(--line)}
   .cp .mean.row-end{border-bottom:none}
@@ -248,8 +251,9 @@ html.embed .sig.off{display:none}
   }
   // 分岐点の方向(悪化/改善)。データに dir があればそれを優先し、なければ文章から判定
   function direction(c){
-    if(c.dir==="bad"||c.dir==="good") return c.dir;
+    if(c.dir==="bad"||c.dir==="good"||c.dir==="heat") return c.dir;
     var m=String(c.meaning||"");
+    if(/過熱|陽の極|天井/.test(m)) return "heat";
     if(/回復|解消|外れ|改善|底打ち|底の候補|平常化|戻/.test(m)) return "good";
     if(/割れ|割り込|悪化|段階[23]|二番底|遅れ|条件がそろう/.test(m)) return "bad";
     return "";
@@ -284,12 +288,26 @@ html.embed .sig.off{display:none}
     h.push('<div id="hist"></div>');
 
     if(d.checkpoints&&d.checkpoints.length){
-      var rows=d.checkpoints.map(function(c,i){
-        var dir=direction(c), last=(i===d.checkpoints.length-1)?" row-end":"";
-        var badge=dir?'<span class="dir '+dir+'">'+(dir==="bad"?"悪化":"改善")+'</span>':'';
-        return '<div class="lab'+last+'">'+badge+'<span>'+esc(c.label)+'</span></div>'+
-               '<div class="dist num'+last+'">'+esc(c.distance)+'</div>'+
-               '<div class="mean'+last+'">'+esc(c.meaning)+'</div>';
+      // 悪化・回復・過熱の分類ごとにまとめ、各分類の中は距離の近い順に並べる
+      var GROUPS=[{k:"bad",t:"悪化への分岐",b:"悪化"},{k:"good",t:"回復への分岐",b:"改善"},{k:"heat",t:"過熱への分岐",b:"過熱"},{k:"",t:"その他",b:""}];
+      function near(c){var m=String(c.distance||"").match(/(\d+(?:\.\d+)?)\s*%/);return m?parseFloat(m[1]):1e9;}
+      var items=d.checkpoints.map(function(c,i){return {c:c,i:i,dir:direction(c),n:near(c)};});
+      var parts=[];
+      GROUPS.forEach(function(g){
+        var gi=items.filter(function(x){return x.dir===g.k;});
+        if(!gi.length) return;
+        gi.sort(function(a,b){return (a.n-b.n)||(a.i-b.i);});
+        parts.push({g:g,items:gi});
+      });
+      var rows=parts.map(function(p,pi){
+        var head='<div class="grp-h '+(p.g.k||"")+'">'+esc(p.g.t)+'</div>';
+        return head+p.items.map(function(x,j){
+          var c=x.c, last=(pi===parts.length-1&&j===p.items.length-1)?" row-end":"";
+          var badge=x.dir?'<span class="dir '+x.dir+'">'+p.g.b+'</span>':'';
+          return '<div class="lab'+last+'">'+badge+'<span>'+esc(c.label)+'</span></div>'+
+                 '<div class="dist num'+last+'">'+esc(c.distance)+'</div>'+
+                 '<div class="mean'+last+'">'+esc(c.meaning)+'</div>';
+        }).join("");
       }).join("");
       h.push('<h2>次の分岐点</h2><div class="card"><div class="cp">'+
         '<div class="th">見ているもの</div><div class="th">距離</div><div class="th">超えたら</div>'+rows+'</div></div>');
