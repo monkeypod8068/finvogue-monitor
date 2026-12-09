@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-09 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-08",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "東京は半導体安で日経平均が1.1%反落。米国は今夜のFOMC（日本時間10日午前4時）待ちで先物は軟調、段階1が続く",
+ "summary": [
+  "段階1「注意」が継続。半導体の弱さが続くが、信用や恐怖指数は崩れていない",
+  "今夜はFOMC（利上げ予想）と半導体株の反応が分かれ目",
+  "VIXは21.8。22以上に戻るか、VIX期間構造が1.0に近づくかに注目"
+ ],
+ "analysis_html": "<p>東京市場は米半導体株安を受けて日経平均が657円安の5万9,354円と反落しました。東京エレクトロンとアドバンテストの2銘柄で約632円を押し下げた一方、値上がり銘柄は過半で、ゲームや内需株に資金が移りました。TOPIXは0.57%安にとどまり、売買代金は約6.9兆円と細く、投げ売りの様子はありません。高配当株ETFは日経平均に対して上昇し、守り優位の流れが続いています。</p><p>米国の株価指数先物は寄り付き前でS&amp;P500が約0.6%安、ナスダック100が約1.0%安の暫定値です。FOMCの結果発表は日本時間10日午前4時で、25bpの利上げが広く予想されています。半導体大手の決算書類の提出期限も重なり、半導体株への警戒が続いています。</p><h3>今夜の見どころ</h3><ul><li>VIXが22以上に戻るか（今は21.8）。戻っても60日安値割れと重ならなければ段階2にはなりません</li><li>VIX期間構造（今は0.957）が0.97を超えると「逆転の解消」が消え、1.0以上なら再び逆転</li><li>VVIXが約1%下がると、底打ちサイン「VVIXのピークアウト」が点灯</li><li>信用（HYG/IEF）は60日安値まであと約0.9%。割れると暴落型の条件の1つがそろいます</li></ul><p>米国の数値は前日の終値、先物と為替は取引中の暫定値です。</p>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.9%下",
+   "meaning": "割れると暴落型の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIXと22",
+   "distance": "あと約0.8%上",
+   "meaning": "22以上に戻ると、60日安値割れと重なれば段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約4.5%上",
+   "meaning": "0.97超えで逆転解消のサインが消え、1.0以上で再び逆転",
+   "dir": "bad"
+  },
+  {
+   "label": "VVIXと底打ちの基準（約99.8）",
+   "distance": "あと約1%下",
+   "meaning": "下回ると底打ちサイン「VVIXのピークアウト」が点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約5%下",
+   "meaning": "VIX22以上か期間構造の逆転と重なると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.2%上",
+   "meaning": "上回ると回復サインが1つ点灯",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経平均は大幅反落、米半導体株安とFOMC前の警戒感が重し（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261209/881398.html"
+  },
+  {
+   "title": "【株式市場】大引け、日経平均は657円安と大幅反落（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=190882"
+  },
+  {
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus（Investing.com）",
+   "url": "https://in.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5747492"
+  }
+ ]
+}
