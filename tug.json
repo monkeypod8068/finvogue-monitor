@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10 08:06",
+ "updated": "2026-12-10 19:36",
  "us_date": "2026-12-09",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -38,7 +38,7 @@
       },
       {
        "name": "期間構造1.0",
-       "dist": 6.5,
+       "dist": 6.51,
        "met": false
       }
      ]
@@ -53,13 +53,13 @@
     {
      "label": "信用（HYG/IEF）の60日安値割れ",
      "met": false,
-     "dist": -0.63,
+     "dist": -0.82,
      "alts": []
     },
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
      "met": false,
-     "dist": 6.5,
+     "dist": 6.51,
      "alts": []
     },
     {
@@ -74,7 +74,7 @@
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": -1.19,
+       "dist": -1.94,
        "met": false
       }
      ]
@@ -86,7 +86,7 @@
  "caution": [
   {
    "label": "期間構造が0.97超え（底打ちサイン「逆転の解消」が消える）",
-   "dist": 3.3
+   "dist": 3.32
   }
  ],
  "better": {
@@ -105,13 +105,13 @@
    {
     "label": "信用（HYG/IEF）の50日線回復",
     "met": false,
-    "dist": 1.36,
+    "dist": 1.21,
     "alts": []
    },
    {
     "label": "期間構造が0.90未満",
     "met": false,
-    "dist": -4.15,
+    "dist": -4.14,
     "alts": []
    },
    {
@@ -140,12 +140,12 @@
  ],
  "heat": [],
  "credit": {
-  "low": 0.8312,
+  "low": 0.8297,
   "now": 0.8365,
-  "ma50": 0.8479,
-  "pos": 0.317,
-  "to_low": -0.63,
-  "to_ma50": 1.36
+  "ma50": 0.8466,
+  "pos": 0.404,
+  "to_low": -0.82,
+  "to_ma50": 1.21
  },
  "bottom": {
   "on": 2,
@@ -153,13 +153,7 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "rc_beta",
-    "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
-    "group": "recovery"
-   }
-  ],
+  "on": [],
   "off": []
  },
  "prev_stage": 1
