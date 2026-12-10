@@ -71,7 +71,7 @@ html.embed .tabs{margin-top:0}
 .st2{background:var(--s2bg);color:var(--s2)} .st3{background:var(--s3bg);color:#fff}
 .st0 .head,.st1 .head,.st2 .head{color:var(--ink)}
 .scale{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:12px 0 0}
-.scale div{font-size:11px;text-align:center;padding-top:6px;border-top:5px solid currentColor;opacity:.3;white-space:nowrap}
+.scale div{font-size:11px;text-align:center;padding-top:6px;border-top:5px solid currentColor;opacity:.5;white-space:nowrap}
 .scale div.cur{opacity:1;font-weight:700}
 .scale div.past{opacity:.6}
 /* 3行まとめ */
@@ -89,6 +89,72 @@ html.embed .tabs{margin-top:0}
 .hist .ax span.l{transform:none}.hist .ax span.r{transform:none;right:0}
 .hist .lg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:var(--muted);margin-top:4px}
 .hist .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.stage .top{display:flex;gap:16px;align-items:center}
+.stage .wx{flex:none;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center}
+.st3 .wx{background:rgba(255,255,255,.12)}
+.stage .wx svg{width:40px;height:40px}
+.stage .main{flex:1;min-width:0}
+.stage .plain{font-size:14px;line-height:1.6}
+.st0 .plain,.st1 .plain,.st2 .plain{color:var(--ink);opacity:.85}
+.stage .run{flex:none;text-align:center;padding-left:16px;border-left:1px solid rgba(0,0,0,.12);font-size:12px;line-height:1.4}
+.st3 .run{border-left-color:rgba(255,255,255,.25)}
+.stage .run b{display:block;font-size:30px;line-height:1.2}
+.stage .run b small{font-size:14px}
+.stage .head{background:rgba(255,255,255,.6);border-radius:10px;padding:10px 12px;margin-top:12px}
+.st3 .head{background:rgba(255,255,255,.1);color:#fff}
+.chg{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center;margin:12px 0 0;font-size:13px}
+.chg .k{font-size:12px;font-weight:700;color:var(--muted);margin-right:2px}
+.chip{border-radius:999px;padding:3px 11px;background:#f1eee7;color:#55524b;line-height:1.6}
+.chip.good{background:var(--goodbg);color:#23563c}.chip.bad{background:var(--badbg);color:var(--s2)}
+.tug{display:flex;flex-direction:column;gap:14px;padding:16px 18px}
+.tug .sub{font-size:12.5px;color:var(--muted);margin:-8px 0 0;line-height:1.6}
+.tug .cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.6fr) minmax(0,1.25fr);gap:12px}
+.tug .side{border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.tug .side.bad{background:var(--badbg)}.tug .side.good{background:var(--goodbg)}.tug .side.heat{background:var(--heatbg)}
+.tug .side>p{margin:0;font-size:13px;font-weight:700}
+.tug .side.bad>p{color:var(--s2)}.tug .side.good>p{color:var(--good);text-align:right}.tug .side.heat>p{color:var(--heat)}
+.tug .box{background:#fff;border-radius:9px;padding:9px 11px;display:flex;flex-direction:column;gap:4px}
+.tug .box h4{margin:0;font-size:13.5px;line-height:1.6}
+.tug .box h4 em{font-style:normal}
+.tug .bad h4 em{color:var(--s2)}.tug .good h4 em{color:var(--good)}
+.tug .box .k{font-size:12px;color:var(--muted);font-weight:700}
+.tug .box .k2{font-size:12px;color:var(--muted)}
+.tug .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;line-height:1.55}
+.tug .row b{flex:none;font-variant-numeric:tabular-nums}
+.tug .bad .row b.near{color:var(--s2)}.tug .good .row b.near{color:var(--good)}
+.tug .row small{display:block;font-size:11.5px;color:var(--muted)}
+.tug .met{font-size:12.5px;color:var(--muted);display:flex;gap:6px;align-items:flex-start;line-height:1.55}
+.tug .met svg{flex:none;margin-top:.3em}
+.tug .now{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px}
+.tug .now .ic svg{width:36px;height:36px}
+.tug .now b{font-size:17px;color:var(--s1)}
+.tug .now .t{font-size:11.5px;color:var(--muted);line-height:1.5}
+.cscale{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.cscale p{margin:0;font-size:13.5px}
+.cscale .bar{position:relative;height:30px;margin:4px 6px 0}
+.cscale .bar i{position:absolute;left:0;right:0;top:11px;height:8px;border-radius:4px;background:linear-gradient(90deg,#c4572f 0%,#efe9df 30%,#efe9df 70%,#3f8a63 100%)}
+.cscale .bar b{position:absolute;top:2px;width:4px;height:26px;margin-left:-2px;border-radius:2px;background:var(--ink)}
+.cscale .lb{display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:1.5}
+.cscale .lb span:nth-child(2){text-align:center}.cscale .lb span:last-child{text-align:right}
+.cscale .lb .b{color:var(--s2)}.cscale .lb .g{color:var(--good)}
+.tug .badges{display:flex;gap:6px 8px;flex-wrap:wrap;font-size:12.5px}
+.tug .focus{margin:0;font-size:13.5px;line-height:1.65}
+.tug .fine{margin:0;font-size:11.5px;color:var(--muted);line-height:1.6}
+.sig .new{flex:none;font-style:normal;font-size:10.5px;font-weight:700;color:#fff;background:var(--good);border-radius:4px;padding:0 5px;margin-top:.35em;line-height:1.6}
+.sig .new.bad{background:var(--bad)}
+@media (max-width:620px){
+  .stage .wx{width:52px;height:52px}.stage .wx svg{width:32px;height:32px}
+  .stage .run{display:none}
+  .scale .wxw{display:none}
+  .tug{padding:14px}
+  .tug .cols{grid-template-columns:1fr;order:2}
+  .tug .cscale{order:1}
+  .tug .badges,.tug .focus,.tug .fine{order:3}
+  .tug .now{flex-direction:row;flex-wrap:wrap;gap:4px 8px;justify-content:flex-start;text-align:left}
+  .tug .now .ic svg{width:26px;height:26px}
+  .tug .now .t br{display:none}
+  .tug .side.good>p{text-align:left}
+}
 .summary{margin:12px 0 0;display:grid;gap:6px}
 .summary div{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
   border-radius:10px;padding:9px 12px;font-size:14.5px;line-height:1.6}
@@ -164,7 +230,7 @@ html.embed .sig.off{display:none}
 <header class="site-hd"><div class="in"><a class="brand" href="index.html">FinVogue</a><nav class="site-nav" aria-label="サイト内メニュー"><a href="index.html" aria-current="page"><span class="lg">マーケット・ストレス・</span>モニター</a><a href="links.html"><span class="lg">マーケット・</span>ダッシュボード</a><a href="about.html">このページについて</a></nav></div></header>
 <div class="wrap">
   <header>
-    <h1>マーケット・ストレス・モニター</h1>
+    <h1>今日の市場ストレス</h1>
     <div class="meta num" id="meta">読み込み中…</div>
   </header>
   <div class="embed-meta num" id="emeta"></div>
@@ -204,7 +270,7 @@ html.embed .sig.off{display:none}
   function markTerms(root){
     var re=new RegExp("("+TERMS.map(function(t){return t.replace(/[.*+?^${}()|[\]\\\/]/g,"\\$&");}).join("|")+")");
     var used={};   // ページ全体で各用語の最初の1回だけに付ける(点線だらけにしない)
-    root.querySelectorAll(".head,.summary span,.cp .lab span,.sig span:last-child,.analysis").forEach(function(block){
+    root.querySelectorAll(".head,.summary span,.cp .lab span,.sig .lb,.tug .row>span,.tug .box h4,.analysis").forEach(function(block){
       var walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT,null), nodes=[], n;
       while((n=walker.nextNode())){ if(!n.parentNode.closest(".term,a")) nodes.push(n); }
       nodes.forEach(function(node){
@@ -271,23 +337,101 @@ html.embed .sig.off{display:none}
     return [{k:"次の焦点",v:c.label+"："+c.meaning},{k:"見るべき数字",v:c.label+" — "+c.distance}];
   }
 
-  function render(d){
+  // 段階の天気アイコン（0 晴れ・1 くもり・2 雨・3 嵐）
+  var WXN=["晴れ","くもり","雨","嵐"];
+  var WXP='fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+  var CLOUD='<path d="M7 15h10a3.6 3.6 0 0 0 .4-7.18A5 5 0 0 0 7.85 8.9 3.05 3.05 0 0 0 7 15z"/>';
+  var WXI=[
+    '<svg viewBox="0 0 24 24" '+WXP+'><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg>',
+    '<svg viewBox="0 0 24 24" '+WXP+'><circle cx="8" cy="8" r="3"/><path d="M8 2.5v1.2M3.3 4.3l.85.85M2.5 8h1.2M12.7 4.3l-.85.85"/><path d="M8.5 19.5h8.5a3.6 3.6 0 0 0 .4-7.18 5 5 0 0 0-9.55 1.1 3.05 3.05 0 0 0 .65 6.08z"/></svg>',
+    '<svg viewBox="0 0 24 24" '+WXP+'>'+CLOUD+'<path d="M9 18l-1 2M13 18l-1 2M17 18l-1 2"/></svg>',
+    '<svg viewBox="0 0 24 24" '+WXP+'>'+CLOUD+'<path d="M12.5 15.5 10.5 19h3l-2 3.5"/></svg>'];
+  var PLAIN=["大きなストレスは見られない状態です。","調整のサインはあるが、全面的な崩れではない状態です。",
+    "株価の安値割れと恐怖指数の上昇が重なっている状態です。","信用不安と恐怖指数の急上昇が重なる、暴落型の状態です。"];
+  var CHECK='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>';
+  function pctTxt(x){if(x==null)return "—";var a=Math.abs(x);return (x<0?"↓ ":"↑ ")+"約"+(a<10?a.toFixed(1):Math.round(a))+"%";}
+
+  // 次の分岐点 ― いまの綱引き（crash-monitor の判定ルールで計算した tug.json から描く）
+  function renderTug(T,d,s){
+    function nearest(list){var m=null;list.forEach(function(c){if(!c.met&&c.dist!=null&&(m==null||Math.abs(c.dist)<m))m=Math.abs(c.dist);});return m;}
+    var wAll=[];(T.worse||[]).forEach(function(r){wAll=wAll.concat(r.conds);});wAll=wAll.concat(T.caution||[]);
+    var gAll=((T.better||{}).conds||[]).concat(T.other_good||[]);
+    var wN=nearest(wAll), gN=nearest(gAll);
+    function row(c,nearV){
+      if(c.met) return '<div class="met">'+CHECK+'<span>'+esc(c.label)+'（成立済み）</span></div>';
+      var alt="";
+      if(c.alts&&c.alts.length>1){var a=c.alts.filter(function(x){return x.dist!=null;}).sort(function(x,y){return Math.abs(x.dist)-Math.abs(y.dist);})[0];
+        if(a) alt='<small>近いのは'+esc(a.name)+'</small>';}
+      var nr=(c.dist!=null&&nearV!=null&&Math.abs(c.dist)===nearV)?' class="near"':'';
+      return '<div class="row"><span>'+esc(c.label)+alt+'</span><b'+nr+'>'+pctTxt(c.dist)+'</b></div>';
+    }
+    var worse=(T.worse||[]).slice().sort(function(a,b){return b.target-a.target;}).map(function(r){
+      return '<div class="box"><h4>'+esc(r.label)+'まで <em>あと'+r.remaining+'条件</em></h4>'+r.conds.map(function(c){return row(c,wN);}).join("")+'</div>';}).join("");
+    if(T.caution&&T.caution.length) worse+='<div class="box"><div class="k">その手前の注意</div>'+T.caution.map(function(c){return row(c,wN);}).join("")+'</div>';
+    var b=T.better||{conds:[]};
+    var better='<div class="box"><h4>回復局面まで <em>'+(b.remaining>0?'あと'+b.remaining+'つ':'条件がそろっています')+'</em></h4>'+
+      '<div class="k2">回復サインが'+b.need+'つそろうと回復局面（今は'+b.have+'/'+b.conds.length+'）'+(b.needs_stage_le1?'。段階1以下に戻ることも条件':'')+'</div>'+
+      b.conds.map(function(c){return c.met?'<div class="met">'+CHECK+'<span>'+esc(c.label)+'（点灯済み）</span></div>':row(c,gN);}).join("")+'</div>';
+    if(T.other_good&&T.other_good.length) better+='<div class="box"><div class="k">そのほかの改善</div>'+T.other_good.map(function(c){return row(c,gN);}).join("")+'</div>';
+    var now='<div class="now"><span class="ic" style="color:var(--s1)">'+WXI[s]+'</span><span class="t">いま</span><b>段階'+s+'</b><span class="t" id="tmax"></span></div>';
+    var h='<section class="card tug"><h2 style="margin:0;padding-left:9px;border-left:4px solid var(--ink)">次の分岐点 ― いまの綱引き</h2>'+
+      '<p class="sub">条件がそろうと局面が変わります。左右とも「あと何条件・どれだけの距離」で比べています。過熱側の分岐は、近づいたときだけ表示します。</p>'+
+      '<div class="cols"><div class="side bad"><p>← 悪化の局面へ</p>'+worse+'</div>'+now+'<div class="side good"><p>回復の局面へ →</p>'+better+'</div></div>';
+    if(T.heat&&T.heat.length){
+      h+='<div class="side heat"><p>過熱への分岐</p><div class="box">'+T.heat.map(function(x){
+        return x.met?'<div class="met">'+CHECK+'<span>'+esc(x.label)+'（点灯）</span></div>':
+          '<div class="row"><span>'+esc(x.label)+'</span><b>いま '+esc(x.now)+'（基準 '+esc(x.level)+'）</b></div>';}).join("")+'</div></div>';
+    }
+    if(T.credit){var c=T.credit;
+      h+='<div class="cscale"><p><b>綱の中心は信用（HYG/IEF）</b>　悪化の境目と回復の境目の間のどこにいるか</p>'+
+        '<div class="bar" role="img" aria-label="信用の位置"><i></i><b style="left:'+(c.pos*100).toFixed(1)+'%"></b></div>'+
+        '<div class="lb num"><span>60日安値 '+c.low.toFixed(4)+'<br><span class="b">割れると段階3の条件 '+pctTxt(c.to_low)+'</span></span>'+
+        '<span>いま<br>'+c.now.toFixed(4)+'</span>'+
+        '<span>50日線 '+c.ma50.toFixed(4)+'<br><span class="g">超えると回復サイン '+pctTxt(c.to_ma50)+'</span></span></div></div>';}
+    var badges=[];
+    if(T.bottom&&T.bottom.on>0) badges.push('<span class="chip">急なパニックは沈静化（底打ちサイン '+T.bottom.on+'/'+T.bottom.total+'）</span>');
+    if(badges.length) h+='<div class="badges">'+badges.join("")+'</div>';
+    var foc=Array.isArray(d.summary)&&d.summary[1]; if(foc&&typeof foc==="object") foc=foc.text;
+    if(foc) h+='<p class="focus"><b>焦点</b>　'+esc(String(foc).replace(/^(次の|今夜の|今日の)?焦点は[、，]?/,""))+'</p>';
+    h+='<p class="fine">距離は今の値からの変化率です。指標ごとに動きやすさが違います（VIXは1日で数%動くこともあり、信用の0.6%はそれより重い）。確率や売買の推奨ではありません。</p></section>';
+    return h;
+  }
+
+  function render(d,T){
     var s=Math.max(0,Math.min(3,d.stage|0));
-    var metaTxt="更新 "+(d.updated||"")+(d.edition?"（"+d.edition+"）":"")+(d.us_date?" ／ 米国の基準日 "+d.us_date:"");
+    if(T&&(T.us_date!==d.us_date||T.edition!==d.edition||(T.stage|0)!==s)) T=null;  // 別の回のデータは使わない
+    var metaTxt=("更新 "+(d.updated||"")+(d.edition?"（"+d.edition+"）":"")+(d.us_date?" ／ 米国の基準日 "+d.us_date:"")).replace(/(\d)-(\d)/g,"$1\u2011$2");
     document.getElementById("meta").textContent=metaTxt;
     document.getElementById("emeta").textContent=metaTxt;
     var h=[];
-    h.push('<section class="stage st'+s+'"><div class="lv">現在の判定（4段階）</div>'+
+    h.push('<section class="stage st'+s+'"><div class="top"><div class="wx">'+WXI[s]+'</div>'+
+      '<div class="main"><div class="lv">現在の判定（4段階）・'+WXN[s]+'</div>'+
       '<div class="name">段階'+s+'　'+esc(d.stage_label||STAGES[s])+'</div>'+
+      '<div class="plain">'+PLAIN[s]+'</div></div><div class="run" id="hrun" hidden></div></div>'+
       '<div class="head">'+esc(d.headline)+'</div>'+
       '<div class="scale">'+[0,1,2,3].map(function(i){
-        return '<div class="'+(i===s?"cur":(i<s?"past":""))+'">'+i+' '+STAGES[i]+'</div>';}).join("")+'</div></section>');
+        return '<div class="'+(i===s?"cur":(i<s?"past":""))+'">'+i+' '+STAGES[i]+'<span class="wxw">（'+WXN[i]+'）</span></div>';}).join("")+'</div></section>');
+    h.push('<div id="hist"></div>');
+    // 前回からの変化（tug.json の changes）
+    var NEWS={};
+    if(T&&T.changes){
+      var ch=[];
+      if(T.prev_stage!=null&&T.prev_stage!==s) ch.push('<span class="chip '+(s>T.prev_stage?"bad":"good")+'">段階'+T.prev_stage+'→'+s+'</span>');
+      (T.changes.on||[]).forEach(function(x){NEWS[x.label]=x.group;
+        ch.push('<span class="chip '+(x.group==="stress"?"bad":(x.group==="extreme"?"":"good"))+'">点灯：'+esc(x.label)+'</span>');});
+      (T.changes.off||[]).forEach(function(x){ch.push('<span class="chip">消灯：'+esc(x.label)+'</span>');});
+      if(T.prev_stage!=null&&T.prev_stage===s) ch.push('<span class="chip">段階：変わらず</span>');
+      if(!(T.changes.on||[]).length&&!(T.changes.off||[]).length) ch.push('<span class="chip">点灯・消灯：なし</span>');
+      h.push('<div class="chg"><span class="k">前回からの変化</span>'+ch.join("")+'</div>');
+    }
+    if(T){ h.push(renderTug(T,d,s)); }
+    else {
     var sl=summaryLines(d);
     if(sl.length) h.push('<div class="summary">'+sl.map(function(x){
       return '<div><b>'+esc(x.k)+'</b><span>'+esc(x.v)+'</span></div>';}).join("")+'</div>');
-    h.push('<div id="hist"></div>');
+    }
 
-    if(d.checkpoints&&d.checkpoints.length){
+    if(!T&&d.checkpoints&&d.checkpoints.length){
       // 悪化・回復・過熱の分類ごとにまとめ、各分類の中は距離の近い順に並べる
       var GROUPS=[{k:"bad",t:"悪化への分岐",b:"悪化"},{k:"good",t:"回復への分岐",b:"改善"},{k:"heat",t:"過熱への分岐",b:"過熱"},{k:"",t:"その他",b:""}];
       function near(c){var m=String(c.distance||"").match(/(\d+(?:\.\d+)?)\s*%/);return m?parseFloat(m[1]):1e9;}
@@ -316,7 +460,8 @@ html.embed .sig.off{display:none}
       h.push('<h2>シグナルの点灯状況</h2><div class="groups">'+d.signal_groups.map(function(g){
         var sigs=g.signals||[], on=sigs.filter(function(x){return x.on;}).length;
         return '<div class="card grp'+(g.positive?" positive":"")+'"><h3><span>'+esc(g.name)+'</span><span class="cnt">'+on+' / '+sigs.length+' 点灯</span></h3>'+
-          '<div class="sigs">'+sigs.map(function(x){return '<div class="sig '+(x.on?"on":"off")+'"><span class="dot"></span><span>'+esc(x.label)+'</span></div>';}).join("")+'</div>'+
+          '<div class="sigs">'+sigs.map(function(x){var nw=(x.on&&NEWS[x.label])?'<em class="new'+(NEWS[x.label]==="stress"?" bad":"")+'">NEW</em>':'';
+          return '<div class="sig '+(x.on?"on":"off")+'"><span class="dot"></span><span class="lb">'+esc(x.label)+'</span>'+nw+'</div>';}).join("")+'</div>'+
           (EMBED&&on===0?'<div class="none">点灯なし</div>':'')+'</div>';
       }).join("")+'</div>');
     }
@@ -332,7 +477,7 @@ html.embed .sig.off{display:none}
       if(EMBED) h.push('<details class="more"><summary>参考にしたニュース</summary>'+src+'</details>');
       else h.push('<h2>参考にしたニュース</h2>'+src);
     }
-    if(EMBED) h.push('<a class="full-link" href="'+FULL_URL+'" target="_blank" rel="noopener noreferrer">詳しい分析と元のレポートを開く<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>');
+    if(EMBED) h.push('<a class="full-link" href="'+FULL_URL+'" target="_blank" rel="noopener noreferrer">詳しい分析とデータを開く<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>');
     var app=document.getElementById("app"); app.innerHTML=h.join(""); markTerms(app);
   }
 
@@ -343,12 +488,12 @@ html.embed .sig.off{display:none}
   if(EMBED){
     // 埋め込みでは元のレポートを別タブで開く(埋め込み枠の中で長いページを二重にスクロールさせない)
     tabs.innerHTML='<a class="cur" href="#">分析</a>'+
-      '<a href="'+FILES.morning+'" target="_blank" rel="noopener noreferrer">朝版レポート<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>'+
-      '<a href="'+FILES.evening+'" target="_blank" rel="noopener noreferrer">夕方版レポート<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>';
+      '<a href="'+FILES.morning+'" target="_blank" rel="noopener noreferrer">詳しいデータ（朝）<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>'+
+      '<a href="'+FILES.evening+'" target="_blank" rel="noopener noreferrer">詳しいデータ（夕）<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>';
     tabs.firstChild.addEventListener("click",function(e){e.preventDefault();});
   } else {
     tabs.innerHTML='<a href="#analysis" data-tab="analysis">分析</a>'+
-      '<a href="#morning" data-tab="morning">朝版レポート</a><a href="#evening" data-tab="evening">夕方版レポート</a>';
+      '<a href="#morning" data-tab="morning">詳しいデータ（朝）</a><a href="#evening" data-tab="evening">詳しいデータ（夕）</a>';
   }
 
   var metaText="", cache={};
@@ -364,7 +509,7 @@ html.embed .sig.off{display:none}
         .replace(/@media\s*\(prefers-color-scheme:\s*dark\)\s*\{[^{}]*\{[^{}]*\}\s*\}/g,"").replace(/:root/g,":host").replace(/(^|[}\s])body\s*\{/g,"$1.rbody{");
       doc.querySelectorAll("script,style,link").forEach(function(x){x.remove();});
       var title=(doc.querySelector("h1")||{}).textContent||"";
-      host.innerHTML='<div class="rep-meta">'+esc(LABEL[tab])+'の元レポート'+
+      host.innerHTML='<div class="rep-meta">詳しいデータ（'+esc(LABEL[tab])+'・機械的な判定の全項目）'+
         ' ／ <a href="'+FILES[tab]+'" target="_blank" rel="noopener noreferrer">別のタブで開く</a></div>';
       var box=document.createElement("div"); box.className="report-host"; host.appendChild(box);
       var root=box.attachShadow({mode:"open"});
@@ -399,6 +544,11 @@ html.embed .sig.off{display:none}
     for(var i=n-2;i>=0&&days[i].stage===last.stage;i--)run++;
     var cnt=[0,0,0,0];days.forEach(function(x){cnt[x.stage]++;});
     var runTxt=(run>=n?n+"日以上":run+"日目");
+    var hr=document.getElementById("hrun");
+    if(hr){hr.innerHTML='段階'+last.stage+'が続いて<b class="num">'+(run>=n?n+'<small>日以上</small>':run+'<small>日目</small>')+'</b>';hr.hidden=false;}
+    var mx=Math.max.apply(null,days.map(function(x){return x.stage;})), tm=document.getElementById("tmax");
+    if(tm&&mx>last.stage){var md2=days.filter(function(x){return x.stage===mx;}).slice(-2).map(function(x){return md(x.date);});
+      tm.innerHTML='直近'+n+'営業日の最高は<br>段階'+mx+'（'+md2.join('・')+'）';}
     var bars=days.map(function(x,i){
       var lab=md(x.date)+"　段階"+x.stage+" "+STAGES[x.stage]+(x.provisional?"（暫定）":"");
       return '<i class="h'+x.stage+(x.provisional?" pv":"")+'" data-i="'+i+'" title="'+esc(lab)+'" aria-label="'+esc(lab)+'"></i>';
@@ -430,9 +580,12 @@ html.embed .sig.off{display:none}
     });
   }
 
+  var tugP=fetch("tug.json?t="+Date.now(),{cache:"no-store"})
+    .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
   fetch("latest.json?t="+Date.now(),{cache:"no-store"})
     .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-    .then(function(d){render(d);metaText=document.getElementById("meta").textContent;show();loadHist();var reveal=function(){document.documentElement.classList.remove("loading");};var t0=(location.hash||"").slice(1);if(cache[t0]){cache[t0].then(function(){setTimeout(reveal,0);},reveal);}else{reveal();}})
+    .then(function(d){return tugP.then(function(T){return {d:d,T:T};});})
+    .then(function(x){var d=x.d;render(d,x.T);metaText=document.getElementById("meta").textContent;show();loadHist();var reveal=function(){document.documentElement.classList.remove("loading");};var t0=(location.hash||"").slice(1);if(cache[t0]){cache[t0].then(function(){setTimeout(reveal,0);},reveal);}else{reveal();}})
     .catch(function(){document.getElementById("app").innerHTML='<div class="err">データを読み込めませんでした。時間をおいて再読み込みしてください。</div>';
       document.getElementById("meta").textContent="";show();document.documentElement.classList.remove("loading");});
 })();
