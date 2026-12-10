@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-11 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-10",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "米株が約3%急落しVIXは26台、期間構造が再び逆転。段階1は継続だが、信用指標は60日安値の目前",
+ "summary": [
+  "段階1「注意」が継続。米株が約3%急落し、恐怖指数VIXは26台に上昇",
+  "信用指標（HYG/IEF）が60日安値を保てるかと、きょうの日本のメジャーSQ",
+  "信用は60日安値まであと約0.02%、S&P500の60日安値まではあと約2.3%"
+ ],
+ "analysis_html": "<p>10日の米国市場は、S&amp;P500が2.91%安の7,046、ナスダック総合が3.03%安、ダウ平均が1,586ドル安と全面安でした。前日のFOMCで2回目の利上げ（0.25%）が決まった直後に、11月CPIでコア指数の前年比が2.9%と高止まり、さらにエヌビディアが出資するAIインフラ企業がデータセンターの建設を資金調達のため停止したと伝わり、AI投資の資金繰りへの警戒が広がりました。半導体ETFは5%超下げ、金も4%超下げる換金売りの動きが出ています。</p><p>判定は段階1のままですが、VIXは26台に上がり、VIX期間構造は1.0を超えて再び逆転しました。暴落型（段階3）の条件のうち、期間構造の逆転と株価・高配当株の弱さはすでにそろっており、残るのは信用（HYG/IEF）の60日安値割れだけです。その差はあと約0.02%しかありません。一方、最も格付けの低い社債の利回り差は高止まりしたまま、大きな悪化もしていません。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）</li><li>S&amp;P500の60日安値（あと約2.3%下）。割れると段階2</li><li>VIXが30を超えると、底打ちサイン「30超えのあと30を下回る」が消える（あと約14%）</li><li>きょう11日は日本のメジャーSQ。日銀会合は17〜18日で、利上げが有力と報じられている</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.02%下",
+   "meaning": "割れると暴落型（段階3）の条件がすべてそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.9%上",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約2.3%下",
+   "meaning": "割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97",
+   "distance": "あと約4.5%下",
+   "meaning": "下回ると底打ちサイン「逆転の解消」が再点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約4.6%上",
+   "meaning": "上回るとストレスのサインが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "VIXと30",
+   "distance": "あと約14%上",
+   "meaning": "超えると底打ちサインが1つ消え、パニック再燃",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": true
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": false
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dow Plunges 1,586 Points as Inflation, AI Debt Fears Hit Wall Street a Day After Fed Rate Hike（political.org）",
+   "url": "https://political.org/2026/12/10/dow-plunges-1586-points-as-inflation-ai-debt-fears-hit-wall-street-a-day-after-fed-rate-hike/"
+  },
+  {
+   "title": "S&P 500 Closes 2.91% Lower at 7,046.57 as AI Fears Spread（ad-hoc-news）",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-closes-2-91-prozent-lower-at-7-046-57-as-ai-fears-spread/70663993"
+  },
+  {
+   "title": "米CPIは日経先物12月限の取引終了後に出る──FOMCとメジャーSQが重なる来週の時刻表（note）",
+   "url": "https://note.com/junwatanabe72/n/n33ac4dcfb70e"
+  },
+  {
+   "title": "日銀、1・5%に今月利上げへ（熊本日日新聞・共同）",
+   "url": "https://kumanichi.com/articles/2065682"
+  }
+ ]
+}
