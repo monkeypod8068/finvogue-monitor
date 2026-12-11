@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11 08:06",
- "edition": "朝版",
+ "updated": "2026-12-11 12:20",
+ "edition": "夕方版",
  "us_date": "2026-12-10",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "米株が約3%急落しVIXは26台、期間構造が再び逆転。段階1は継続だが、信用指標は60日安値の目前",
+ "headline": "日経平均は2,249円安で5万7,500円台。米先物も続落し、信用指標は60日安値まであと約0.02%の瀬戸際",
  "summary": [
-  "段階1「注意」が継続。米株が約3%急落し、恐怖指数VIXは26台に上昇",
-  "信用指標（HYG/IEF）が60日安値を保てるかと、きょうの日本のメジャーSQ",
+  "段階1「注意」が継続。日経平均は3.8%安、米株先物も小幅安で始まる気配",
+  "信用指標（HYG/IEF）が60日安値を割り込まず今夜の米市場を終えられるか",
   "信用は60日安値まであと約0.02%、S&P500の60日安値まではあと約2.3%"
  ],
- "analysis_html": "<p>10日の米国市場は、S&amp;P500が2.91%安の7,046、ナスダック総合が3.03%安、ダウ平均が1,586ドル安と全面安でした。前日のFOMCで2回目の利上げ（0.25%）が決まった直後に、11月CPIでコア指数の前年比が2.9%と高止まり、さらにエヌビディアが出資するAIインフラ企業がデータセンターの建設を資金調達のため停止したと伝わり、AI投資の資金繰りへの警戒が広がりました。半導体ETFは5%超下げ、金も4%超下げる換金売りの動きが出ています。</p><p>判定は段階1のままですが、VIXは26台に上がり、VIX期間構造は1.0を超えて再び逆転しました。暴落型（段階3）の条件のうち、期間構造の逆転と株価・高配当株の弱さはすでにそろっており、残るのは信用（HYG/IEF）の60日安値割れだけです。その差はあと約0.02%しかありません。一方、最も格付けの低い社債の利回り差は高止まりしたまま、大きな悪化もしていません。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）</li><li>S&amp;P500の60日安値（あと約2.3%下）。割れると段階2</li><li>VIXが30を超えると、底打ちサイン「30超えのあと30を下回る」が消える（あと約14%）</li><li>きょう11日は日本のメジャーSQ。日銀会合は17〜18日で、利上げが有力と報じられている</li></ul>",
+ "analysis_html": "<p>11日の東京市場は、日経平均が前日比2,249円安の57,564円と急反落しました。米国でAI向けデータセンターの建設停止が伝わり、AI投資の資金繰りへの警戒と米半導体株安が波及。ファーストリテイリングと半導体関連の値がさ株が指数を大きく押し下げ、プライム市場の約86%が値下がりしました。売買代金は約7.8兆円で、時価総額比は約0.6%と、底の目安とされる1%には届いていません。</p><p>米国の寄り付き前、S&amp;P500先物は0.6%前後、ナスダック100先物は1%前後の下落です。判定は段階1のままですが、暴落型（段階3）の条件のうち、残るのは信用（HYG/IEF）の60日安値割れだけで、その差はあと約0.02%です。今夜これを割ると、明朝の判定は段階3に変わります。一方でVIXは26台と30を下回っており、底打ちサインの「30超えのあと30を下回る」は点灯を保っています。今夜は大きな経済指標がなく、FRB高官の発言とAI関連の資金調達のニュースが材料です。</p><h3>今夜の見どころ</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）。割れると段階3</li><li>S&amp;P500の60日安値（あと約2.3%下）。割れると段階2の条件もそろう</li><li>VIXが30を超えるか（あと約14%）。超えると底打ちサインが1つ消える</li><li>FRB高官の発言（9日のFOMCは利上げ）と、AI向けデータセンターの資金調達をめぐる報道</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）と60日安値",
@@ -32,7 +32,7 @@
   },
   {
    "label": "VIX期間構造（VIX/VIX3M）と0.97",
-   "distance": "あと約4.5%下",
+   "distance": "あと約4.4%下",
    "meaning": "下回ると底打ちサイン「逆転の解消」が再点灯",
    "dir": "good"
   },
@@ -155,20 +155,24 @@
  ],
  "sources": [
   {
-   "title": "Dow Plunges 1,586 Points as Inflation, AI Debt Fears Hit Wall Street a Day After Fed Rate Hike（political.org）",
-   "url": "https://political.org/2026/12/10/dow-plunges-1586-points-as-inflation-ai-debt-fears-hit-wall-street-a-day-after-fed-rate-hike/"
+   "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅反落（財経新聞・フィスコ）",
+   "url": "https://www.zaikei.co.jp/article/20261211/881898.html"
   },
   {
-   "title": "S&P 500 Closes 2.91% Lower at 7,046.57 as AI Fears Spread（ad-hoc-news）",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-closes-2-91-prozent-lower-at-7-046-57-as-ai-fears-spread/70663993"
+   "title": "日経平均大引け：前日比2249.43円安の57564.61円（ザイFX！）",
+   "url": "https://zai.diamond.jp/articles/-/500640"
   },
   {
-   "title": "米CPIは日経先物12月限の取引終了後に出る──FOMCとメジャーSQが重なる来週の時刻表（note）",
-   "url": "https://note.com/junwatanabe72/n/n33ac4dcfb70e"
+   "title": "来週の日経平均見通し（外為どっとコム マネ育チャンネル）",
+   "url": "https://www.gaitame.com/media/entry/2026/12/11/163800"
   },
   {
-   "title": "日銀、1・5%に今月利上げへ（熊本日日新聞・共同）",
-   "url": "https://kumanichi.com/articles/2065682"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+  },
+  {
+   "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall（Benzinga）",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus"
   }
  ]
 }

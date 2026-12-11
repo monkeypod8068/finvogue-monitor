@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 08:06",
+ "updated": "2026-12-11 12:20",
  "us_date": "2026-12-10",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -148,35 +148,8 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "vix_high",
-    "label": "VIXが22以上",
-    "group": "stress"
-   },
-   {
-    "key": "term_inv",
-    "label": "VIX期間構造の逆転",
-    "group": "stress"
-   },
-   {
-    "key": "schd_weak",
-    "label": "高配当株ETFが50日線割れ",
-    "group": "stress"
-   }
-  ],
-  "off": [
-   {
-    "key": "bt_term",
-    "label": "期間構造の逆転が解消",
-    "group": "bottom"
-   },
-   {
-    "key": "rc_beta",
-    "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
-    "group": "recovery"
-   }
-  ]
+  "on": [],
+  "off": []
  },
  "prev_stage": 1
 }
