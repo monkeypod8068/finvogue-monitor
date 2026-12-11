@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 12:20",
- "us_date": "2026-12-10",
- "edition": "夕方版",
+ "updated": "2026-12-12 08:06",
+ "us_date": "2026-12-11",
+ "edition": "朝版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -12,16 +12,16 @@
     {
      "label": "S&P500か半導体ETFの60日安値割れ",
      "met": false,
-     "dist": -2.33,
+     "dist": -2.6,
      "alts": [
       {
        "name": "S&P500の60日安値",
-       "dist": -2.33,
+       "dist": -2.6,
        "met": false
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -4.74,
+       "dist": -7.76,
        "met": false
       }
      ]
@@ -33,13 +33,13 @@
      "alts": [
       {
        "name": "VIX22",
-       "dist": -16.13,
+       "dist": -5.38,
        "met": true
       },
       {
        "name": "期間構造1.0",
-       "dist": -1.52,
-       "met": true
+       "dist": 4.17,
+       "met": false
       }
      ]
     }
@@ -58,8 +58,8 @@
     },
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
-     "met": true,
-     "dist": null,
+     "met": false,
+     "dist": 4.17,
      "alts": []
     },
     {
@@ -69,56 +69,61 @@
      "alts": [
       {
        "name": "S&P500の200日線",
-       "dist": 4.64,
+       "dist": 4.36,
        "met": true
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": 0.55,
+       "dist": 1.62,
        "met": true
       }
      ]
     }
    ],
-   "remaining": 1
+   "remaining": 2
   }
  ],
- "caution": [],
+ "caution": [
+  {
+   "label": "期間構造が0.97超え（底打ちサイン「逆転の解消」が消える）",
+   "dist": 1.05
+  }
+ ],
  "better": {
   "label": "回復局面",
   "need": 3,
-  "have": 0,
-  "remaining": 3,
+  "have": 1,
+  "remaining": 2,
   "needs_stage_le1": false,
   "conds": [
    {
+    "label": "高ベータ株の反転",
+    "met": true,
+    "dist": null,
+    "alts": []
+   },
+   {
     "label": "信用（HYG/IEF）の50日線回復",
     "met": false,
-    "dist": 1.94,
+    "dist": 1.88,
     "alts": []
    },
    {
     "label": "期間構造が0.90未満",
     "met": false,
-    "dist": -11.37,
+    "dist": -6.25,
     "alts": []
    },
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 23.4,
+    "dist": 18.59,
     "alts": []
    },
    {
     "label": "VIXが200日線を下回る",
     "met": false,
-    "dist": -27.93,
-    "alts": []
-   },
-   {
-    "label": "高ベータ株の反転",
-    "met": false,
-    "dist": null,
+    "dist": -18.7,
     "alts": []
    }
   ]
@@ -126,30 +131,47 @@
  "other_good": [
   {
    "label": "S&P500の200日線回復（ストレスが1つ消える）",
-   "dist": 4.64
+   "dist": 4.36
   },
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 27.47
+   "dist": 23.45
   }
  ],
  "heat": [],
  "credit": {
   "low": 0.8297,
-  "now": 0.8299,
-  "ma50": 0.846,
-  "pos": 0.012,
+  "now": 0.8298,
+  "ma50": 0.8454,
+  "pos": 0.009,
   "to_low": -0.02,
-  "to_ma50": 1.94
+  "to_ma50": 1.88
  },
  "bottom": {
-  "on": 1,
+  "on": 2,
   "total": 3
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [],
-  "off": []
+  "on": [
+   {
+    "key": "bt_term",
+    "label": "期間構造の逆転が解消",
+    "group": "bottom"
+   },
+   {
+    "key": "rc_beta",
+    "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+    "group": "recovery"
+   }
+  ],
+  "off": [
+   {
+    "key": "term_inv",
+    "label": "VIX期間構造の逆転",
+    "group": "stress"
+   }
+  ]
  },
  "prev_stage": 1
 }

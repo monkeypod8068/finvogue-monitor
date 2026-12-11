@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-12 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-11",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "半導体の反発でVIXは23台に低下し、期間構造の逆転も解消。ただ信用指標は60日安値まであと約0.02%の瀬戸際が続く",
+ "summary": [
+  "段階1「注意」が継続。半導体が反発し、恐怖指数（VIX）は23台に低下",
+  "信用指標（HYG/IEF）が60日安値を保てるか。来週は日銀会合と米小売売上高",
+  "信用は60日安値まであと約0.02%、S&P500の60日安値まではあと約2.6%"
+ ],
+ "analysis_html": "<p>11日の米国市場は、S&amp;P500が0.3%高の7,066と小反発しました。前日はAI向けデータセンターの建設停止と、9日のFOMCでの利上げ・インフレ指標が重なって2.9%安と大きく売られましたが、ブロードコムが好調なAI半導体の見通しで約9%上昇し、半導体ETFは3%超反発。原油の急落も追い風になりました。VIXは23台に下がり、期間構造（VIX/VIX3M）は0.96と逆転が解消し、底打ちサインは3つ中2つに戻りました。高ベータ株の反転で回復サインも1つ点灯しています。</p><p>一方で信用指標（HYG/IEF）は60日安値まであと約0.02%と、ほぼ横ばいの瀬戸際です。ここを割り、期間構造が再び1.0を超えると暴落型（段階3）の条件がそろいます。最も格付けの低い社債の利回り差も高止まりしています。S&amp;P500は200日線を約4%下回り、60日安値まではあと約2.6%です。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）</li><li>期間構造が0.97を超えて底打ちサインが消えないか（あと約1.0%）</li><li>信用が50日線を回復するか（あと約1.9%）。回復なら回復サインが2つに</li><li>来週は米PPI・小売売上高、日銀会合（17〜18日、利上げ観測）、米国の月次オプション満期（18日）</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.02%下",
+   "meaning": "割れると暴落型（段階3）の条件が残り1つ（期間構造の逆転）に",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97",
+   "distance": "あと約1.0%上",
+   "meaning": "超えると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.9%上",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約2.6%下",
+   "meaning": "割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約4.2%上",
+   "meaning": "超えると逆転。暴落型（段階3）の条件の1つ",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約4.4%上",
+   "meaning": "上回るとストレスが1つ消える",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips（Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+  },
+  {
+   "title": "S&P 500 -2.91% on AI data center pause and CPI（Swingfolio）",
+   "url": "https://swingfolio.com/daily/us/2026-12-10/afternoon"
+  },
+  {
+   "title": "December Fed Meeting 2026: Updates and Commentary（Kiplinger）",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  },
+  {
+   "title": "来週のドル円見通しと注目経済指標（12/14～12/20）（外為どっとコム マネ育チャンネル）",
+   "url": "https://gaitame.com/media/entry/2026/12/12/055500"
+  },
+  {
+   "title": "日経平均大引け：前日比2249.43円安の57564.61円（ザイFX！）",
+   "url": "https://zai.diamond.jp/articles/-/500640"
+  }
+ ]
+}
