@@ -217,6 +217,35 @@ html.embed .sig.off{display:none}
 .rep-meta a{color:inherit}
 .report-host{display:block;margin:0 -18px}
 .err{color:var(--muted);padding:30px 0;text-align:center}
+/* 朝版・夕方版の役割の表示と、夕方版の「今夜の先読み」（2026-12-12） */
+.ed{display:flex;gap:8px 12px;align-items:baseline;flex-wrap:wrap;margin:14px 0 0;font-size:12.5px;color:var(--muted)}
+.ed b{font-size:12px;letter-spacing:.04em;color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:1px 10px}
+.ed.ev b{color:#3b4a7a;border-color:#3b4a7a}
+.tonight{padding:16px 18px}
+.tonight .pre{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-bottom:12px}
+.tonight .pre span b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.tonight .pre .dn{color:var(--bad)}.tonight .pre .up{color:var(--good)}
+.tn-main{display:flex;gap:14px;align-items:center;border-radius:10px;padding:12px 14px;border:1.5px dashed var(--line);background:#faf8f3}
+.tn-main.h0{border-color:var(--s0);background:var(--s0bg);color:var(--s0)}.tn-main.h1{border-color:var(--s1);background:var(--s1bg);color:var(--s1)}
+.tn-main.h2{border-color:var(--s2);background:var(--s2bg);color:var(--s2)}.tn-main.h3{border-color:var(--s3bg);background:#f6e4e4;color:var(--s3bg)}
+.tn-tbl .pill.h0{background:var(--s0bg);color:var(--s0)}.tn-tbl .pill.h1{background:var(--s1bg);color:var(--s1)}
+.tn-tbl .pill.h2{background:var(--s2bg);color:var(--s2)}.tn-tbl .pill.h3{background:#f6e4e4;color:var(--s3bg);border:1px solid var(--s3bg)}
+.tn-main .tag{display:inline-block;font-size:11px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:2px}
+.tn-main .k{font-size:12px;opacity:.85}.tn-main .v{font-size:20px;font-weight:700;line-height:1.3}
+.tn-main .s{font-size:12.5px;opacity:.85}
+.tn-main .wx{flex:none;width:40px;height:40px}.tn-main .wx svg{width:32px;height:32px}
+.tonight ul{margin:10px 0 4px;padding-left:20px;font-size:13.5px}
+.tn-tbl{display:grid;grid-template-columns:auto auto auto 1fr;gap:0;font-size:13px;margin-top:10px;border-top:1px solid var(--line)}
+.tn-tbl>div{padding:7px 8px;border-bottom:1px solid var(--line)}
+.tn-tbl .th{font-size:11.5px;color:var(--muted);font-weight:600}
+.tn-tbl .r{text-align:right;font-variant-numeric:tabular-nums}
+.tn-tbl .fut{background:#f6f1e3;font-weight:600}
+.tn-tbl .pill{display:inline-block;border-radius:999px;padding:0 8px;font-size:12px;font-weight:600}
+.tn-tbl .cg{font-size:12px;color:var(--muted)}
+.tn-tbl .cg .on{color:var(--bad)}.tn-tbl .cg .off{color:var(--good)}
+.tonight .fn{font-size:11.5px;color:var(--faint);margin-top:10px;line-height:1.6}
+@media (max-width:620px){.tn-tbl{grid-template-columns:auto auto auto}.tn-tbl .cgc{grid-column:1/-1;padding-top:0;border-bottom:1px solid var(--line)}
+  .tn-tbl .cgh{display:none}.tn-tbl>div.nb{border-bottom:none}}
 </style>
 <script>
   // ?embed=1 で開いたときは、Googleサイトへの埋め込み向けの表示にする
@@ -397,21 +426,68 @@ html.embed .sig.off{display:none}
     return h;
   }
 
-  function render(d,T){
+  // 夕方版の「今夜の先読み」(tonight.json。スクリプトが判定ルールから機械的に計算したもの)
+  function mv(x){return x==null?"—":(x>0?"+":(x<0?"−":"±"))+Math.abs(x).toFixed(1)+"%";}
+  function num0(x){return x==null?"—":Math.round(x).toLocaleString("ja-JP");}
+  function renderTonight(N){
+    var h=['<h2>今夜の先読み</h2><div class="card tonight">'];
+    var pre=(N.tokyo||[]).map(function(p){return {n:p.name+"（東京の終値）",m:p.move};})
+      .concat((N.premarket||[]).filter(function(p){return ["ES","NQ","NIY","USDJPY"].indexOf(p.key)>=0;}).map(function(p){return {n:p.name,m:p.move};}));
+    if(pre.length) h.push('<div class="pre">'+pre.map(function(p){
+      return '<span>'+esc(p.n)+' <b class="'+(p.m<0?"dn":(p.m>0?"up":""))+'">'+mv(p.m)+'</b></span>';}).join("")+'</div>');
+    var f=N.futures;
+    if(f){
+      var st=Math.max(0,Math.min(3,f.stage_linked|0));
+      h.push('<div class="tn-main h'+st+'"><div class="wx">'+WXI[st]+'</div><div><div class="k">米国株先物の水準（S&amp;P500換算 '+num0(f.spx)+'、'+mv(N.es_move)+'）のまま今夜引けたら</div>'+
+        '<div class="v">段階'+st+'　'+esc(STAGES[st])+'<span class="tag">仮の判定</span></div>'+
+        '<div class="s">VIXなどが過去の平均的な連動どおりに動いた場合（VIXの目安 約'+(f.vix_linked==null?"—":f.vix_linked)+'）。VIX・信用が動かなければ段階'+(f.stage|0)+'</div></div></div>');
+    } else {
+      h.push('<div class="tn-main"><div><div class="k">米国株先物の気配を取得できなかったため、値動き別の早見表だけを示します。</div></div></div>');
+    }
+    var L=[];
+    function edge(x,up,label){
+      if(x) L.push(label+'、S&amp;P500が<b>'+mv(x.spx_move)+'（'+num0(x.spx)+'）'+(up?'以下':'以上')+'</b>で引けると段階'+x.stage);
+    }
+    edge(N.worse_at_linked,true,"過去の連動どおりなら");
+    edge(N.better_at_linked,false,"過去の連動どおりなら");
+    if(!N.better_at_linked&&!N.better_at) L.push("株価の上昇だけでは段階は下がりません（VIXや期間構造の落ち着きが必要）");
+    if(L.length) h.push('<ul>'+L.map(function(x){return '<li>'+x+'</li>';}).join("")+'</ul>');
+    var rows=(N.scenarios||[]).slice();
+    if(f) rows.push(Object.assign({},f,{_fut:true}));
+    rows.sort(function(a,b){return a.spx_move-b.spx_move;});
+    var t=['<div class="tn-tbl"><div class="th">S&amp;P500の今夜</div><div class="th r">S&amp;P500</div><div class="th">段階</div><div class="th cgh">変わるシグナル</div>'];
+    rows.forEach(function(r,i){
+      var cls=r._fut?" fut":"", st=r.stage_linked|0;
+      var cg=(r.turn_on_linked||[]).map(function(x){return '<span class="on">点灯 '+esc(x)+'</span>';})
+        .concat((r.turn_off_linked||[]).map(function(x){return '<span class="off">消灯 '+esc(x)+'</span>';})).join("、")||"—";
+      t.push('<div class="'+cls.trim()+' nb">'+mv(r.spx_move)+(r._fut?'（先物の水準）':'')+'</div><div class="r'+cls+' nb">'+num0(r.spx)+'</div>'+
+        '<div class="'+cls.trim()+' nb"><span class="pill h'+st+'">段階'+st+'</span></div><div class="cg cgc'+cls+'">'+cg+'</div>');
+    });
+    t.push('</div>');
+    h.push(t.join(""));
+    h.push('<div class="fn">判定ルールを機械的に当てはめた試算です。S&amp;P500は先物の前日比を前日の終値に当てはめた概算。段階は、VIX・期間構造・信用などが「過去の平均的な連動どおり」に動いたと仮定した場合です（実際の動きは日によって大きく違います）。正式な判定は明朝、米国の終値で行います。</div></div>');
+    return h.join("");
+  }
+  function render(d,T,N){
     var s=Math.max(0,Math.min(3,d.stage|0));
     if(T&&(T.us_date!==d.us_date||T.edition!==d.edition||(T.stage|0)!==s)) T=null;  // 別の回のデータは使わない
-    var metaTxt=("更新 "+(d.updated||"")+(d.edition?"（"+d.edition+"）":"")+(d.us_date?" ／ 米国の基準日 "+d.us_date:"")).replace(/(\d)-(\d)/g,"$1\u2011$2");
+    var EV=d.edition==="夕方版";
+    var ED_NAME=EV?"夕方版・今夜の先読み":(d.edition==="朝版"?"朝版・確定値で判定":(d.edition||""));
+    var metaTxt=("更新 "+(d.updated||"")+(ED_NAME?"（"+ED_NAME+"）":"")+(d.us_date?" ／ 米国の基準日 "+d.us_date:"")).replace(/(\d)-(\d)/g,"$1\u2011$2");
     document.getElementById("meta").textContent=metaTxt;
     document.getElementById("emeta").textContent=metaTxt;
     var h=[];
+    h.push(EV?'<div class="ed ev"><b>夕方版｜今夜の先読み</b><span>東京の引けと米国株先物の気配から、今夜の米国を先読みします。段階の判定は明朝の朝版（確定値）で更新します。</span></div>'
+             :'<div class="ed"><b>朝版｜確定値で判定</b><span>米国の終値（確定値）で正式に判定し、確定したことを振り返ります。</span></div>');
     h.push('<section class="stage st'+s+'"><div class="top"><div class="wx">'+WXI[s]+'</div>'+
-      '<div class="main"><div class="lv">現在の判定（4段階）・'+WXN[s]+'</div>'+
+      '<div class="main"><div class="lv">'+(EV?'朝の判定（確定値・4段階）・':'現在の判定（4段階・確定値）・')+WXN[s]+'</div>'+
       '<div class="name">段階'+s+'　'+esc(d.stage_label||STAGES[s])+'</div>'+
-      '<div class="plain">'+PLAIN[s]+'</div></div><div class="run" id="hrun" hidden></div></div>'+
+      '<div class="plain">'+PLAIN[s]+(EV?' 正式な判定は、今夜の米国の引けのあと、明朝の朝版で更新します。':'')+'</div></div><div class="run" id="hrun" hidden></div></div>'+
       '<div class="head">'+esc(d.headline)+'</div>'+
       '<div class="scale">'+[0,1,2,3].map(function(i){
         return '<div class="'+(i===s?"cur":(i<s?"past":""))+'">'+i+' '+STAGES[i]+'<span class="wxw">（'+WXN[i]+'）</span></div>';}).join("")+'</div></section>');
     h.push('<div id="hist"></div>');
+    if(EV&&N&&N.us_date===d.us_date) h.push(renderTonight(N));
     // 前回からの変化（tug.json の changes）
     var NEWS={};
     if(T&&T.changes){
@@ -467,8 +543,8 @@ html.embed .sig.off{display:none}
     }
     if(d.analysis_html){
       var body='<div class="card analysis">'+safeHtml(d.analysis_html)+'</div>';
-      if(EMBED) h.push('<details class="more"><summary>今日の見方（解説）を読む</summary>'+body+'</details>');
-      else h.push('<h2>今日の見方</h2>'+body);
+      if(EMBED) h.push('<details class="more"><summary>'+(EV?'今夜の見方':'今日の見方')+'（解説）を読む</summary>'+body+'</details>');
+      else h.push('<h2>'+(EV?'今夜の見方':'今日の見方（確定値から）')+'</h2>'+body);
     }
     if(d.sources&&d.sources.length){
       var src='<div class="card src">'+d.sources.map(function(x){
@@ -483,17 +559,17 @@ html.embed .sig.off{display:none}
 
   // ---- タブ ----
   var FILES={morning:"report_morning.html",evening:"report_evening.html"};
-  var LABEL={morning:"朝版",evening:"夕方版"};
+  var LABEL={morning:"朝版・確定値",evening:"夕方版・今夜の先読み"};
   var tabs=document.getElementById("tabs");
   if(EMBED){
     // 埋め込みでは元のレポートを別タブで開く(埋め込み枠の中で長いページを二重にスクロールさせない)
     tabs.innerHTML='<a class="cur" href="#">分析</a>'+
-      '<a href="'+FILES.morning+'" target="_blank" rel="noopener noreferrer">詳しいデータ（朝）<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>'+
-      '<a href="'+FILES.evening+'" target="_blank" rel="noopener noreferrer">詳しいデータ（夕）<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>';
+      '<a href="'+FILES.morning+'" target="_blank" rel="noopener noreferrer">詳しいデータ（朝・確定）<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>'+
+      '<a href="'+FILES.evening+'" target="_blank" rel="noopener noreferrer">詳しいデータ（夕・先読み）<svg class="ext" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5 3 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>';
     tabs.firstChild.addEventListener("click",function(e){e.preventDefault();});
   } else {
     tabs.innerHTML='<a href="#analysis" data-tab="analysis">分析</a>'+
-      '<a href="#morning" data-tab="morning">詳しいデータ（朝）</a><a href="#evening" data-tab="evening">詳しいデータ（夕）</a>';
+      '<a href="#morning" data-tab="morning">詳しいデータ（朝・確定）</a><a href="#evening" data-tab="evening">詳しいデータ（夕・先読み）</a>';
   }
 
   var metaText="", cache={};
@@ -582,10 +658,12 @@ html.embed .sig.off{display:none}
 
   var tugP=fetch("tug.json?t="+Date.now(),{cache:"no-store"})
     .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+  var nightP=fetch("tonight.json?t="+Date.now(),{cache:"no-store"})
+    .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
   fetch("latest.json?t="+Date.now(),{cache:"no-store"})
     .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-    .then(function(d){return tugP.then(function(T){return {d:d,T:T};});})
-    .then(function(x){var d=x.d;render(d,x.T);metaText=document.getElementById("meta").textContent;show();loadHist();var reveal=function(){document.documentElement.classList.remove("loading");};var t0=(location.hash||"").slice(1);if(cache[t0]){cache[t0].then(function(){setTimeout(reveal,0);},reveal);}else{reveal();}})
+    .then(function(d){return Promise.all([tugP,nightP]).then(function(v){return {d:d,T:v[0],N:v[1]};});})
+    .then(function(x){var d=x.d;render(d,x.T,x.N);metaText=document.getElementById("meta").textContent;show();loadHist();var reveal=function(){document.documentElement.classList.remove("loading");};var t0=(location.hash||"").slice(1);if(cache[t0]){cache[t0].then(function(){setTimeout(reveal,0);},reveal);}else{reveal();}})
     .catch(function(){document.getElementById("app").innerHTML='<div class="err">データを読み込めませんでした。時間をおいて再読み込みしてください。</div>';
       document.getElementById("meta").textContent="";show();document.documentElement.classList.remove("loading");});
 })();
