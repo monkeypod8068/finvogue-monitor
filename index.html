@@ -583,7 +583,7 @@ html.embed .sig.off{display:none}
       var doc=new DOMParser().parseFromString(txt,"text/html");
       var css=Array.prototype.map.call(doc.querySelectorAll("style"),function(x){return x.textContent;}).join("\n")
         .replace(/@media\s*\(prefers-color-scheme:\s*dark\)\s*\{[^{}]*\{[^{}]*\}\s*\}/g,"").replace(/:root/g,":host").replace(/(^|[}\s])body\s*\{/g,"$1.rbody{");
-      doc.querySelectorAll("script,style,link").forEach(function(x){x.remove();});
+      doc.querySelectorAll("script,style,link,.fv-site").forEach(function(x){x.remove();});  // .fv-site=レポート単体で開いたときだけのヘッダー・目次
       var title=(doc.querySelector("h1")||{}).textContent||"";
       host.innerHTML='<div class="rep-meta">詳しいデータ（'+esc(LABEL[tab])+'・機械的な判定の全項目）'+
         ' ／ <a href="'+FILES[tab]+'" target="_blank" rel="noopener noreferrer">別のタブで開く</a></div>';
