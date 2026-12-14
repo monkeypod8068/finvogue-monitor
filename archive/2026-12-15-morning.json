@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-15 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-14",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "米国株は上昇から反落しS&P500は1.2%安。信用指標が60日安値を割り込み、暴落型の条件は残り1つに",
+ "summary": [
+  "米国株は反落し、信用指標が60日安値割れ。段階1は継続",
+  "VIX期間構造が逆転（1.0以上）に戻るか、S&P500が安値を保てるか",
+  "期間構造0.98（逆転まであと約2%）、S&P500は60日安値まで約1.5%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定）</b>：S&amp;P500は1.15%安の6,984、ナスダック総合は1.18%安。寄り付き後は上昇していましたが、AI関連株と銀行株の売りで反落しました。半導体株ETFは2.85%安。半導体大手には対中輸出をめぐる懸念が重なり、銀行株はサイバー攻撃への警戒で下げました。VIXは24.6に上昇、米10年債利回りは4.86%に低下しています。引け後の大手クラウド企業の決算は市場予想を上回り、時間外で株価は上昇しました。</p><p><b>判定の変化</b>：段階1（注意）は継続。一方、信用指標（HYG/IEF）が60日安値を割り込み、ストレスのサインが1つ増えました。VIX期間構造は0.98に上がり、底打ちサイン「期間構造の逆転が解消」は消えました（底打ちサインは3つ中1つ）。最も格付けの低い社債の利回り差も高止まりしています。</p><p><b>次の分岐点</b>：暴落型（段階3）は残り1条件で、VIX期間構造が1.0以上の逆転に戻ること（あと約2%）。調整拡大（段階2）も残り1条件で、S&amp;P500の60日安値割れ（あと約1.5%）です。回復側では、信用指標の50日線回復まであと約2%です。</p><h3>見ているポイント</h3><ul><li>VIX期間構造と1.0：あと約2%（超えると段階3の条件がそろう）</li><li>S&amp;P500と60日安値（6,883）：あと約1.5%</li><li>信用指標と50日線：あと約2%</li><li>予定：米PPI（15日）、米小売売上高（16日）、日銀会合（17日から）・ECB理事会（17日）・米半導体大手の決算（17日引け後）、米国の月次オプション満期（18日）</li></ul>",
+ "checkpoints": [
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約1.8%",
+   "meaning": "超えると暴落型（段階3）の条件がそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約1.5%",
+   "meaning": "割れると調整拡大（段階2）",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約1.2%",
+   "meaning": "下回ると底打ちサイン「逆転の解消」が再点灯",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約2.2%",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "半導体ETFと60日安値",
+   "distance": "あと約5.1%",
+   "meaning": "割れると段階2の条件の一つを満たす",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約5.6%",
+   "meaning": "上回るとストレスが1つ消える",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": true
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dow Jones falls 494 points as AI stocks and financials extend losses（Invezz）",
+   "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/"
+  },
+  {
+   "title": "Economic Calendar: Fed, CPI, PPI key dates December 2026（Journalarta）",
+   "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+  },
+  {
+   "title": "日銀 17日から金融政策決定会合（NHK）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90032"
+  },
+  {
+   "title": "December 2026 calendar（Federal Reserve）",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  }
+ ]
+}

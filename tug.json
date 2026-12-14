@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14 19:36",
- "us_date": "2026-12-11",
- "edition": "夕方版",
+ "updated": "2026-12-15 08:06",
+ "us_date": "2026-12-14",
+ "edition": "朝版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -12,16 +12,16 @@
     {
      "label": "S&P500か半導体ETFの60日安値割れ",
      "met": false,
-     "dist": -2.6,
+     "dist": -1.46,
      "alts": [
       {
        "name": "S&P500の60日安値",
-       "dist": -2.6,
+       "dist": -1.46,
        "met": false
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -7.76,
+       "dist": -5.06,
        "met": false
       }
      ]
@@ -33,12 +33,12 @@
      "alts": [
       {
        "name": "VIX22",
-       "dist": -5.38,
+       "dist": -10.61,
        "met": true
       },
       {
        "name": "期間構造1.0",
-       "dist": 4.17,
+       "dist": 1.83,
        "met": false
       }
      ]
@@ -52,14 +52,14 @@
    "conds": [
     {
      "label": "信用（HYG/IEF）の60日安値割れ",
-     "met": false,
-     "dist": -0.02,
+     "met": true,
+     "dist": null,
      "alts": []
     },
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
      "met": false,
-     "dist": 4.17,
+     "dist": 1.83,
      "alts": []
     },
     {
@@ -69,26 +69,21 @@
      "alts": [
       {
        "name": "S&P500の200日線",
-       "dist": 4.36,
+       "dist": 5.58,
        "met": true
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": 1.62,
+       "dist": 2.86,
        "met": true
       }
      ]
     }
    ],
-   "remaining": 2
+   "remaining": 1
   }
  ],
- "caution": [
-  {
-   "label": "期間構造が0.97超え（底打ちサイン「逆転の解消」が消える）",
-   "dist": 1.05
-  }
- ],
+ "caution": [],
  "better": {
   "label": "回復局面",
   "need": 3,
@@ -105,25 +100,25 @@
    {
     "label": "信用（HYG/IEF）の50日線回復",
     "met": false,
-    "dist": 1.88,
+    "dist": 2.16,
     "alts": []
    },
    {
     "label": "期間構造が0.90未満",
     "met": false,
-    "dist": -6.25,
+    "dist": -8.35,
     "alts": []
    },
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 18.59,
+    "dist": 21.02,
     "alts": []
    },
    {
     "label": "VIXが200日線を下回る",
     "met": false,
-    "dist": -18.7,
+    "dist": -23.12,
     "alts": []
    }
   ]
@@ -131,30 +126,42 @@
  "other_good": [
   {
    "label": "S&P500の200日線回復（ストレスが1つ消える）",
-   "dist": 4.36
+   "dist": 5.58
   },
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 23.45
+   "dist": 27.07
   }
  ],
  "heat": [],
  "credit": {
   "low": 0.8297,
-  "now": 0.8298,
-  "ma50": 0.8454,
-  "pos": 0.009,
-  "to_low": -0.02,
-  "to_ma50": 1.88
+  "now": 0.8269,
+  "ma50": 0.8447,
+  "pos": 0.0,
+  "to_low": 0.34,
+  "to_ma50": 2.16
  },
  "bottom": {
-  "on": 2,
+  "on": 1,
   "total": 3
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [],
-  "off": []
+  "on": [
+   {
+    "key": "credit_low",
+    "label": "信用（HYG/IEF）が60日安値割れ",
+    "group": "stress"
+   }
+  ],
+  "off": [
+   {
+    "key": "bt_term",
+    "label": "期間構造の逆転が解消",
+    "group": "bottom"
+   }
+  ]
  },
  "prev_stage": 1
 }

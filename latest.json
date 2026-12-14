@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-14 19:36",
- "edition": "夕方版",
- "us_date": "2026-12-11",
+ "updated": "2026-12-15 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-14",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "東京は半導体主導で大幅反発。米国株先物は小高く、信用指標が60日安値を保てるかが今夜の分かれ目",
+ "headline": "米国株は上昇から反落しS&P500は1.2%安。信用指標が60日安値を割り込み、暴落型の条件は残り1つに",
  "summary": [
-  "東京は大幅反発。先物の水準のままなら段階1のまま",
-  "信用指標が60日安値を保てるか、今夜の大手クラウド決算",
-  "S&P500が約1%下げると段階3の条件がそろう目安"
+  "米国株は反落し、信用指標が60日安値割れ。段階1は継続",
+  "VIX期間構造が逆転（1.0以上）に戻るか、S&P500が安値を保てるか",
+  "期間構造0.98（逆転まであと約2%）、S&P500は60日安値まで約1.5%"
  ],
- "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は1,118円高の58,684円と大幅反発。金曜の米半導体株の買い戻しと原油安を受け、半導体関連が指数を押し上げました。値上がりは1,300銘柄超と全面高でしたが、プライムの売買代金は約6.5兆円と細り、時価総額比は約0.5%にとどまります。</p><p><b>寄り付き前の気配</b>：S&amp;P500先物は小高く、ナスダック100先物はほぼ横ばい。原油は金曜の急落後に小反発、ドル円は約162円です。</p><p><b>今夜の仮判定</b>：先物の水準のまま引ければ、段階1（注意）のままの見込み。ただし信用（HYG/IEF）は60日安値まであと約0.02%と紙一重で、過去の連動どおりならS&amp;P500が約1%下げると、信用の安値割れとVIX期間構造の逆転が重なり、段階3（暴落型）の条件がそろいます。VIX・信用が動かない場合でも、約2.6%の下げで段階2です。</p><p><b>今夜の材料</b>：引け後に大手クラウド企業の決算があり、借入でまかなうAI投資への評価が焦点です。週内は米PPI（火）、小売売上高（水）、日銀・ECB・英中銀の会合、半導体大手の決算（木）が続きます。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（+0.2%前後）で引ける：段階1のまま。VIXは22前後の目安。</li><li>S&amp;P500が+1%以上：VIXが22を下回り、ストレスが1つ消える目安。段階は1のまま。</li><li>S&amp;P500が約−1%：過去の連動どおりなら段階3の条件がそろう。確定は明朝。</li><li>S&amp;P500が約−2.6%：60日安値割れで、VIXが動かなくても段階2。</li></ul>",
+ "analysis_html": "<p><b>昨夜の米国（確定）</b>：S&amp;P500は1.15%安の6,984、ナスダック総合は1.18%安。寄り付き後は上昇していましたが、AI関連株と銀行株の売りで反落しました。半導体株ETFは2.85%安。半導体大手には対中輸出をめぐる懸念が重なり、銀行株はサイバー攻撃への警戒で下げました。VIXは24.6に上昇、米10年債利回りは4.86%に低下しています。引け後の大手クラウド企業の決算は市場予想を上回り、時間外で株価は上昇しました。</p><p><b>判定の変化</b>：段階1（注意）は継続。一方、信用指標（HYG/IEF）が60日安値を割り込み、ストレスのサインが1つ増えました。VIX期間構造は0.98に上がり、底打ちサイン「期間構造の逆転が解消」は消えました（底打ちサインは3つ中1つ）。最も格付けの低い社債の利回り差も高止まりしています。</p><p><b>次の分岐点</b>：暴落型（段階3）は残り1条件で、VIX期間構造が1.0以上の逆転に戻ること（あと約2%）。調整拡大（段階2）も残り1条件で、S&amp;P500の60日安値割れ（あと約1.5%）です。回復側では、信用指標の50日線回復まであと約2%です。</p><h3>見ているポイント</h3><ul><li>VIX期間構造と1.0：あと約2%（超えると段階3の条件がそろう）</li><li>S&amp;P500と60日安値（6,883）：あと約1.5%</li><li>信用指標と50日線：あと約2%</li><li>予定：米PPI（15日）、米小売売上高（16日）、日銀会合（17日から）・ECB理事会（17日）・米半導体大手の決算（17日引け後）、米国の月次オプション満期（18日）</li></ul>",
  "checkpoints": [
   {
-   "label": "信用（HYG/IEF）と60日安値",
-   "distance": "あと約0.02%",
-   "meaning": "割れると暴落型（段階3）の条件が残り1つ（期間構造の逆転）に",
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約1.8%",
+   "meaning": "超えると暴落型（段階3）の条件がそろう",
    "dir": "bad"
   },
   {
-   "label": "VIX期間構造（VIX/VIX3M）と0.97",
-   "distance": "あと約1.0%",
-   "meaning": "超えると底打ちサイン「逆転の解消」が消える",
+   "label": "S&P500と60日安値",
+   "distance": "あと約1.5%",
+   "meaning": "割れると調整拡大（段階2）",
    "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約1.2%",
+   "meaning": "下回ると底打ちサイン「逆転の解消」が再点灯",
+   "dir": "good"
   },
   {
    "label": "信用（HYG/IEF）と50日線",
-   "distance": "あと約1.9%",
+   "distance": "あと約2.2%",
    "meaning": "上回ると回復サインが1つ増える",
    "dir": "good"
   },
   {
-   "label": "S&P500と60日安値",
-   "distance": "あと約2.6%",
-   "meaning": "割れると段階2（調整拡大）",
-   "dir": "bad"
-  },
-  {
-   "label": "VIX期間構造（VIX/VIX3M）と1.0",
-   "distance": "あと約4.2%",
-   "meaning": "超えると逆転。暴落型（段階3）の条件の1つ",
+   "label": "半導体ETFと60日安値",
+   "distance": "あと約5.1%",
+   "meaning": "割れると段階2の条件の一つを満たす",
    "dir": "bad"
   },
   {
    "label": "S&P500と200日線",
-   "distance": "あと約4.4%",
+   "distance": "あと約5.6%",
    "meaning": "上回るとストレスが1つ消える",
    "dir": "good"
   }
@@ -79,7 +79,7 @@
     },
     {
      "label": "信用（HYG/IEF）が60日安値割れ",
-     "on": false
+     "on": true
     },
     {
      "label": "高配当株ETFが50日線割れ",
@@ -101,7 +101,7 @@
     },
     {
      "label": "期間構造の逆転が解消",
-     "on": true
+     "on": false
     },
     {
      "label": "VIXが30超えのあと30を下回る",
@@ -155,20 +155,20 @@
  ],
  "sources": [
   {
-   "title": "日経1118円高で反発も売買代金は8カ月ぶり低水準｜日経平均の概況【12月14日】（世界一やさしい投資の学校）",
-   "url": "https://tbladvisory.com/20261214nk/"
+   "title": "Dow Jones falls 494 points as AI stocks and financials extend losses（Invezz）",
+   "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/"
   },
   {
-   "title": "日経平均1,118円高の5万8,683円で終了｜AI・半導体株が反発（CRYPTO TIMES）",
-   "url": "https://crypto-times.jp/news-nikkei-close-ai-rebound-20261214/"
+   "title": "Economic Calendar: Fed, CPI, PPI key dates December 2026（Journalarta）",
+   "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
   },
   {
-   "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test（BeInCrypto）",
-   "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
+   "title": "日銀 17日から金融政策決定会合（NHK）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90032"
   },
   {
-   "title": "US Economic Calendar: Week of Dec 14, 2026（Helious）",
-   "url": "https://helious.io/calendar/2026-w51"
+   "title": "December 2026 calendar（Federal Reserve）",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
   }
  ]
 }
