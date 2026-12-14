@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-14 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-11",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "東京は半導体主導で大幅反発。米国株先物は小高く、信用指標が60日安値を保てるかが今夜の分かれ目",
+ "summary": [
+  "東京は大幅反発。先物の水準のままなら段階1のまま",
+  "信用指標が60日安値を保てるか、今夜の大手クラウド決算",
+  "S&P500が約1%下げると段階3の条件がそろう目安"
+ ],
+ "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は1,118円高の58,684円と大幅反発。金曜の米半導体株の買い戻しと原油安を受け、半導体関連が指数を押し上げました。値上がりは1,300銘柄超と全面高でしたが、プライムの売買代金は約6.5兆円と細り、時価総額比は約0.5%にとどまります。</p><p><b>寄り付き前の気配</b>：S&amp;P500先物は小高く、ナスダック100先物はほぼ横ばい。原油は金曜の急落後に小反発、ドル円は約162円です。</p><p><b>今夜の仮判定</b>：先物の水準のまま引ければ、段階1（注意）のままの見込み。ただし信用（HYG/IEF）は60日安値まであと約0.02%と紙一重で、過去の連動どおりならS&amp;P500が約1%下げると、信用の安値割れとVIX期間構造の逆転が重なり、段階3（暴落型）の条件がそろいます。VIX・信用が動かない場合でも、約2.6%の下げで段階2です。</p><p><b>今夜の材料</b>：引け後に大手クラウド企業の決算があり、借入でまかなうAI投資への評価が焦点です。週内は米PPI（火）、小売売上高（水）、日銀・ECB・英中銀の会合、半導体大手の決算（木）が続きます。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（+0.2%前後）で引ける：段階1のまま。VIXは22前後の目安。</li><li>S&amp;P500が+1%以上：VIXが22を下回り、ストレスが1つ消える目安。段階は1のまま。</li><li>S&amp;P500が約−1%：過去の連動どおりなら段階3の条件がそろう。確定は明朝。</li><li>S&amp;P500が約−2.6%：60日安値割れで、VIXが動かなくても段階2。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.02%",
+   "meaning": "割れると暴落型（段階3）の条件が残り1つ（期間構造の逆転）に",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97",
+   "distance": "あと約1.0%",
+   "meaning": "超えると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.9%",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約2.6%",
+   "meaning": "割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約4.2%",
+   "meaning": "超えると逆転。暴落型（段階3）の条件の1つ",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約4.4%",
+   "meaning": "上回るとストレスが1つ消える",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経1118円高で反発も売買代金は8カ月ぶり低水準｜日経平均の概況【12月14日】（世界一やさしい投資の学校）",
+   "url": "https://tbladvisory.com/20261214nk/"
+  },
+  {
+   "title": "日経平均1,118円高の5万8,683円で終了｜AI・半導体株が反発（CRYPTO TIMES）",
+   "url": "https://crypto-times.jp/news-nikkei-close-ai-rebound-20261214/"
+  },
+  {
+   "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test（BeInCrypto）",
+   "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
+  },
+  {
+   "title": "US Economic Calendar: Week of Dec 14, 2026（Helious）",
+   "url": "https://helious.io/calendar/2026-w51"
+  }
+ ]
+}

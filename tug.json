@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14 09:02",
+ "updated": "2026-12-14 19:36",
  "us_date": "2026-12-11",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -153,25 +153,8 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "bt_term",
-    "label": "期間構造の逆転が解消",
-    "group": "bottom"
-   },
-   {
-    "key": "rc_beta",
-    "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
-    "group": "recovery"
-   }
-  ],
-  "off": [
-   {
-    "key": "term_inv",
-    "label": "VIX期間構造の逆転",
-    "group": "stress"
-   }
-  ]
+  "on": [],
+  "off": []
  },
  "prev_stage": 1
 }
