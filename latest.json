@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-12 08:06",
+ "updated": "2026-12-14 09:03",
  "edition": "朝版",
  "us_date": "2026-12-11",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "半導体の反発でVIXは23台に低下し、期間構造の逆転も解消。ただ信用指標は60日安値まであと約0.02%の瀬戸際が続く",
+ "headline": "週末を挟み確定値は変わらず段階1。半導体反発でVIXは23台、期間構造の逆転は解消したが、信用指標は60日安値の目前",
  "summary": [
-  "段階1「注意」が継続。半導体が反発し、恐怖指数（VIX）は23台に低下",
-  "信用指標（HYG/IEF）が60日安値を保てるか。来週は日銀会合と米小売売上高",
-  "信用は60日安値まであと約0.02%、S&P500の60日安値まではあと約2.6%"
+  "段階1「注意」が継続。週末の確定値は変わらず、VIXは23台",
+  "信用指標（HYG/IEF）が60日安値を保てるか",
+  "信用は60日安値まであと約0.02%、S&P500の60日安値まで約2.6%"
  ],
- "analysis_html": "<p>11日の米国市場は、S&amp;P500が0.3%高の7,066と小反発しました。前日はAI向けデータセンターの建設停止と、9日のFOMCでの利上げ・インフレ指標が重なって2.9%安と大きく売られましたが、ブロードコムが好調なAI半導体の見通しで約9%上昇し、半導体ETFは3%超反発。原油の急落も追い風になりました。VIXは23台に下がり、期間構造（VIX/VIX3M）は0.96と逆転が解消し、底打ちサインは3つ中2つに戻りました。高ベータ株の反転で回復サインも1つ点灯しています。</p><p>一方で信用指標（HYG/IEF）は60日安値まであと約0.02%と、ほぼ横ばいの瀬戸際です。ここを割り、期間構造が再び1.0を超えると暴落型（段階3）の条件がそろいます。最も格付けの低い社債の利回り差も高止まりしています。S&amp;P500は200日線を約4%下回り、60日安値まではあと約2.6%です。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）</li><li>期間構造が0.97を超えて底打ちサインが消えないか（あと約1.0%）</li><li>信用が50日線を回復するか（あと約1.9%）。回復なら回復サインが2つに</li><li>来週は米PPI・小売売上高、日銀会合（17〜18日、利上げ観測）、米国の月次オプション満期（18日）</li></ul>",
+ "analysis_html": "<p>米国市場は週末で、判定の基準は11日（金）の終値のままです。11日はS&amp;P500が0.3%高の7,066、ナスダック総合が1.1%高と小反発し、ブロードコムの約9%高を中心に半導体ETFが3%超反発しました。原油の約6%安と米10年債利回りの4.88%への低下も支えでした。ただ週間ではS&amp;P500が3.2%安と2週連続の下落で、9日のFOMCでの利上げと、AI向けデータセンター建設の停止による資金調達への懸念が重荷でした。</p><p>判定は段階1「注意」が継続。VIXは23台、期間構造（VIX/VIX3M）は0.96で逆転が解消し、底打ちサインは3つ中2つ、回復サインは1つ（高ベータ株の反転）です。一方で信用指標（HYG/IEF）は60日安値まであと約0.02%の瀬戸際で、ここを割り、期間構造が再び1.0を超えると暴落型（段階3）の条件がそろいます。最も格付けの低い社債の利回り差も高止まりしています。日本では14日朝の日銀短観で大企業製造業の景況感が+27と7期連続で改善しました。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）</li><li>期間構造が0.97を超えて底打ちサインが消えないか（あと約1.0%）</li><li>信用の50日線回復（あと約1.9%）、S&amp;P500の60日安値（あと約2.6%）</li><li>今週の予定：米PPI（15日）、米小売売上高（16日）、マイクロン決算（17日引け後）、日銀会合（17〜18日）、米国の四半期満期（18日）</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）と60日安値",
@@ -155,24 +155,24 @@
  ],
  "sources": [
   {
-   "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips（Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+   "title": "How major US stock indexes fared Friday 12/11/2026（Yahoo Finance／AP）",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
   },
   {
-   "title": "S&P 500 -2.91% on AI data center pause and CPI（Swingfolio）",
-   "url": "https://swingfolio.com/daily/us/2026-12-10/afternoon"
+   "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%（The Company Chronicle）",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
   },
   {
-   "title": "December Fed Meeting 2026: Updates and Commentary（Kiplinger）",
-   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+   "title": "FOMC声明 2026年12月9日（Federal Reserve）",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   {
-   "title": "来週のドル円見通しと注目経済指標（12/14～12/20）（外為どっとコム マネ育チャンネル）",
-   "url": "https://gaitame.com/media/entry/2026/12/12/055500"
+   "title": "【速報】日・12月日銀短観、大企業製造業業況判断DIは＋27（ザイFX！）",
+   "url": "https://zai.diamond.jp/articles/-/500686"
   },
   {
-   "title": "日経平均大引け：前日比2249.43円安の57564.61円（ザイFX！）",
-   "url": "https://zai.diamond.jp/articles/-/500640"
+   "title": "The Week Ahead: US November PPI and Retail Sales Due Back-to-Back（HK MoneyClub）",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/13/the-week-ahead-us-november-ppi-and-retail-sales-due-back-to-back-micron-and-oracle-earnings-and-triple-witching-to-hit/"
   }
  ]
 }

@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-14 09:03",
+ "edition": "朝版",
+ "us_date": "2026-12-11",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "週末を挟み確定値は変わらず段階1。半導体反発でVIXは23台、期間構造の逆転は解消したが、信用指標は60日安値の目前",
+ "summary": [
+  "段階1「注意」が継続。週末の確定値は変わらず、VIXは23台",
+  "信用指標（HYG/IEF）が60日安値を保てるか",
+  "信用は60日安値まであと約0.02%、S&P500の60日安値まで約2.6%"
+ ],
+ "analysis_html": "<p>米国市場は週末で、判定の基準は11日（金）の終値のままです。11日はS&amp;P500が0.3%高の7,066、ナスダック総合が1.1%高と小反発し、ブロードコムの約9%高を中心に半導体ETFが3%超反発しました。原油の約6%安と米10年債利回りの4.88%への低下も支えでした。ただ週間ではS&amp;P500が3.2%安と2週連続の下落で、9日のFOMCでの利上げと、AI向けデータセンター建設の停止による資金調達への懸念が重荷でした。</p><p>判定は段階1「注意」が継続。VIXは23台、期間構造（VIX/VIX3M）は0.96で逆転が解消し、底打ちサインは3つ中2つ、回復サインは1つ（高ベータ株の反転）です。一方で信用指標（HYG/IEF）は60日安値まであと約0.02%の瀬戸際で、ここを割り、期間構造が再び1.0を超えると暴落型（段階3）の条件がそろいます。最も格付けの低い社債の利回り差も高止まりしています。日本では14日朝の日銀短観で大企業製造業の景況感が+27と7期連続で改善しました。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）が60日安値を保てるか（あと約0.02%）</li><li>期間構造が0.97を超えて底打ちサインが消えないか（あと約1.0%）</li><li>信用の50日線回復（あと約1.9%）、S&amp;P500の60日安値（あと約2.6%）</li><li>今週の予定：米PPI（15日）、米小売売上高（16日）、マイクロン決算（17日引け後）、日銀会合（17〜18日）、米国の四半期満期（18日）</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.02%下",
+   "meaning": "割れると暴落型（段階3）の条件が残り1つ（期間構造の逆転）に",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97",
+   "distance": "あと約1.0%上",
+   "meaning": "超えると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.9%上",
+   "meaning": "上回ると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約2.6%下",
+   "meaning": "割れると段階2（調整拡大）",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約4.2%上",
+   "meaning": "超えると逆転。暴落型（段階3）の条件の1つ",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約4.4%上",
+   "meaning": "上回るとストレスが1つ消える",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "How major US stock indexes fared Friday 12/11/2026（Yahoo Finance／AP）",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+  },
+  {
+   "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%（The Company Chronicle）",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+  },
+  {
+   "title": "FOMC声明 2026年12月9日（Federal Reserve）",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "title": "【速報】日・12月日銀短観、大企業製造業業況判断DIは＋27（ザイFX！）",
+   "url": "https://zai.diamond.jp/articles/-/500686"
+  },
+  {
+   "title": "The Week Ahead: US November PPI and Retail Sales Due Back-to-Back（HK MoneyClub）",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/13/the-week-ahead-us-november-ppi-and-retail-sales-due-back-to-back-micron-and-oracle-earnings-and-triple-witching-to-hit/"
+  }
+ ]
+}
