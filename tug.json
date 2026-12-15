@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15 08:06",
+ "updated": "2026-12-15 16:34",
  "us_date": "2026-12-14",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -148,20 +148,8 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "credit_low",
-    "label": "信用（HYG/IEF）が60日安値割れ",
-    "group": "stress"
-   }
-  ],
-  "off": [
-   {
-    "key": "bt_term",
-    "label": "期間構造の逆転が解消",
-    "group": "bottom"
-   }
-  ]
+  "on": [],
+  "off": []
  },
  "prev_stage": 1
 }
