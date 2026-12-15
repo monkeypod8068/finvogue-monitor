@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15 16:34",
- "us_date": "2026-12-14",
- "edition": "夕方版",
+ "updated": "2026-12-16 08:06",
+ "us_date": "2026-12-15",
+ "edition": "朝版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -12,16 +12,16 @@
     {
      "label": "S&P500か半導体ETFの60日安値割れ",
      "met": false,
-     "dist": -1.46,
+     "dist": -0.16,
      "alts": [
       {
        "name": "S&P500の60日安値",
-       "dist": -1.46,
+       "dist": -0.16,
        "met": false
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -5.06,
+       "dist": -3.83,
        "met": false
       }
      ]
@@ -33,12 +33,12 @@
      "alts": [
       {
        "name": "VIX22",
-       "dist": -10.61,
+       "dist": -13.39,
        "met": true
       },
       {
        "name": "期間構造1.0",
-       "dist": 1.83,
+       "dist": 1.69,
        "met": false
       }
      ]
@@ -59,7 +59,7 @@
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
      "met": false,
-     "dist": 1.83,
+     "dist": 1.69,
      "alts": []
     },
     {
@@ -69,12 +69,12 @@
      "alts": [
       {
        "name": "S&P500の200日線",
-       "dist": 5.58,
+       "dist": 6.98,
        "met": true
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": 2.86,
+       "dist": 4.74,
        "met": true
       }
      ]
@@ -100,25 +100,25 @@
    {
     "label": "信用（HYG/IEF）の50日線回復",
     "met": false,
-    "dist": 2.16,
+    "dist": 2.26,
     "alts": []
    },
    {
     "label": "期間構造が0.90未満",
     "met": false,
-    "dist": -8.35,
+    "dist": -8.48,
     "alts": []
    },
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 21.02,
+    "dist": 21.49,
     "alts": []
    },
    {
     "label": "VIXが200日線を下回る",
     "met": false,
-    "dist": -23.12,
+    "dist": -25.48,
     "alts": []
    }
   ]
@@ -126,21 +126,21 @@
  "other_good": [
   {
    "label": "S&P500の200日線回復（ストレスが1つ消える）",
-   "dist": 5.58
+   "dist": 6.98
   },
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 27.07
+   "dist": 28.72
   }
  ],
  "heat": [],
  "credit": {
-  "low": 0.8297,
-  "now": 0.8269,
-  "ma50": 0.8447,
+  "low": 0.8269,
+  "now": 0.8253,
+  "ma50": 0.844,
   "pos": 0.0,
-  "to_low": 0.34,
-  "to_ma50": 2.16
+  "to_low": 0.19,
+  "to_ma50": 2.26
  },
  "bottom": {
   "on": 1,
