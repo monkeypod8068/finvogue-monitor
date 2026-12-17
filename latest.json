@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-17 19:36",
- "edition": "夕方版",
- "us_date": "2026-12-16",
+ "updated": "2026-12-18 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-17",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "東京は半導体主導で3%高。米国株先物は2%高で、このまま引ければ段階1のまま。S&P500が1.4%下げると段階2の条件",
+ "headline": "半導体が8%超の急反発でS&P500は3.2%高。VIXは20台に下がり「VIX22以上」が消灯、段階1を確定",
  "summary": [
-  "東京は1,700円超高。米国株先物も2%高、そのままなら段階1を維持",
-  "上げの勢いが続くか、信用指標が60日安値を保てるか",
-  "S&P500は60日安値まで約1.3%、信用指標は約0.4%"
+  "S&P500は3.2%高、半導体は8%超高。VIXは20.4に低下し段階1を確定",
+  "信用指標が50日線を回復し、期間構造が0.90を下回れるか",
+  "信用指標は50日線まであと約0.8%、S&P500は200日線まで約2.5%"
  ],
- "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は1,732円高（+3.0%）の59,766円で高値引け。前日の米半導体株の急反発を受け、AI・半導体の値がさ株が指数を押し上げました。一方、原油高で空運、自動車の一角は軟調。日経高配当株50は+0.6%にとどまり、高配当株は日経平均に対して出遅れました。東証プライムの売買代金は約7.85兆円で、天底の目安（時価総額の1%）には届いていません。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物は約+2.1%、ナスダック100先物は約+2.9%。半導体の反発が続く見込みです。WTI原油は約79ドルで小高く、ドル円は162円前後。VIXは寄り付き前の値がないため、昨夜の終値（23.8）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準（S&amp;P500換算 約7,119）のまま引けると段階1のまま。過去の連動どおりならVIXは約21に下がり、ストレスの「VIXが22以上」が消える見込みです。S&amp;P500が約1.4%下げて引けると60日安値を割り、段階2の条件がそろいます。約3%の下げでは、過去の連動どおりなら信用指標も60日安値を割り、段階3の条件がそろう計算です。上げ方向では、+10%までの範囲で段階は下がりません。</p><p><b>今夜の材料</b>：日本時間22:30に米新規失業保険申請件数とフィラデルフィア連銀景況指数。半導体の対中輸出をめぐる米上院の公聴会、引け後には米メモリー大手の決算。欧州中銀の会合と、明日昼の日銀の政策決定（利上げ予想）も控えます。18日は米国の月次の株価指数オプションの満期です。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（約+2%）で引ける：段階1のまま。VIXが22を下回れば、ストレスが1つ減る見込み</li><li>小幅高〜横ばい：段階1のまま。信用指標の60日安値（あと約0.4%）と期間構造の0.97が焦点</li><li>約1.4%以上の下げ：60日安値割れで段階2の条件がそろう。先物の水準からは約3.4%の反落にあたる</li><li>約3%の下げ：過去の連動どおりならVIXは30前後、信用も崩れて段階3の条件がそろう計算</li></ul>",
+ "analysis_html": "<p><b>昨夜の米国（確定）</b>：S&amp;P500は+3.2%の7,197、半導体ETFは+8.3%と急反発。大手GPUメーカーが約12%高と主導し、ナスダック総合は+4.2%と年有数の上げ幅になりました。売られすぎの反動や買い戻しが中心との見方もあります。新規失業保険申請件数は約57年ぶりの低水準でした。米10年債利回りは4.97%に上昇。</p><p><b>判定の変化</b>：VIXは14%低下の20.4で、ストレスの「VIXが22以上」が消灯。期間構造（VIX/VIX3M）は0.926まで下がり、底打ちサインは3つ中2つが点灯のまま。信用指標（HYG/IEF）も上昇し、60日安値から約1.3%上まで離れました。段階1を確定です。前夜の先物の水準（約+2%）より上げが大きく、VIXの低下はほぼ過去の連動どおりでした。</p><p><b>残る課題</b>：S&amp;P500と半導体ETFは200日線の下、最も格付けの低い社債の利回り差も高止まりで、回復サインは5つ中1つにとどまります。</p><h3>見ているポイント</h3><ul><li>信用指標（HYG/IEF）の50日線：あと約0.8%で回復サイン</li><li>期間構造の0.90：あと約2.8%の低下で回復サイン</li><li>S&amp;P500の200日線：あと約2.5%</li><li>悪化側：信用指標の60日安値まで約1.3%、S&amp;P500の60日安値まで約4.4%</li><li>予定：12/18 米国の株価指数オプションの満期、日銀の政策決定（15:30 総裁会見）、米ミシガン大消費者マインド確報</li></ul>",
  "checkpoints": [
   {
-   "label": "VIX期間構造（VIX/VIX3M）と0.97",
-   "distance": "あと約0.0%（0.970）",
-   "meaning": "上回ると底打ちサイン「逆転の解消」が消える",
-   "dir": "bad"
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.8%",
+   "meaning": "回復すると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約2.5%",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "あと約2.8%（0.926）",
+   "meaning": "下回ると期間構造の平常化で回復サイン",
+   "dir": "good"
   },
   {
    "label": "信用（HYG/IEF）と60日安値",
-   "distance": "あと約0.4%",
+   "distance": "あと約1.3%",
    "meaning": "割れると暴落型（段階3）の条件の一つが点く",
    "dir": "bad"
   },
   {
    "label": "S&P500と60日安値",
-   "distance": "あと約1.3%（先物の水準からは約3.4%）",
-   "meaning": "割れると段階2の条件がそろう",
+   "distance": "あと約4.4%",
+   "meaning": "割れてVIX22以上か期間構造の逆転なら段階2",
    "dir": "bad"
   },
   {
-   "label": "VIX期間構造と1.0（逆転）",
-   "distance": "あと約3.1%",
-   "meaning": "段階3の条件の一つが点く",
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約4.8%",
+   "meaning": "上回ると底打ちサイン「逆転の解消」が消える",
    "dir": "bad"
-  },
-  {
-   "label": "信用（HYG/IEF）と50日線",
-   "distance": "あと約1.7%",
-   "meaning": "回復すると回復サインが2つに",
-   "dir": "good"
-  },
-  {
-   "label": "S&P500と200日線",
-   "distance": "あと約5.8%（先物の水準からは約3.7%）",
-   "meaning": "回復するとストレスが1つ消える",
-   "dir": "good"
   }
  ],
  "signal_groups": [
@@ -71,7 +71,7 @@
     },
     {
      "label": "VIXが22以上",
-     "on": true
+     "on": false
     },
     {
      "label": "VIX期間構造の逆転",
@@ -155,20 +155,16 @@
  ],
  "sources": [
   {
-   "title": "日経平均は大幅反発、米半導体株高を受け高値引け（財経新聞）",
-   "url": "https://www.zaikei.co.jp/article/20261217/882910.html"
+   "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge（Invezz）",
+   "url": "https://invezz.com/ng/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
   },
   {
-   "title": "Lutnick hearing and Micron earnings put chips sector on trial（Premarket Daily）",
-   "url": "https://premarketdaily.com/2026/12/17/lutnick-hearing-and-micron-earnings-put-chips-sector-on-trial/"
+   "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus（Reuters/Kitco）",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
   },
   {
-   "title": "US futures climb and oil rises 2% before BoE and ECB rate decisions（MLQ）",
-   "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"
-  },
-  {
-   "title": "ECB Press Conference & BoJ Rate Decision: December 17, 2026（Finobird）",
-   "url": "https://finobird.com/calendar/economic/analysis/ecb-press-conference-and-boj-rate-decision-headline-a-dense-december-17-calendar-2026-12-17/"
+   "title": "今日の注目スケジュール：日銀金融政策決定会合など（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261218/882972.html"
   }
  ]
 }

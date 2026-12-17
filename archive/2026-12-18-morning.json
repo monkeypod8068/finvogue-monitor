@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-18 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-17",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "半導体が8%超の急反発でS&P500は3.2%高。VIXは20台に下がり「VIX22以上」が消灯、段階1を確定",
+ "summary": [
+  "S&P500は3.2%高、半導体は8%超高。VIXは20.4に低下し段階1を確定",
+  "信用指標が50日線を回復し、期間構造が0.90を下回れるか",
+  "信用指標は50日線まであと約0.8%、S&P500は200日線まで約2.5%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定）</b>：S&amp;P500は+3.2%の7,197、半導体ETFは+8.3%と急反発。大手GPUメーカーが約12%高と主導し、ナスダック総合は+4.2%と年有数の上げ幅になりました。売られすぎの反動や買い戻しが中心との見方もあります。新規失業保険申請件数は約57年ぶりの低水準でした。米10年債利回りは4.97%に上昇。</p><p><b>判定の変化</b>：VIXは14%低下の20.4で、ストレスの「VIXが22以上」が消灯。期間構造（VIX/VIX3M）は0.926まで下がり、底打ちサインは3つ中2つが点灯のまま。信用指標（HYG/IEF）も上昇し、60日安値から約1.3%上まで離れました。段階1を確定です。前夜の先物の水準（約+2%）より上げが大きく、VIXの低下はほぼ過去の連動どおりでした。</p><p><b>残る課題</b>：S&amp;P500と半導体ETFは200日線の下、最も格付けの低い社債の利回り差も高止まりで、回復サインは5つ中1つにとどまります。</p><h3>見ているポイント</h3><ul><li>信用指標（HYG/IEF）の50日線：あと約0.8%で回復サイン</li><li>期間構造の0.90：あと約2.8%の低下で回復サイン</li><li>S&amp;P500の200日線：あと約2.5%</li><li>悪化側：信用指標の60日安値まで約1.3%、S&amp;P500の60日安値まで約4.4%</li><li>予定：12/18 米国の株価指数オプションの満期、日銀の政策決定（15:30 総裁会見）、米ミシガン大消費者マインド確報</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.8%",
+   "meaning": "回復すると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約2.5%",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "あと約2.8%（0.926）",
+   "meaning": "下回ると期間構造の平常化で回復サイン",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.3%",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約4.4%",
+   "meaning": "割れてVIX22以上か期間構造の逆転なら段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約4.8%",
+   "meaning": "上回ると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge（Invezz）",
+   "url": "https://invezz.com/ng/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+  },
+  {
+   "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus（Reuters/Kitco）",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+  },
+  {
+   "title": "今日の注目スケジュール：日銀金融政策決定会合など（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261218/882972.html"
+  }
+ ]
+}
