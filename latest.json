@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17 08:06",
- "edition": "朝版",
+ "updated": "2026-12-17 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-16",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "米中の半導体輸出をめぐる期待で半導体株が6%反発、S&P500は1.2%高。期間構造の逆転は解消したが、0.97の境目ちょうど",
+ "headline": "東京は半導体主導で3%高。米国株先物は2%高で、このまま引ければ段階1のまま。S&P500が1.4%下げると段階2の条件",
  "summary": [
-  "半導体株6%高でS&P500反発、VIXは23台に低下し段階1を維持",
-  "信用指標が60日安値を保てるか、期間構造が0.97を下回り続けるか",
-  "信用指標は60日安値まで約0.4%、S&P500は60日安値まで約1.3%"
+  "東京は1,700円超高。米国株先物も2%高、そのままなら段階1を維持",
+  "上げの勢いが続くか、信用指標が60日安値を保てるか",
+  "S&P500は60日安値まで約1.3%、信用指標は約0.4%"
  ],
- "analysis_html": "<p><b>昨夜の米国（確定）</b>：米中首脳の会談を受けて中国側が「米国はより多くの半導体を輸出する用意がある」と発表したと伝わり、半導体株が急反発。フィラデルフィア半導体指数は約6.0%高、半導体ETFは5.5%高。メモリー大手はアップルとの供給契約も材料に約8%高でした。S&amp;P500は1.17%高の6,974、ナスダック総合は1.5%高。一方、11月の小売売上高は前月比横ばい、米10年債利回りは4.9%前後に上昇、原油はイラク近くのタンカー攻撃で3%超上昇しました。VIXは25.4から23.8に低下。信用指標（HYG/IEF）は小幅に戻し、60日安値割れが解消しましたが、最も格付けの低い社債の利回り差は高止まりしています。</p><p><b>判定</b>：段階1（注意）を維持。底打ちサイン「期間構造の逆転が解消」が新たに点灯（底打ちサインは3つ中2つ）、ストレスの「信用の60日安値割れ」が消灯しました。ただ期間構造は0.970で、点灯の基準（0.97未満）ぎりぎりです。</p><p><b>次の分岐点</b>：信用指標が60日安値（あと約0.4%）を再び割り、期間構造が1.0（あと約3.1%）を超えると段階3の条件がそろいます。S&amp;P500が11月20日の安値（あと約1.3%）を割ると段階2です。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）の60日安値まであと約0.4%、50日線まであと約1.7%</li><li>VIX期間構造は0.970。0.97を上回ると「逆転の解消」が消え、1.0まではあと約3.1%</li><li>S&amp;P500の60日安値まであと約1.3%（割れると段階2）</li><li>予定：17〜18日に日銀会合、17日に米新規失業保険申請件数と、引け後に米メモリー大手の決算、18日に米国の月次オプション満期</li></ul>",
+ "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は1,732円高（+3.0%）の59,766円で高値引け。前日の米半導体株の急反発を受け、AI・半導体の値がさ株が指数を押し上げました。一方、原油高で空運、自動車の一角は軟調。日経高配当株50は+0.6%にとどまり、高配当株は日経平均に対して出遅れました。東証プライムの売買代金は約7.85兆円で、天底の目安（時価総額の1%）には届いていません。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物は約+2.1%、ナスダック100先物は約+2.9%。半導体の反発が続く見込みです。WTI原油は約79ドルで小高く、ドル円は162円前後。VIXは寄り付き前の値がないため、昨夜の終値（23.8）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準（S&amp;P500換算 約7,119）のまま引けると段階1のまま。過去の連動どおりならVIXは約21に下がり、ストレスの「VIXが22以上」が消える見込みです。S&amp;P500が約1.4%下げて引けると60日安値を割り、段階2の条件がそろいます。約3%の下げでは、過去の連動どおりなら信用指標も60日安値を割り、段階3の条件がそろう計算です。上げ方向では、+10%までの範囲で段階は下がりません。</p><p><b>今夜の材料</b>：日本時間22:30に米新規失業保険申請件数とフィラデルフィア連銀景況指数。半導体の対中輸出をめぐる米上院の公聴会、引け後には米メモリー大手の決算。欧州中銀の会合と、明日昼の日銀の政策決定（利上げ予想）も控えます。18日は米国の月次の株価指数オプションの満期です。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（約+2%）で引ける：段階1のまま。VIXが22を下回れば、ストレスが1つ減る見込み</li><li>小幅高〜横ばい：段階1のまま。信用指標の60日安値（あと約0.4%）と期間構造の0.97が焦点</li><li>約1.4%以上の下げ：60日安値割れで段階2の条件がそろう。先物の水準からは約3.4%の反落にあたる</li><li>約3%の下げ：過去の連動どおりならVIXは30前後、信用も崩れて段階3の条件がそろう計算</li></ul>",
  "checkpoints": [
   {
    "label": "VIX期間構造（VIX/VIX3M）と0.97",
@@ -21,37 +21,31 @@
   {
    "label": "信用（HYG/IEF）と60日安値",
    "distance": "あと約0.4%",
-   "meaning": "割れると暴落型（段階3）の条件の一つが再び点く",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
    "dir": "bad"
   },
   {
    "label": "S&P500と60日安値",
-   "distance": "あと約1.3%",
-   "meaning": "割れると調整拡大（段階2）",
+   "distance": "あと約1.3%（先物の水準からは約3.4%）",
+   "meaning": "割れると段階2の条件がそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と1.0（逆転）",
+   "distance": "あと約3.1%",
+   "meaning": "段階3の条件の一つが点く",
    "dir": "bad"
   },
   {
    "label": "信用（HYG/IEF）と50日線",
    "distance": "あと約1.7%",
-   "meaning": "上回ると回復サインが1つ増える",
+   "meaning": "回復すると回復サインが2つに",
    "dir": "good"
-  },
-  {
-   "label": "VIX期間構造と1.0",
-   "distance": "あと約3.1%",
-   "meaning": "超えると段階2・3の条件の一つを満たす",
-   "dir": "bad"
   },
   {
    "label": "S&P500と200日線",
-   "distance": "あと約5.8%",
-   "meaning": "上回るとストレスが1つ消える",
-   "dir": "good"
-  },
-  {
-   "label": "VIX期間構造と0.90",
-   "distance": "あと約7.2%",
-   "meaning": "下回ると回復サイン「期間構造が平常化」",
+   "distance": "あと約5.8%（先物の水準からは約3.7%）",
+   "meaning": "回復するとストレスが1つ消える",
    "dir": "good"
   }
  ],
@@ -161,20 +155,20 @@
  ],
  "sources": [
   {
-   "title": "Stocks close higher: chip stocks jump 6% and the S&P 500 wins back 81 points（The Company Chronicle）",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "title": "日経平均は大幅反発、米半導体株高を受け高値引け（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261217/882910.html"
   },
   {
-   "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes（The Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+   "title": "Lutnick hearing and Micron earnings put chips sector on trial（Premarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/17/lutnick-hearing-and-micron-earnings-put-chips-sector-on-trial/"
   },
   {
-   "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports（The Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
+   "title": "US futures climb and oil rises 2% before BoE and ECB rate decisions（MLQ）",
+   "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"
   },
   {
-   "title": "日銀、1・5%に今月利上げへ（神奈川新聞・共同）",
-   "url": "https://www.kanaloco.jp/news/social/article-1326519.html"
+   "title": "ECB Press Conference & BoJ Rate Decision: December 17, 2026（Finobird）",
+   "url": "https://finobird.com/calendar/economic/analysis/ecb-press-conference-and-boj-rate-decision-headline-a-dense-december-17-calendar-2026-12-17/"
   }
  ]
 }

@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-17 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-16",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "東京は半導体主導で3%高。米国株先物は2%高で、このまま引ければ段階1のまま。S&P500が1.4%下げると段階2の条件",
+ "summary": [
+  "東京は1,700円超高。米国株先物も2%高、そのままなら段階1を維持",
+  "上げの勢いが続くか、信用指標が60日安値を保てるか",
+  "S&P500は60日安値まで約1.3%、信用指標は約0.4%"
+ ],
+ "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は1,732円高（+3.0%）の59,766円で高値引け。前日の米半導体株の急反発を受け、AI・半導体の値がさ株が指数を押し上げました。一方、原油高で空運、自動車の一角は軟調。日経高配当株50は+0.6%にとどまり、高配当株は日経平均に対して出遅れました。東証プライムの売買代金は約7.85兆円で、天底の目安（時価総額の1%）には届いていません。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物は約+2.1%、ナスダック100先物は約+2.9%。半導体の反発が続く見込みです。WTI原油は約79ドルで小高く、ドル円は162円前後。VIXは寄り付き前の値がないため、昨夜の終値（23.8）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準（S&amp;P500換算 約7,119）のまま引けると段階1のまま。過去の連動どおりならVIXは約21に下がり、ストレスの「VIXが22以上」が消える見込みです。S&amp;P500が約1.4%下げて引けると60日安値を割り、段階2の条件がそろいます。約3%の下げでは、過去の連動どおりなら信用指標も60日安値を割り、段階3の条件がそろう計算です。上げ方向では、+10%までの範囲で段階は下がりません。</p><p><b>今夜の材料</b>：日本時間22:30に米新規失業保険申請件数とフィラデルフィア連銀景況指数。半導体の対中輸出をめぐる米上院の公聴会、引け後には米メモリー大手の決算。欧州中銀の会合と、明日昼の日銀の政策決定（利上げ予想）も控えます。18日は米国の月次の株価指数オプションの満期です。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（約+2%）で引ける：段階1のまま。VIXが22を下回れば、ストレスが1つ減る見込み</li><li>小幅高〜横ばい：段階1のまま。信用指標の60日安値（あと約0.4%）と期間構造の0.97が焦点</li><li>約1.4%以上の下げ：60日安値割れで段階2の条件がそろう。先物の水準からは約3.4%の反落にあたる</li><li>約3%の下げ：過去の連動どおりならVIXは30前後、信用も崩れて段階3の条件がそろう計算</li></ul>",
+ "checkpoints": [
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.97",
+   "distance": "あと約0.0%（0.970）",
+   "meaning": "上回ると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約0.4%",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約1.3%（先物の水準からは約3.4%）",
+   "meaning": "割れると段階2の条件がそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と1.0（逆転）",
+   "distance": "あと約3.1%",
+   "meaning": "段階3の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約1.7%",
+   "meaning": "回復すると回復サインが2つに",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約5.8%（先物の水準からは約3.7%）",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": true
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経平均は大幅反発、米半導体株高を受け高値引け（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261217/882910.html"
+  },
+  {
+   "title": "Lutnick hearing and Micron earnings put chips sector on trial（Premarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/17/lutnick-hearing-and-micron-earnings-put-chips-sector-on-trial/"
+  },
+  {
+   "title": "US futures climb and oil rises 2% before BoE and ECB rate decisions（MLQ）",
+   "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"
+  },
+  {
+   "title": "ECB Press Conference & BoJ Rate Decision: December 17, 2026（Finobird）",
+   "url": "https://finobird.com/calendar/economic/analysis/ecb-press-conference-and-boj-rate-decision-headline-a-dense-december-17-calendar-2026-12-17/"
+  }
+ ]
+}
