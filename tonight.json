@@ -4,76 +4,68 @@
   {
    "key": "N225",
    "name": "日経平均",
-   "close": 59766,
-   "move": 2.99
+   "close": 60482,
+   "move": 1.2
   },
   {
    "key": "HD50",
    "name": "日経高配当株50 1489",
-   "close": 3383.0,
-   "move": 0.62
+   "close": 3415.0,
+   "move": 0.95
   }
  ],
- "us_date": "2026-12-16",
- "run_at": "2026-12-17 19:36",
+ "us_date": "2026-12-17",
+ "run_at": "2026-12-18 19:36",
  "stage_confirmed": 1,
  "base_stage": 1,
  "beta_smh": 2.67,
- "es_move": 2.08,
- "nq_move": 2.89,
+ "es_move": 0.66,
+ "nq_move": 0.54,
  "futures": {
-  "spx_move": 2.08,
-  "spx": 7119.0,
+  "spx_move": 0.66,
+  "spx": 7244.0,
   "stage": 1,
   "stage_linked": 1,
-  "vix_linked": 20.7,
+  "vix_linked": 19.6,
   "recovery": 1,
   "recovery_linked": 1,
   "turn_on": [],
   "turn_off": [],
   "turn_on_linked": [],
-  "turn_off_linked": [
-   "VIXが22以上"
-  ]
+  "turn_off_linked": []
  },
  "scenarios": [
   {
    "spx_move": -3.0,
-   "spx": 6765.0,
-   "stage": 2,
-   "stage_linked": 3,
-   "vix_linked": 31.1,
+   "spx": 6981.0,
+   "stage": 1,
+   "stage_linked": 1,
+   "vix_linked": 26.7,
    "recovery": 1,
    "recovery_linked": 1,
-   "turn_on": [
-    "S&P500が60日安値割れ"
-   ],
+   "turn_on": [],
    "turn_off": [],
    "turn_on_linked": [
-    "信用（HYG/IEF）が60日安値割れ",
-    "S&P500が60日安値割れ",
-    "VIX期間構造の逆転"
+    "VIX期間構造の逆転",
+    "VIXが22以上"
    ],
    "turn_off_linked": [
-    "期間構造の逆転が解消",
-    "VIXが30超えのあと30を下回る"
+    "期間構造の逆転が解消"
    ]
   },
   {
    "spx_move": -2.0,
-   "spx": 6835.0,
-   "stage": 2,
-   "stage_linked": 2,
-   "vix_linked": 28.7,
+   "spx": 7053.0,
+   "stage": 1,
+   "stage_linked": 1,
+   "vix_linked": 24.6,
    "recovery": 1,
    "recovery_linked": 1,
-   "turn_on": [
-    "S&P500が60日安値割れ"
-   ],
+   "turn_on": [],
    "turn_off": [],
    "turn_on_linked": [
-    "S&P500が60日安値割れ",
-    "VIX期間構造の逆転"
+    "VIX期間構造の逆転",
+    "VIXが22以上"
    ],
    "turn_off_linked": [
     "期間構造の逆転が解消"
@@ -81,27 +73,25 @@
   },
   {
    "spx_move": -1.0,
-   "spx": 6904.0,
+   "spx": 7125.0,
    "stage": 1,
    "stage_linked": 1,
-   "vix_linked": 26.2,
+   "vix_linked": 22.5,
    "recovery": 1,
    "recovery_linked": 1,
    "turn_on": [],
    "turn_off": [],
    "turn_on_linked": [
-    "VIX期間構造の逆転"
+    "VIXが22以上"
    ],
-   "turn_off_linked": [
-    "期間構造の逆転が解消"
-   ]
+   "turn_off_linked": []
   },
   {
    "spx_move": 0.0,
-   "spx": 6974.0,
+   "spx": 7197.0,
    "stage": 1,
    "stage_linked": 1,
-   "vix_linked": 23.8,
+   "vix_linked": 20.4,
    "recovery": 1,
    "recovery_linked": 1,
    "turn_on": [],
@@ -111,10 +101,10 @@
   },
   {
    "spx_move": 1.0,
-   "spx": 7044.0,
+   "spx": 7269.0,
    "stage": 1,
    "stage_linked": 1,
-   "vix_linked": 22.3,
+   "vix_linked": 19.1,
    "recovery": 1,
    "recovery_linked": 1,
    "turn_on": [],
@@ -124,105 +114,109 @@
   },
   {
    "spx_move": 2.0,
-   "spx": 7114.0,
+   "spx": 7341.0,
    "stage": 1,
    "stage_linked": 1,
-   "vix_linked": 20.8,
-   "recovery": 1,
-   "recovery_linked": 1,
-   "turn_on": [],
+   "vix_linked": 17.9,
+   "recovery": 2,
+   "recovery_linked": 4,
+   "turn_on": [
+    "半導体ETFが50日線を回復"
+   ],
    "turn_off": [],
-   "turn_on_linked": [],
-   "turn_off_linked": [
-    "VIXが22以上"
-   ]
+   "turn_on_linked": [
+    "半導体ETFが50日線を回復",
+    "期間構造が平常化（0.90未満）",
+    "VIXが200日線を下回る"
+   ],
+   "turn_off_linked": []
   }
  ],
- "worse_at": {
-  "spx_move": -1.4,
-  "spx": 6876.0,
-  "stage": 2
- },
+ "worse_at": null,
  "better_at": null,
  "worse_at_linked": {
-  "spx_move": -1.4,
-  "spx": 6876.0,
+  "spx_move": -4.4,
+  "spx": 6880.0,
   "stage": 2
  },
- "better_at_linked": null,
+ "better_at_linked": {
+  "spx_move": 8.6,
+  "spx": 7816.0,
+  "stage": 0
+ },
  "slopes": {
   "VIX_dn": -10.27,
-  "VIX_up": -6.25,
+  "VIX_up": -6.11,
   "VIX3M_dn": -5.49,
-  "VIX3M_up": -3.87,
+  "VIX3M_up": -3.82,
   "CREDIT_dn": 0.16,
-  "CREDIT_up": 0.11,
+  "CREDIT_up": 0.13,
   "SCHD_dn": 0.29,
-  "SCHD_up": 0.28
+  "SCHD_up": 0.3
  },
  "levels": [
   {
+   "label": "半導体ETFの50日線（S&P500換算）",
+   "level": 490.47,
+   "need_pct": 1.77,
+   "from_futures": 1.12
+  },
+  {
+   "label": "S&P500の200日線",
+   "level": 7377.06,
+   "need_pct": 2.51,
+   "from_futures": 1.85
+  },
+  {
+   "label": "S&P500の50日線",
+   "level": 7448.3,
+   "need_pct": 3.5,
+   "from_futures": 2.84
+  },
+  {
    "label": "S&P500の60日安値",
    "level": 6882.66,
-   "need_pct": -1.31,
-   "from_futures": -3.39
+   "need_pct": -4.36,
+   "from_futures": -5.02
   },
   {
    "label": "半導体ETFの60日安値（S&P500換算）",
    "level": 393.88,
-   "need_pct": -3.32,
-   "from_futures": -5.41
-  },
-  {
-   "label": "半導体ETFの50日線（S&P500換算）",
-   "level": 493.61,
-   "need_pct": 5.3,
-   "from_futures": 3.22
-  },
-  {
-   "label": "S&P500の200日線",
-   "level": 7375.43,
-   "need_pct": 5.75,
-   "from_futures": 3.67
-  },
-  {
-   "label": "S&P500の50日線",
-   "level": 7460.41,
-   "need_pct": 6.97,
-   "from_futures": 4.89
+   "need_pct": -5.94,
+   "from_futures": -6.6
   }
  ],
  "others": [
   {
    "label": "VIXが22以上",
-   "now": 23.77,
+   "now": 20.38,
    "level": 22.0,
-   "met": true,
-   "need_pct": -7.45,
+   "met": false,
+   "need_pct": 7.95,
    "role": "段階2の条件の一つ（期間構造の逆転とどちらか）"
   },
   {
    "label": "VIXが30以上",
-   "now": 23.77,
+   "now": 20.38,
    "level": 30.0,
    "met": false,
-   "need_pct": 26.21,
+   "need_pct": 47.2,
    "role": "超えると底打ちサイン「30超えのあと30を下回る」がいったん消える"
   },
   {
    "label": "VIX期間構造が1.0以上（逆転）",
-   "now": 0.97,
+   "now": 0.926,
    "level": 1.0,
    "met": false,
-   "need_pct": 3.11,
+   "need_pct": 8.0,
    "role": "段階2・段階3の条件"
   },
   {
    "label": "信用（HYG/IEF）が60日安値割れ",
-   "now": 0.8288,
+   "now": 0.8365,
    "level": 0.8253,
    "met": false,
-   "need_pct": -0.425,
+   "need_pct": -1.331,
    "role": "段階3の条件"
   }
  ],
@@ -230,32 +224,32 @@
   {
    "key": "ES",
    "name": "S&P500先物",
-   "close": 7117.5,
-   "move": 2.08
+   "close": 7243.5,
+   "move": 0.66
   },
   {
    "key": "NQ",
    "name": "ナスダック100先物",
-   "close": 27006.75,
-   "move": 2.89
+   "close": 27532.5,
+   "move": 0.54
   },
   {
    "key": "NIY",
    "name": "日経先物(CME円建て)",
-   "close": 60290.0,
-   "move": 4.72
+   "close": 60960.0,
+   "move": -0.98
   },
   {
    "key": "USDJPY",
    "name": "ドル円",
-   "close": 161.927,
-   "move": 0.08
+   "close": 161.486,
+   "move": -0.41
   },
   {
    "key": "WTI",
    "name": "WTI原油",
-   "close": 79.3,
-   "move": 1.23
+   "close": 80.31,
+   "move": -1.47
   }
  ],
  "assumption": "S&P500は先物の前日比を昨夜の終値に当てはめた概算。半導体ETFは直近60営業日のS&P500との連動の強さ（約2.7倍）で換算。「昨夜のまま」はVIX・期間構造・信用・高配当株ETFが動かないと仮定した判定。「過去の連動どおり」は、直近250営業日にS&P500が1%動いた日に、それらが平均でどれだけ動いたか（下げの日と上げの日を分けて計算）を当てはめた判定。実際のVIXや信用の動きは日によって大きく違う。"

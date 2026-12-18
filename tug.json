@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18 08:06",
+ "updated": "2026-12-18 19:36",
  "us_date": "2026-12-17",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -154,13 +154,7 @@
  "vix_max60": 35.89,
  "changes": {
   "on": [],
-  "off": [
-   {
-    "key": "vix_high",
-    "label": "VIXが22以上",
-    "group": "stress"
-   }
-  ]
+  "off": []
  },
  "prev_stage": 1
 }

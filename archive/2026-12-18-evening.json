@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-18 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-17",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "東京は続伸し60,000円台を回復。米国株先物は小動きで、今夜は四半期末の大量満期と半導体の反応が分かれ目",
+ "summary": [
+  "東京は続伸。米国株先物は小動きで、段階1（注意）が続く見通し",
+  "S&P500が反発を保てるか、VIXが22を超えないか",
+  "VIX 20.4（22で警戒）、信用指標は60日安値まであと約1%"
+ ],
+ "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は716円高の60,482円と続伸。TOPIXは+0.7%、プライムの売買代金は約10兆円と膨らんだ。米半導体株の急伸を受けて半導体株が指数を押し上げた一方、米半導体大手の決算後の時間外安で上値は重かった。日銀の利上げ（1.5%程度）は予想どおり。</p><p><b>寄り付き前の気配</b>：レポートの集計ではS&amp;P500先物が約+0.7%、ナスダック100先物が約+0.5%だが、報道では小幅安〜横ばいの気配もある。ドル円は161円台半ば、原油は80ドル前後。</p><p><b>今夜の仮判定</b>：先物の水準のまま引けると段階1（注意）のまま。段階2にはS&amp;P500の60日安値割れ（あと約4.4%）も必要で、一晩で段階が変わる可能性は低い。</p><p><b>今夜の材料</b>：大きな経済指標はなく、先物・オプションが同時に満期を迎える四半期末の大量満期日で、寄り付きと引けに売買が膨らみやすい。半導体大手の決算（次の四半期の伸びが鈍化）への反応と、米10年債利回りの5%も焦点。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（+0.7%前後）で引ける：段階1のまま。VIXは20を下回る目安。</li><li>S&amp;P500が−1%前後：VIXが22前後へ。段階1のままだが、段階2の条件の片方に近づく。</li><li>S&amp;P500が−2〜3%：VIX 25前後と期間構造の逆転が目安。底打ちサイン「逆転の解消」が消える。段階2には60日安値割れも必要。</li><li>S&amp;P500が+2%以上：回復サインが3つ増え、回復局面の条件に近づく目安。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.8%",
+   "meaning": "回復すると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.3%",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約2.5%（先物の水準から約1.9%）",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と0.90",
+   "distance": "あと約2.8%（0.926）",
+   "meaning": "下回ると期間構造の平常化で回復サイン",
+   "dir": "good"
+  },
+  {
+   "label": "VIXと22",
+   "distance": "あと約8%（20.4）",
+   "meaning": "超えて60日安値割れが重なると段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約4.4%（先物の水準から約5.0%）",
+   "meaning": "割れてVIX22以上か期間構造の逆転なら段階2",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": false
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": false
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "日経平均寄与度ランキング（大引け）～日経平均は続伸（財経新聞／フィスコ）",
+   "url": "https://www.zaikei.co.jp/article/20261218/883197.html"
+  },
+  {
+   "title": "日経平均サマリー（18日）（OANDA）",
+   "url": "https://www.oanda.jp/lab-education/market_news/mn_1049722_202612181753/"
+  },
+  {
+   "title": "Will Micron's guidance gap stall the semiconductor rally?（Premarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/18/will-microns-guidance-gap-stall-the-semiconductor-rally/"
+  },
+  {
+   "title": "Quadruple Witching December 2026（StockTitan）",
+   "url": "https://www.stocktitan.net/articles/quadruple-witching-december-2026"
+  }
+ ]
+}
