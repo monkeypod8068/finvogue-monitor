@@ -1,21 +1,27 @@
 {
- "updated": "2026-12-18 19:36",
- "edition": "夕方版",
- "us_date": "2026-12-17",
+ "updated": "2026-12-19 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-18",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "東京は続伸し60,000円台を回復。米国株先物は小動きで、今夜は四半期末の大量満期と半導体の反応が分かれ目",
+ "headline": "S&P500は3日続伸で+1.46%、VIXは17台に低下し回復サインが3つそろう。信用指標は50日線の手前で足踏み",
  "summary": [
-  "東京は続伸。米国株先物は小動きで、段階1（注意）が続く見通し",
-  "S&P500が反発を保てるか、VIXが22を超えないか",
-  "VIX 20.4（22で警戒）、信用指標は60日安値まであと約1%"
+  "株高でVIXは17台に低下、回復サインが3つそろった",
+  "信用指標が50日線を回復できるか",
+  "S&P500は200日線まであと約1.1%"
  ],
- "analysis_html": "<p><b>今日の東京（確定）</b>：日経平均は716円高の60,482円と続伸。TOPIXは+0.7%、プライムの売買代金は約10兆円と膨らんだ。米半導体株の急伸を受けて半導体株が指数を押し上げた一方、米半導体大手の決算後の時間外安で上値は重かった。日銀の利上げ（1.5%程度）は予想どおり。</p><p><b>寄り付き前の気配</b>：レポートの集計ではS&amp;P500先物が約+0.7%、ナスダック100先物が約+0.5%だが、報道では小幅安〜横ばいの気配もある。ドル円は161円台半ば、原油は80ドル前後。</p><p><b>今夜の仮判定</b>：先物の水準のまま引けると段階1（注意）のまま。段階2にはS&amp;P500の60日安値割れ（あと約4.4%）も必要で、一晩で段階が変わる可能性は低い。</p><p><b>今夜の材料</b>：大きな経済指標はなく、先物・オプションが同時に満期を迎える四半期末の大量満期日で、寄り付きと引けに売買が膨らみやすい。半導体大手の決算（次の四半期の伸びが鈍化）への反応と、米10年債利回りの5%も焦点。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（+0.7%前後）で引ける：段階1のまま。VIXは20を下回る目安。</li><li>S&amp;P500が−1%前後：VIXが22前後へ。段階1のままだが、段階2の条件の片方に近づく。</li><li>S&amp;P500が−2〜3%：VIX 25前後と期間構造の逆転が目安。底打ちサイン「逆転の解消」が消える。段階2には60日安値割れも必要。</li><li>S&amp;P500が+2%以上：回復サインが3つ増え、回復局面の条件に近づく目安。</li></ul>",
+ "analysis_html": "<p>18日の米国株は3日続伸。S&amp;P500は+1.46%の7,301、ナスダック総合は+1.92%。年内最後の先物・オプションの同時満期の日で、前日に急騰した半導体はメモリー大手の慎重な見通しで上げ幅を抑えられ、半導体ETFは+0.5%にとどまりました。VIXは−14.7%の17.39と11月初め以来の低水準。米10年債利回りは5%目前で横ばい、ハイイールド債は小幅安でした。東京では日銀が政策金利を1.5%程度へ引き上げ、日経平均は8日以来の6万台で引けました。</p><p>判定は<b>段階1（注意）が継続</b>。VIX期間構造が0.86まで下がって平常化し、VIXも200日線を下回ったため、回復サインが3つそろい「回復局面」の目安に入りました。底打ちサインは3つ中2つが点灯したままです。一方、半導体ETFとS&amp;P500はまだ200日線の下で、最も格付けの低い社債の利回り差も高止まりしています。前夜の先物の水準（+0.7%）より上げ幅が大きく、ボラの低下も想定より速く進みました。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）：50日線まであと約0.7%（回復サインが4つに）、60日安値まであと約1.3%（割れると段階3の条件の一つ）</li><li>S&amp;P500：200日線まであと約1.1%、60日安値まであと約5.7%</li><li>半導体ETF：50日線まであと約3.6%</li><li>VIX：22まであと約27%、期間構造の逆転（1.0）まであと約17%</li><li>今後の予定：12/23 米PCE・GDP確報値・耐久財受注、12/24 米国は短縮取引、12/25 米国休場・東京都区部CPI（予定）</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）と50日線",
-   "distance": "あと約0.8%",
-   "meaning": "回復すると回復サインが1つ増える",
+   "distance": "あと約0.7%",
+   "meaning": "回復すると回復サインが4つに増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約1.1%",
+   "meaning": "回復するとストレスが1つ消える",
    "dir": "good"
   },
   {
@@ -25,27 +31,21 @@
    "dir": "bad"
   },
   {
-   "label": "S&P500と200日線",
-   "distance": "あと約2.5%（先物の水準から約1.9%）",
-   "meaning": "回復するとストレスが1つ消える",
+   "label": "半導体ETFと50日線",
+   "distance": "あと約3.6%",
+   "meaning": "回復すると回復サインが1つ増える",
    "dir": "good"
-  },
-  {
-   "label": "VIX期間構造（VIX/VIX3M）と0.90",
-   "distance": "あと約2.8%（0.926）",
-   "meaning": "下回ると期間構造の平常化で回復サイン",
-   "dir": "good"
-  },
-  {
-   "label": "VIXと22",
-   "distance": "あと約8%（20.4）",
-   "meaning": "超えて60日安値割れが重なると段階2",
-   "dir": "bad"
   },
   {
    "label": "S&P500と60日安値",
-   "distance": "あと約4.4%（先物の水準から約5.0%）",
+   "distance": "あと約5.7%",
    "meaning": "割れてVIX22以上か期間構造の逆転なら段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約17%（0.857）",
+   "meaning": "逆転すると段階2・3の条件の一つが点く",
    "dir": "bad"
   }
  ],
@@ -115,11 +115,11 @@
    "signals": [
     {
      "label": "期間構造が平常化（0.90未満）",
-     "on": false
+     "on": true
     },
     {
      "label": "VIXが200日線を下回る",
-     "on": false
+     "on": true
     },
     {
      "label": "半導体ETFが50日線を回復",
@@ -155,20 +155,20 @@
  ],
  "sources": [
   {
-   "title": "日経平均寄与度ランキング（大引け）～日経平均は続伸（財経新聞／フィスコ）",
-   "url": "https://www.zaikei.co.jp/article/20261218/883197.html"
+   "title": "Equities climb in broad rally but Micron warning weighs on semis（Reuters / Investing.com）",
+   "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
   },
   {
-   "title": "日経平均サマリー（18日）（OANDA）",
-   "url": "https://www.oanda.jp/lab-education/market_news/mn_1049722_202612181753/"
+   "title": "日銀 利上げ決定 政策金利1.5％に（NHK）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478"
   },
   {
-   "title": "Will Micron's guidance gap stall the semiconductor rally?（Premarket Daily）",
-   "url": "https://premarketdaily.com/2026/12/18/will-microns-guidance-gap-stall-the-semiconductor-rally/"
+   "title": "来週の日経平均見通し（12/21～12/25）（外為どっとコム）",
+   "url": "https://www.gaitame.com/media/entry/2026/12/18/170741"
   },
   {
-   "title": "Quadruple Witching December 2026（StockTitan）",
-   "url": "https://www.stocktitan.net/articles/quadruple-witching-december-2026"
+   "title": "Week in Focus 21st–24th December 2026（Newsquawk）",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
   }
  ]
 }
