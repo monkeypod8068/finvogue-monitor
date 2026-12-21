@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-22 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-21",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "S&P500は4日続伸で200日線まであと約0.5%に迫ったが、半導体は反落。段階1を確定、シグナルに変化なし",
+ "summary": [
+  "S&P500は4日続伸、半導体は反落。段階1で変化なし",
+  "S&P500の200日線と信用指標の50日線を回復できるか",
+  "200日線まであと約0.5%、信用指標の50日線まで約0.1%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は+0.66%の7,349と4日続伸。AI関連の大型株が買われた一方、半導体ETFは−1.0%と反落しました。米上院が先端半導体の輸出規制を強める法案を可決し、下院でも審議が進んだことが重荷です。VIXは17.00に低下、米10年債利回りは約5.01%と5%台に戻りました。信用指標（HYG/IEF）は小幅に改善しています。</p><p><b>判定</b>：<b>段階1「注意(調整)」を確定</b>。点灯・消灯したシグナルはありません。回復サインは5つ中3つ（期間構造の平常化、VIXの200日線割れ、高ベータ株の反転）で回復局面を維持、底打ちサインは3つ中2つです。前夜の先物の気配どおり段階は変わりませんでしたが、S&amp;P500は200日線を回復できませんでした。</p><p><b>次の分岐点</b>：回復側では、S&amp;P500の200日線まであと約0.5%、信用指標の50日線まであと約0.1%と、どちらもすぐ手前です。悪化側でいちばん近いのは信用指標の60日安値（あと約1.9%）。S&amp;P500の60日安値まではあと約6%と距離があります。最も格付けの低い社債の利回り差は高止まりしたままです。</p><h3>見ているポイント</h3><ul><li>S&amp;P500の200日線（7,382）：あと約0.5%で回復、ストレスが1つ消える</li><li>信用指標の50日線：あと約0.1%で回復サインが4つに</li><li>信用指標の60日安値：あと約1.9%で暴落型の条件の一つが点く</li><li>予定：22日（日本時間23日0時）に米消費者信頼感、23日（同22時30分）に米PCE物価とGDP確報値。24日は米国が短縮取引、25日は休場</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.1%",
+   "meaning": "回復すると回復サインが4つに増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.5%",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.9%",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFと50日線",
+   "distance": "あと約4.1%",
+   "meaning": "回復すると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約6.4%",
+   "meaning": "割れてVIX22以上か期間構造の逆転なら段階2",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）と1.0",
+   "distance": "あと約17%（0.855）",
+   "meaning": "逆転すると段階2・3の条件の一つが点く",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "S&P 500 gains a fourth day to 7,349 as the 10-year yield climbs back above 5% (The Company Chronicle)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+  },
+  {
+   "title": "U.S. stocks roll to another gain and Wall Street's longest winning streak since October (AP/CP24)",
+   "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+  },
+  {
+   "title": "本日の東京株式市場見通し（日本インタビュ新聞）",
+   "url": "https://www.media-ir.com/news/?p=192221"
+  }
+ ]
+}
