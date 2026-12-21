@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19 08:06",
+ "updated": "2026-12-21 19:40",
  "us_date": "2026-12-18",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -53,7 +53,7 @@
     {
      "label": "信用（HYG/IEF）の60日安値割れ",
      "met": false,
-     "dist": -1.28,
+     "dist": -1.47,
      "alts": []
     },
     {
@@ -117,7 +117,7 @@
    {
     "label": "信用（HYG/IEF）の50日線回復",
     "met": false,
-    "dist": 0.75,
+    "dist": 0.56,
     "alts": []
    },
    {
@@ -140,12 +140,12 @@
  ],
  "heat": [],
  "credit": {
-  "low": 0.8253,
+  "low": 0.8238,
   "now": 0.8361,
-  "ma50": 0.8423,
-  "pos": 0.633,
-  "to_low": -1.28,
-  "to_ma50": 0.75
+  "ma50": 0.8408,
+  "pos": 0.723,
+  "to_low": -1.47,
+  "to_ma50": 0.56
  },
  "bottom": {
   "on": 2,
@@ -153,18 +153,7 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "rc_term",
-    "label": "期間構造が平常化（0.90未満）",
-    "group": "recovery"
-   },
-   {
-    "key": "rc_vix",
-    "label": "VIXが200日線を下回る",
-    "group": "recovery"
-   }
-  ],
+  "on": [],
   "off": []
  },
  "prev_stage": 1
