@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22 08:06",
- "edition": "朝版",
+ "updated": "2026-12-22 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-21",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "S&P500は4日続伸で200日線まであと約0.5%に迫ったが、半導体は反落。段階1を確定、シグナルに変化なし",
+ "headline": "東京は半導体安で4日ぶり反落。米国株先物はナスダック中心に安く、半導体の輸出規制が今夜の重し",
  "summary": [
-  "S&P500は4日続伸、半導体は反落。段階1で変化なし",
-  "S&P500の200日線と信用指標の50日線を回復できるか",
-  "200日線まであと約0.5%、信用指標の50日線まで約0.1%"
+  "東京は反落、ナスダック先物は約1%安。先物の水準なら段階1のまま",
+  "半導体の輸出規制法案を受けた半導体株の下げが、どこまで広がるか",
+  "S&P500の200日線まであと約0.9%、信用指標の60日安値まで約1.9%"
  ],
- "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は+0.66%の7,349と4日続伸。AI関連の大型株が買われた一方、半導体ETFは−1.0%と反落しました。米上院が先端半導体の輸出規制を強める法案を可決し、下院でも審議が進んだことが重荷です。VIXは17.00に低下、米10年債利回りは約5.01%と5%台に戻りました。信用指標（HYG/IEF）は小幅に改善しています。</p><p><b>判定</b>：<b>段階1「注意(調整)」を確定</b>。点灯・消灯したシグナルはありません。回復サインは5つ中3つ（期間構造の平常化、VIXの200日線割れ、高ベータ株の反転）で回復局面を維持、底打ちサインは3つ中2つです。前夜の先物の気配どおり段階は変わりませんでしたが、S&amp;P500は200日線を回復できませんでした。</p><p><b>次の分岐点</b>：回復側では、S&amp;P500の200日線まであと約0.5%、信用指標の50日線まであと約0.1%と、どちらもすぐ手前です。悪化側でいちばん近いのは信用指標の60日安値（あと約1.9%）。S&amp;P500の60日安値まではあと約6%と距離があります。最も格付けの低い社債の利回り差は高止まりしたままです。</p><h3>見ているポイント</h3><ul><li>S&amp;P500の200日線（7,382）：あと約0.5%で回復、ストレスが1つ消える</li><li>信用指標の50日線：あと約0.1%で回復サインが4つに</li><li>信用指標の60日安値：あと約1.9%で暴落型の条件の一つが点く</li><li>予定：22日（日本時間23日0時）に米消費者信頼感、23日（同22時30分）に米PCE物価とGDP確報値。24日は米国が短縮取引、25日は休場</li></ul>",
+ "analysis_html": "<p><b>今日の東京（確定値）</b>：日経平均は425円安の61,014円と4日ぶり反落。米議会で半導体の輸出規制を強める法案が可決されたことを受け、アドバンテストと東京エレクトロンの2銘柄で約374円押し下げました。一方、東証プライムでは約6割の銘柄が上昇し、TOPIXは上昇。日経高配当株50（1489）は+2.7%と、守りの銘柄が優位でした。</p><p><b>寄り付き前の気配</b>：S&amp;P500先物は約0.4%安、ナスダック100先物は約1.2%安。半導体株が時間外で大きく売られています。ドル円は161円台半ば、米10年債利回りは約5.0%。</p><p><b>今夜の仮判定</b>：先物の水準（S&amp;P500で約7,320）のまま引けると、過去の連動どおりでも<b>段階1のまま</b>で、シグナルの点灯・消灯もない見込みです。過去の連動どおりなら、段階2の条件がそろうのはS&amp;P500が約6%下げたとき。逆に約1%上げると、信用指標が50日線を回復し、S&amp;P500も200日線を回復する見込みです。</p><p><b>今夜の材料</b>：日本時間23日0時に12月の米消費者信頼感（予想101.8、前回103.3）。23日22時30分に米PCE物価・GDP確報値・耐久財受注。24日は米国が短縮取引、25日は休場です。</p><h3>今夜のシナリオ</h3><ul><li>先物の水準（約−0.4%）で引ける：段階1のまま。半導体の下げがS&amp;P500全体に広がらなければ、変化は小さい</li><li>S&amp;P500が約1%上げる：信用指標の50日線回復と200日線回復が同時に見込まれ、回復サインが4つに</li><li>S&amp;P500が2%以上下げる：VIXが20前後へ上がり、期間構造の平常化とVIXの200日線割れが消える見込み。段階は1のまま</li><li>S&amp;P500が3%下げる：VIXが22前後と段階2の条件の一つに届く水準。ただし価格の60日安値まではまだ距離がある</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）と50日線",
@@ -20,8 +20,14 @@
   },
   {
    "label": "S&P500と200日線",
-   "distance": "あと約0.5%",
+   "distance": "あと約0.9%（先物の水準から）",
    "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "半導体ETFと50日線",
+   "distance": "あと約3.8%",
+   "meaning": "回復すると回復サインが1つ増える",
    "dir": "good"
   },
   {
@@ -31,21 +37,15 @@
    "dir": "bad"
   },
   {
-   "label": "半導体ETFと50日線",
-   "distance": "あと約4.1%",
-   "meaning": "回復すると回復サインが1つ増える",
-   "dir": "good"
-  },
-  {
-   "label": "S&P500と60日安値",
-   "distance": "あと約6.4%",
-   "meaning": "割れてVIX22以上か期間構造の逆転なら段階2",
+   "label": "VIXと22",
+   "distance": "あと約29%",
+   "meaning": "超えると調整拡大（段階2）の条件の一つが点く",
    "dir": "bad"
   },
   {
-   "label": "VIX期間構造（VIX/VIX3M）と1.0",
-   "distance": "あと約17%（0.855）",
-   "meaning": "逆転すると段階2・3の条件の一つが点く",
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%（先物の水準から）",
+   "meaning": "割れると調整拡大（段階2）の条件の一つが点く",
    "dir": "bad"
   }
  ],
@@ -155,16 +155,20 @@
  ],
  "sources": [
   {
-   "title": "S&P 500 gains a fourth day to 7,349 as the 10-year yield climbs back above 5% (The Company Chronicle)",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+   "title": "日経平均寄与度ランキング（大引け）～日経平均は4日ぶり反落、アドバンテストや東エレクが2銘柄で約374円分押し下げ（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261222/883757.html"
   },
   {
-   "title": "U.S. stocks roll to another gain and Wall Street's longest winning streak since October (AP/CP24)",
-   "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+   "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters（Reuters / Yahoo Finance）",
+   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
   },
   {
-   "title": "本日の東京株式市場見通し（日本インタビュ新聞）",
-   "url": "https://www.media-ir.com/news/?p=192221"
+   "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  },
+  {
+   "title": "Upcoming economic releases（TD Economics）",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm"
   }
  ]
 }
