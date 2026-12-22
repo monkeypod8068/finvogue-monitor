@@ -1,0 +1,174 @@
+{
+ "updated": "2026-12-23 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-22",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "米議会の対中輸出規制法案で半導体株が約5%急落もS&P500は0.4%安にとどまり、段階1を継続。VIXは17台で落ち着いたまま",
+ "summary": [
+  "半導体が約5%急落、S&P500は0.4%安で段階1を継続",
+  "信用指標が50日線を回復し、S&P500が200日線に戻れるか",
+  "信用指標は50日線まであと約0.2%、60日安値まで約1.8%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は0.42%安の7,318で、5営業日ぶりに反落しました。米議会が先端AI半導体の対中輸出規制を強める法案を可決したことを受け、半導体ETF（SMH）は4.7%安、フィラデルフィア半導体株指数は4.6%安と大きく下げました。一方でS&amp;P500の多くの銘柄は上昇し、エネルギーや生活必需品が買われたため、指数全体の下げは小幅でした。VIXは17.35とわずかに上昇しただけで、米10年債利回りは約5.0%で横ばい。信用指標（HYG/IEF）もほぼ横ばいでした。前夜の先物の水準（約0.4%安）どおりの着地です。</p><p><b>判定</b>：段階1「注意（調整）」を継続し、点灯・消灯したシグナルはありません。底打ちサインは3つ中2つ、回復サインは5つ中3つの点灯が続いています。最も格付けの低い社債の利回り差はなお高止まりしています。</p><p><b>次の分岐点</b>：回復側は、信用指標の50日線まであと約0.2%、S&amp;P500の200日線まであと約0.9%と近い位置にあります。悪化側では、信用指標の60日安値まで約1.8%、S&amp;P500の60日安値まで約6%で、まだ距離があります。</p><h3>見ているポイント</h3><ul><li>信用指標の50日線（あと約0.2%）：回復すると回復サインが4つに</li><li>S&amp;P500の200日線（あと約0.9%）：回復するとストレスが1つ消える</li><li>半導体ETFの50日線（あと約8%）：規制法案の下げからどこまで戻せるか</li><li>信用指標の60日安値（あと約1.8%）：割れると暴落型の条件の一つが点く</li><li>予定：23日に米GDP確報値・PCE物価・新規失業保険申請件数、24日は米国が短縮取引（日本時間25日3時まで）、25日は米国が休場。日本では24日に日銀総裁の講演、28日に日銀会合の「主な意見」（12月分）</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.2%",
+   "meaning": "回復すると回復サインが4つに増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.9%",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "半導体ETFと50日線",
+   "distance": "あと約8%",
+   "meaning": "回復すると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.8%",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約6%",
+   "meaning": "割れると調整拡大（段階2）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約13%",
+   "meaning": "超えると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally（The Company Chronicle）",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+  },
+  {
+   "title": "Tech stocks fall and help break Wall Street's 4-day winning streak（AP / Toledo Blade）",
+   "url": "https://www.toledoblade.com/business/stock-market/2026/12/22/tech-stocks-fall-help-break-wall-streets-4-day-winning-streak/stories/20261222096"
+  },
+  {
+   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street（The Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+  },
+  {
+   "title": "公表予定（日本銀行）",
+   "url": "https://www.boj.or.jp/announcements/calendar/"
+  }
+ ]
+}
