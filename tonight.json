@@ -4,29 +4,29 @@
   {
    "key": "N225",
    "name": "日経平均",
-   "close": 61014,
-   "move": -0.69
+   "close": 60197,
+   "move": -2.02
   },
   {
    "key": "HD50",
    "name": "日経高配当株50 1489",
-   "close": 3508.0,
-   "move": 2.72
+   "close": 3517.0,
+   "move": 0.26
   }
  ],
  "us_date": "2026-12-21",
- "run_at": "2026-12-22 19:36",
+ "run_at": "2026-12-23 19:39",
  "stage_confirmed": 1,
  "base_stage": 1,
  "beta_smh": 2.62,
- "es_move": -0.41,
- "nq_move": -1.19,
+ "es_move": -0.31,
+ "nq_move": -1.25,
  "futures": {
-  "spx_move": -0.41,
-  "spx": 7319.0,
+  "spx_move": -0.31,
+  "spx": 7326.0,
   "stage": 1,
   "stage_linked": 1,
-  "vix_linked": 17.7,
+  "vix_linked": 17.5,
   "recovery": 3,
   "recovery_linked": 3,
   "turn_on": [],
@@ -168,31 +168,31 @@
    "label": "S&P500の200日線",
    "level": 7382.46,
    "need_pct": 0.45,
-   "from_futures": 0.87
+   "from_futures": 0.77
   },
   {
    "label": "S&P500の50日線",
    "level": 7429.77,
    "need_pct": 1.1,
-   "from_futures": 1.51
+   "from_futures": 1.41
   },
   {
    "label": "半導体ETFの50日線（S&P500換算）",
    "level": 483.74,
    "need_pct": 1.46,
-   "from_futures": 1.87
+   "from_futures": 1.77
   },
   {
    "label": "半導体ETFの60日安値（S&P500換算）",
    "level": 392.84,
    "need_pct": -5.99,
-   "from_futures": -5.58
+   "from_futures": -5.68
   },
   {
    "label": "S&P500の60日安値",
    "level": 6882.66,
    "need_pct": -6.35,
-   "from_futures": -5.93
+   "from_futures": -6.03
   }
  ],
  "others": [
@@ -233,32 +233,32 @@
   {
    "key": "ES",
    "name": "S&P500先物",
-   "close": 7384.0,
-   "move": -0.41
+   "close": 7391.5,
+   "move": -0.31
   },
   {
    "key": "NQ",
    "name": "ナスダック100先物",
-   "close": 27841.75,
-   "move": -1.19
+   "close": 27828.5,
+   "move": -1.25
   },
   {
    "key": "NIY",
    "name": "日経先物(CME円建て)",
-   "close": 60590.0,
-   "move": -1.55
+   "close": 60540.0,
+   "move": -1.63
   },
   {
    "key": "USDJPY",
    "name": "ドル円",
-   "close": 161.493,
-   "move": -0.12
+   "close": 161.756,
+   "move": 0.04
   },
   {
    "key": "WTI",
    "name": "WTI原油",
-   "close": 82.71,
-   "move": 0.94
+   "close": 81.45,
+   "move": -3.43
   }
  ],
  "assumption": "S&P500は先物の前日比を昨夜の終値に当てはめた概算。半導体ETFは直近60営業日のS&P500との連動の強さ（約2.6倍）で換算。「昨夜のまま」はVIX・期間構造・信用・高配当株ETFが動かないと仮定した判定。「過去の連動どおり」は、直近250営業日にS&P500が1%動いた日に、それらが平均でどれだけ動いたか（下げの日と上げの日を分けて計算）を当てはめた判定。実際のVIXや信用の動きは日によって大きく違う。"
