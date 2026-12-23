@@ -97,7 +97,9 @@
    "signals": [
     {
      "label": "VVIXがVIXより先にピークアウト",
-     "on": false
+     "on": false,
+     "done": true,
+     "since": "11/24"
     },
     {
      "label": "期間構造の逆転が解消",

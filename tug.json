@@ -149,7 +149,12 @@
  },
  "bottom": {
   "on": 2,
-  "total": 3
+  "total": 3,
+  "seen": 3,
+  "done_labels": [
+   "VVIXがVIXより先にピークアウト"
+  ],
+  "since": "2026-11-20"
  },
  "vix_max60": 35.89,
  "changes": {

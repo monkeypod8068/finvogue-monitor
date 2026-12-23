@@ -199,6 +199,7 @@ details.more[open] summary::before{content:"－ ";}
 .sig.on .dot{background:var(--bad);border-color:var(--bad)} .sig.on{font-weight:600}
 .grp.positive .sig.on .dot{background:var(--good);border-color:var(--good)}
 .sig.off{color:var(--muted)}
+.sig.done .dot{border:2px solid var(--good);background:transparent} .sig.done .dn{color:var(--good);font-size:12.5px;margin-left:4px}
 html.embed .sig.off{display:none}
 .none{font-size:13px;color:var(--faint)}
 /* 先頭のグループ(ストレス)は横幅いっぱいにして2列で並べ、隣に空白を作らない */
@@ -418,7 +419,7 @@ html.embed .sig.off{display:none}
         '<span>いま<br>'+c.now.toFixed(4)+'</span>'+
         '<span>50日線 '+c.ma50.toFixed(4)+'<br><span class="g">超えると回復サイン '+pctTxt(c.to_ma50)+'</span></span></div></div>';}
     var badges=[];
-    if(T.bottom&&T.bottom.on>0) badges.push('<span class="chip">急なパニックは沈静化（底打ちサイン '+T.bottom.on+'/'+T.bottom.total+'）</span>');
+    if(T.bottom&&(T.bottom.seen||T.bottom.on)>0) badges.push('<span class="chip">急なパニックは沈静化（底打ちサイン '+(T.bottom.seen!=null?'この局面で '+T.bottom.seen:T.bottom.on)+'/'+T.bottom.total+(T.bottom.seen!=null?' 点灯済み':'')+'）</span>');
     if(badges.length) h+='<div class="badges">'+badges.join("")+'</div>';
     var foc=Array.isArray(d.summary)&&d.summary[1]; if(foc&&typeof foc==="object") foc=foc.text;
     if(foc) h+='<p class="focus"><b>焦点</b>　'+esc(String(foc).replace(/^(次の|今夜の|今日の)?焦点は[、，]?/,""))+'</p>';
@@ -535,10 +536,16 @@ html.embed .sig.off{display:none}
     if(d.signal_groups&&d.signal_groups.length){
       h.push('<h2>シグナルの点灯状況</h2><div class="groups">'+d.signal_groups.map(function(g){
         var sigs=g.signals||[], on=sigs.filter(function(x){return x.on;}).length;
-        return '<div class="card grp'+(g.positive?" positive":"")+'"><h3><span>'+esc(g.name)+'</span><span class="cnt">'+on+' / '+sigs.length+' 点灯</span></h3>'+
+        // 底打ちサインは、局面の中で一度点いたものを「点灯済み」として残す（latest.json の done、または tug.json の done_labels）
+        var DL=(g.name==="底打ちサイン"&&T&&T.bottom&&T.bottom.done_labels)||[];
+        var isDone=function(x){return !x.on&&(x.done===true||DL.indexOf(x.label)>=0);};
+        var dn=sigs.filter(isDone).length;
+        var cnt=dn?((on+dn)+' / '+sigs.length+' 点灯済み'):(on+' / '+sigs.length+' 点灯');
+        return '<div class="card grp'+(g.positive?" positive":"")+'"><h3><span>'+esc(g.name)+'</span><span class="cnt">'+cnt+'</span></h3>'+
           '<div class="sigs">'+sigs.map(function(x){var nw=(x.on&&NEWS[x.label])?'<em class="new'+(NEWS[x.label]==="stress"?" bad":"")+'">NEW</em>':'';
-          return '<div class="sig '+(x.on?"on":"off")+'"><span class="dot"></span><span class="lb">'+esc(x.label)+'</span>'+nw+'</div>';}).join("")+'</div>'+
-          (EMBED&&on===0?'<div class="none">点灯なし</div>':'')+'</div>';
+          var d0=isDone(x);
+          return '<div class="sig '+(x.on?"on":(d0?"done":"off"))+'"><span class="dot"></span><span class="lb">'+esc(x.label)+(d0?'<span class="dn">（この局面で'+(x.since?esc(x.since)+'に':'')+'点灯済み）</span>':'')+'</span>'+nw+'</div>';}).join("")+'</div>'+
+          (EMBED&&on+dn===0?'<div class="none">点灯なし</div>':'')+'</div>';
       }).join("")+'</div>');
     }
     if(d.analysis_html){
