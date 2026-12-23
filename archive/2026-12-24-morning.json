@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-24 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-23",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "米国株は半導体の持ち直しで反発し、VIXは15台に低下。段階1を継続し、信用指標とS&P500は回復の節目の目前で引けた",
+ "summary": [
+  "米国株は反発しVIXは15台に低下。段階1（注意）を継続",
+  "信用指標とS&P500が節目の線を回復できるか",
+  "信用指標の50日線まであと約0.04%、S&P500の200日線まで約0.1%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は0.8%高の7,378、ナスダック総合は1.1%高、ダウは初めて5万ドル台で引けました。前日に急落した半導体株は持ち直し、エヌビディアは約3%高。11月のPCE物価はコア前年比3.4%と約3年ぶりの高さで、米10年債利回りは5.03%と高止まりしましたが、株は崩れませんでした。VIXは15.68まで下がり、期間構造（VIX/VIX3M）は0.82と60日の最低水準です。信用指標（HYG/IEF）は横ばいでした。</p><p><b>判定</b>：段階1「注意（調整）」を継続。点灯・消灯したシグナルはありません。回復サインは3つ（期間構造の平常化、VIXが200日線を下回る、高ベータ株の反転）で回復局面を保っています。最も格付けの低い社債の利回り差は高い水準が続いています。</p><p><b>分岐点</b>：信用指標の50日線まであと約0.04%、S&amp;P500の200日線まであと約0.1%と、どちらも回復の目前。悪化側で最も近いのは信用指標の60日安値（あと約1.9%）で、S&amp;P500の60日安値まではあと約7%あります。</p><h3>見ているポイント</h3><ul><li>信用指標が50日線を回復すると回復サインが4つに（あと約0.04%）</li><li>S&amp;P500が200日線を回復するとストレスが1つ消える（あと約0.1%）</li><li>信用指標の60日安値（あと約1.9%）</li><li>予定：24日は米国が短縮取引、25日はクリスマスで休場。米議会で可決した半導体の輸出規制法案は大統領の署名待ち</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）と50日線",
+   "distance": "あと約0.04%",
+   "meaning": "回復すると回復サインが4つに増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と200日線",
+   "distance": "あと約0.1%",
+   "meaning": "回復するとストレスが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）と60日安値",
+   "distance": "あと約1.9%",
+   "meaning": "割れると暴落型（段階3）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFと50日線",
+   "distance": "あと約6.5%",
+   "meaning": "回復すると回復サインが1つ増える",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500と60日安値",
+   "distance": "あと約7%",
+   "meaning": "割れると調整拡大（段階2）の条件の一つが点く",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造と0.97",
+   "distance": "あと約19%",
+   "meaning": "超えると底打ちサイン「逆転の解消」が消える",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": false
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wall Street drifts higher in its last full day of trading this week（AP / BNN Bloomberg）",
+   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+  },
+  {
+   "title": "Daily market summary December 23 2026（Vista Partners）",
+   "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+  },
+  {
+   "title": "日経平均の概況【12月23日】（世界一やさしい投資の学校）",
+   "url": "https://tbladvisory.com/20261223nk/"
+  }
+ ]
+}
