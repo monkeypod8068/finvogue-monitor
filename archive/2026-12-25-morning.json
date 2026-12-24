@@ -1,0 +1,172 @@
+{
+ "updated": "2026-12-25 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-24",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "米中の貿易休戦延長でS&P500は200日線の上で引け、VIXは14台に低下。ストレスのサインが2つ消え、段階1が続く",
+ "summary": [
+  "S&P500が200日線を回復、VIXは14台。ストレスのサインが2つ消灯",
+  "高配当株と信用指標が50日線の上を保てるか",
+  "高配当株ETFの50日線まで約0.1%、S&P500の200日線まで約0.5%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：クリスマスイブの短縮取引で、S&amp;P500は+0.7%の7,431、ダウは+0.9%で5万ドル台を維持、ナスダック総合は+0.6%。米中の貿易休戦が1月10日から7月10日まで延長されたことが支えになりました。一方、半導体ETFは−0.7%と軟調で、中国向け半導体輸出を巡る法案への警戒が残っています。VIXは14.82まで下がり、米10年債利回りは約5.03%。信用指標（HYG/IEF）は小幅に改善しました。商いの薄い短縮取引での値動きである点には注意が必要です。</p><p><b>判定とシグナルの変化</b>：段階1「注意(調整)」が続きました。S&amp;P500が200日線を上回って引け、「S&amp;P500が200日線割れ」が消灯。高配当株ETFも50日線を回復し、ストレスのサインは3つ（半導体ETFの200日線割れと高値からの下落、日経平均の200日線割れ）に減りました。前夜の先物の水準（+0.2%）より上げが大きく、消えたサインも1つ多くなりました。回復サインは5つ中4つ点灯が続き、底打ちサインはこの局面で3つとも点灯済みです。最も格付けの低い社債の利回り差は高止まりしています。</p><p><b>次の分岐点</b>：悪化側で近いのは、高配当株ETFの50日線（あと約0.1%）、信用指標の50日線（あと約0.3%）、S&amp;P500の200日線（あと約0.5%）。回復側は半導体ETFの50日線（あと約6%）で、回復サインが5つそろう目安です。</p><h3>見ているポイント</h3><ul><li>高配当株ETFの50日線：あと約0.1%下で再びストレスのサイン</li><li>信用（HYG/IEF）の50日線：あと約0.3%下で回復サインが1つ消える</li><li>S&amp;P500の200日線：あと約0.5%下で再びストレスのサイン</li><li>半導体ETFの50日線：あと約6%上で回復サインが5つすべて点灯</li><li>予定：米国は25日休場、28日（月）再開。1月8日に米雇用統計。東京は25日に東京都区部CPI、11月の失業率・有効求人倍率</li></ul>",
+ "checkpoints": [
+  {
+   "label": "高配当株ETFの50日線",
+   "distance": "あと約0.1%（下）",
+   "meaning": "割れると「高配当株ETFが50日線割れ」が再点灯",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）の50日線",
+   "distance": "あと約0.3%（下）",
+   "meaning": "割れると回復サインが1つ消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,391）",
+   "distance": "あと約0.5%（下）",
+   "meaning": "割れると「S&P500が200日線割れ」が再点灯",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）の60日安値",
+   "distance": "あと約2%（下）",
+   "meaning": "割れると段階3の条件の一つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFの50日線",
+   "distance": "あと約6%（上）",
+   "meaning": "回復すると回復サインが5つすべて点灯",
+   "dir": "good"
+  },
+  {
+   "label": "S&P500の60日安値（約6,883）",
+   "distance": "あと約7%（下）",
+   "meaning": "割れると段階2の条件の一つがそろう",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": false
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": false
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false,
+     "done": true,
+     "since": "11/24"
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": true
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": true
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stocks end the Christmas Eve half-day higher: Dow gains 433 points to 50,539 on the China truce（The Company Chronicle）",
+   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+  },
+  {
+   "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally（The Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+  },
+  {
+   "title": "【本日の東京株式市場見通し】日経平均は続伸を探る展開、クリスマス休場で国内材料に関心（メディアIR）",
+   "url": "https://www.media-ir.com/news/?p=192688"
+  }
+ ]
+}
