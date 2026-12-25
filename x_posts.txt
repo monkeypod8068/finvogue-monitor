@@ -1,0 +1,7 @@
+# 「記事・投稿」ページに載せるXの投稿。1行に1つ、投稿のURLを書く（順番は自由。日時順に自動で並ぶ）
+# 載せるのをやめるときは、その行を消す。#で始まる行は無視される
+https://x.com/finvogue_jp/status/2124512618358653401
+https://x.com/finvogue_jp/status/2135587094265479418
+https://x.com/finvogue_jp/status/2135713456695476697
+https://x.com/finvogue_jp/status/2135883795543015629
+https://x.com/finvogue_jp/status/2136269240667967765

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://*.cloudflareinsights.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="description" content="noteの記事とXの投稿を、新しい順にまとめたページです。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinVogue">
+<meta property="og:title" content="記事・投稿 | FinVogue">
+<meta property="og:description" content="noteの記事とXの投稿を、新しい順にまとめたページです。">
+<meta property="og:url" content="https://monkeypod8068.github.io/finvogue-monitor/posts.html">
+<meta property="og:image" content="https://monkeypod8068.github.io/finvogue-monitor/assets/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@finvogue_jp">
+<title>記事・投稿 | FinVogue</title>
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1c1b19;--muted:#6d6a63;--faint:#9c988f;--line:#e7e3da;--hover:#faf8f3;--accent:#6e1f1f;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif;
+  font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+.wrap{max-width:860px;margin:0 auto;padding:6px 14px 24px}
+/* 読み込み中にフッターが見えて動かないよう高さを確保（CLS対策） */
+#app{min-height:100vh}
+html.embed #app{min-height:0}
+.pg{max-width:860px;margin:0 auto;padding:22px 14px 0}
+.pg h1{font-size:19px;margin:0;letter-spacing:.04em;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.pg p{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+html.embed .pg{display:none}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+.filter button{font:inherit;font-size:13px;line-height:1.5;padding:5px 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer}
+.filter button:hover{border-color:var(--ink);color:var(--ink)}
+.filter button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.filter button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h2{font-size:15px;margin:22px 0 12px;line-height:1.4}
+/* 左の縦線と点でつなぐタイムライン */
+.tl{list-style:none;margin:0;padding:0 0 0 22px;position:relative}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl li{position:relative;margin:0 0 18px}
+.tl li::before{content:"";position:absolute;left:-22px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl li.x::before{background:var(--ink)}
+.when{font-size:12px;color:var(--muted);margin:0 0 5px;font-variant-numeric:tabular-nums}
+.when b{color:var(--accent);margin-right:8px}
+.x .when b{color:var(--ink)}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none;overflow:hidden;transition:border-color .15s,background .15s}
+a.card:hover{border-color:var(--ink);background:var(--hover)}
+a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.note a.card{display:flex}
+.note img{flex:none;width:236px;height:auto;aspect-ratio:1280/670;object-fit:cover;align-self:center;display:block}
+.body{padding:13px 16px;min-width:0}
+.title{font-weight:700;font-size:15.5px;line-height:1.5}
+.text{font-size:13px;color:var(--muted);line-height:1.65;margin-top:5px}
+.x .body{font-size:14px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
+.more{margin:20px 0 0;font-size:13.5px}
+.more a{color:inherit}
+@media (max-width:620px){.note a.card{display:block}.note img{width:100%}.tl{padding-left:18px}.tl li::before{left:-18px}}
+</style>
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add("embed");</script>
+</head>
+<body>
+<header class="site-hd"><div class="in"><a class="brand" href="index.html">FinVogue</a><nav class="site-nav" aria-label="サイト内メニュー"><a href="index.html"><span class="lg">マーケット・ストレス・</span>モニター</a><a href="links.html"><span class="lg">マーケット・</span>ダッシュボード</a><a href="posts.html" aria-current="page"><span class="lg">記事・</span>投稿</a><a href="about.html">このページについて</a></nav></div></header>
+<div class="pg"><h1>記事・投稿</h1><p>noteの記事と、Xの主な投稿を新しい順に並べています。Xのすべての投稿は<a href="https://x.com/finvogue_jp" target="_blank" rel="me noopener noreferrer" style="color:inherit">@finvogue_jp</a>で見られます。</p></div>
+<div class="wrap" id="app"><noscript>記事は<a href="https://note.com/finvogue">note</a>、投稿は<a href="https://x.com/finvogue_jp">X</a>でご覧ください。</noscript></div>
+<footer class="site-ft"><span>© FinVogue　<a class="sns" href="https://x.com/finvogue_jp" target="_blank" rel="me noopener noreferrer">X（@finvogue_jp）</a>　<a class="sns" href="https://note.com/finvogue" target="_blank" rel="me noopener noreferrer">note</a></span><span>本サイトは情報提供を目的としたもので、投資助言ではありません。<a href="about.html#disclaimer">免責事項</a></span></footer>
+
+<script>
+(function(){
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function safeUrl(u){return /^https:\/\/(note|x)\.com\//.test(u||"")?u:"#";}
+  function safeImg(u){return /^assets\/note\/[0-9a-z]+\.jpg$/.test(u||"")?u:"";}
+  var app=document.getElementById("app"),items=[],cur="all";
+  var TABS=[["all","すべて"],["note","note"],["x","X"]];
+  // 日時は日本時間で保存しているので、文字列のまま取り出す（海外から見ても同じ表示になる）
+  function when(s){var m=/^(\d+)-(\d+)-(\d+)T(\d+:\d+)/.exec(s);return m?{ym:m[1]+"年"+(+m[2])+"月",d:(+m[2])+"月"+(+m[3])+"日 "+m[4]}:{ym:"",d:""};}
+  function card(it){
+    var w=when(it.date),img=safeImg(it.image),n=it.type==="note";
+    return '<li class="'+(n?"note":"x")+'"><p class="when"><b>'+(n?"note":"X")+'</b><time datetime="'+esc(it.date)+'">'+esc(w.d)+'</time></p>'+
+      '<a class="card" href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener noreferrer">'+
+      (n?(img?'<img src="'+img+'" alt="" width="640" height="335" loading="lazy">':'')+
+        '<div class="body"><div class="title">'+esc(it.title)+'</div>'+(it.text?'<div class="text">'+esc(it.text)+'</div>':'')+'</div>'
+        :'<div class="body">'+esc(it.text)+'</div>')+'</a></li>';
+  }
+  function draw(){
+    var h=['<div class="filter" role="group" aria-label="表示の切り替え">'+TABS.map(function(t){
+      return '<button type="button" data-k="'+t[0]+'" aria-pressed="'+(t[0]===cur)+'">'+t[1]+'</button>';}).join("")+'</div>'],ym="";
+    var list=items.filter(function(i){return cur==="all"||i.type===cur;});
+    list.forEach(function(it){
+      var m=when(it.date).ym;
+      if(m!==ym){h.push((ym?'</ol>':'')+'<h2>'+esc(m)+'</h2><ol class="tl">');ym=m;}
+      h.push(card(it));
+    });
+    h.push(ym?'</ol>':'<p>まだ投稿がありません。</p>');
+    app.innerHTML=h.join("");
+  }
+  app.addEventListener("click",function(e){
+    var b=e.target.closest("button[data-k]");if(!b)return;
+    cur=b.getAttribute("data-k");draw();app.querySelector('button[data-k="'+cur+'"]').focus();
+  });
+  fetch("posts.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();})
+    .then(function(d){items=d.items||[];draw();})
+    .catch(function(){app.innerHTML='<p>一覧を読み込めませんでした。<a href="https://note.com/finvogue" rel="noopener noreferrer">note</a>と<a href="https://x.com/finvogue_jp" rel="noopener noreferrer">X</a>で直接ご覧ください。</p>';});
+})();
+</script>
+<!-- Cloudflare Web Analytics（Cookieを使わないアクセス数の計測） --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "53d737177417465da31ccee3e11a5c7b"}'></script>
+</body>
+</html>
