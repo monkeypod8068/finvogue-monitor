@@ -1,0 +1,51 @@
+name: posts
+# 「記事・投稿」ページのデータ(posts.json)を更新する
+on:
+  schedule:
+    - cron: "17 0,4,8,12,15 * * *"   # 日本時間 9:17 / 13:17 / 17:17 / 21:17 / 0:17
+  push:
+    paths: [x_posts.txt, scripts/update_posts.py, .github/workflows/posts.yml]
+  workflow_dispatch:
+    inputs:
+      x_url:
+        description: "追加するXの投稿URL（空欄ならnoteの更新だけ）"
+        required: false
+        type: string
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: posts-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: Update
+        env:
+          X_URL: ${{ inputs.x_url }}
+        run: python scripts/update_posts.py "$X_URL"
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p assets/note
+          git add posts.json x_posts.txt assets/note
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "記事・投稿 $(TZ=Asia/Tokyo date +%Y-%m-%dT%H:%M)"
+          for i in 1 2 3; do
+            if git pull -q --rebase && git push -q; then echo "changed=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep 5
+          done
+          exit 1
+      - name: Rebuild Pages
+        if: steps.commit.outputs.changed == '1' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
