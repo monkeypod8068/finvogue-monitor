@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 08:06",
+ "updated": "2026-12-25 19:36",
  "us_date": "2026-12-24",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -155,18 +155,7 @@
  "vix_max60": 35.89,
  "changes": {
   "on": [],
-  "off": [
-   {
-    "key": "spx_ma200",
-    "label": "S&P500が200日線割れ",
-    "group": "stress"
-   },
-   {
-    "key": "schd_weak",
-    "label": "高配当株ETFが50日線割れ",
-    "group": "stress"
-   }
-  ]
+  "off": []
  },
  "prev_stage": 1
 }
