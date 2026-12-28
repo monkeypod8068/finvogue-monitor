@@ -1,17 +1,23 @@
 {
- "updated": "2026-12-26 08:07",
- "edition": "朝版",
+ "updated": "2026-12-28 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-24",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "米国はクリスマス休場で24日の終値のまま。S&P500は200日線の上、VIXは14台で段階1を確認",
+ "headline": "東京は日経平均が60,000円割れ。米国株先物は小安く、S&P500が200日線を保てるかが今夜の分かれ目",
  "summary": [
-  "米国は休場、24日の終値で段階1を確認。VIXは14台",
-  "高配当株と信用指標が50日線の上を保てるか",
-  "高配当株ETFの50日線まで約0.1%、S&P500の200日線まで約0.5%"
+  "東京は半導体安で続落。米先物は小安く、段階1の見通し",
+  "S&P500が200日線の上を保ち、高配当株ETFが50日線を守れるか",
+  "S&P500の200日線（約7,391）は先物の水準とほぼ同じ"
  ],
- "analysis_html": "<p><b>米国で確定したこと</b>：25日の米国はクリスマスで休場のため、判定は24日（短縮取引）の終値のままです。24日はS&amp;P500が+0.7%の7,431と200日線（約7,391）の上で引け、米中の貿易休戦の延長が支えになりました。半導体ETFは−0.7%と軟調で、中国向けの半導体・製造装置の輸出規制を強める法案に大統領が署名の意向を示したことが重荷です。VIXは14.82、VIX3Mとの比率は0.79と平常の水準。米10年債利回りは約5.03%、信用指標（HYG/IEF）は50日線をわずかに上回っています。25日の東京は日経平均が370円安の60,245円と反落し、売買代金は約4.3兆円の薄商いでした。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」が続きます。前の営業日（23日）と比べ「S&amp;P500が200日線割れ」「高配当株ETFが50日線割れ」が消え、ストレスのサインは半導体ETFの200日線割れと高値からの下落、日経平均の200日線割れの3つ。回復サインは5つ中4つ点灯で回復局面、底打ちサインはこの局面で3つとも点灯済みです。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側で近いのは高配当株ETFの50日線（あと約0.1%）、信用指標の50日線（あと約0.3%）、S&amp;P500の200日線（あと約0.5%）。回復側は半導体ETFの50日線（あと約6%）です。</p><h3>見ているポイント</h3><ul><li>高配当株ETFの50日線：あと約0.1%下で再びストレスのサイン</li><li>信用（HYG/IEF）の50日線：あと約0.3%下で回復サインが1つ消える</li><li>S&amp;P500の200日線：あと約0.5%下で再びストレスのサイン</li><li>半導体ETFの50日線：あと約6%上で回復サインが5つすべて点灯</li><li>予定：米国は28日（月）に再開。28日に日銀の金融政策決定会合の「主な意見」、30日に東証の大納会、30日（日本時間31日4時）にFOMC議事要旨。1月1日は日米とも休場、東証の大発会は1月4日</li></ul>",
+ "analysis_html": "<p><b>今日の東京</b>：日経平均は298円安の59,947円と続落し、7営業日ぶりに60,000円を割りました。米国の半導体輸出規制法案への警戒から半導体関連が売られた一方、TOPIXは小幅高で値上がり銘柄が約6割と、下げは指数寄与の大きい銘柄に偏りました。売買代金は約5.1兆円と年末の薄商いです。</p><p><b>寄り付き前の気配</b>：S&amp;P500先物は−0.5%、ナスダック100先物は−1.0%と小安く、ドル円は162円台後半の円安です。</p><p><b>今夜の仮判定</b>：先物の水準（S&amp;P500換算 約7,394）のまま引けても段階1の見通しです。ただしS&amp;P500の200日線（約7,391）とほぼ同じ水準で、高配当株ETFも50日線まであと約0.1%と、ストレスのサインが再点灯しやすい位置です。過去の連動どおりなら、段階2の条件がそろうのはS&amp;P500が約5%下げたときです。</p><p><b>今夜の材料</b>：22:30に11月の財の貿易収支など。中国向けAI半導体の輸出規制を強める法案は、大統領が「署名はしないが成立は容認」と報じられ、半導体株の重荷です。週内は31日早朝にFOMC議事要旨、1日は休場です。</p><h3>今夜のシナリオ</h3><ul><li>S&amp;P500が0〜−0.5%：段階1のまま。200日線の上で引けるかが焦点</li><li>−1%前後：S&amp;P500の200日線割れと高配当株ETFの50日線割れが再点灯。段階は1のまま</li><li>−2〜−3%：信用指標が50日線を割り、回復サインが減る可能性。段階2はまだ遠い</li><li>上昇：段階1のまま。半導体ETFの50日線（あと約6%）までは距離がある</li></ul>",
  "checkpoints": [
+  {
+   "label": "S&P500の200日線（約7,391）",
+   "distance": "あと約0.5%（下）※先物の水準とほぼ同じ",
+   "meaning": "割れると「S&P500が200日線割れ」が再点灯",
+   "dir": "bad"
+  },
   {
    "label": "高配当株ETFの50日線",
    "distance": "あと約0.1%（下）",
@@ -22,12 +28,6 @@
    "label": "信用（HYG/IEF）の50日線",
    "distance": "あと約0.3%（下）",
    "meaning": "割れると回復サインが1つ消える",
-   "dir": "bad"
-  },
-  {
-   "label": "S&P500の200日線（約7,391）",
-   "distance": "あと約0.5%（下）",
-   "meaning": "割れると「S&P500が200日線割れ」が再点灯",
    "dir": "bad"
   },
   {
@@ -157,24 +157,20 @@
  ],
  "sources": [
   {
-   "title": "Stocks end the Christmas Eve half-day higher: Dow gains 433 points to 50,539 on the China truce（The Company Chronicle）",
-   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+   "title": "日経平均は２日続落、ＴＯＰＩＸは反発＝２８日大引け（ウエルスアドバイザー／Yahoo!ファイナンス）",
+   "url": "https://finance.yahoo.co.jp/news/detail/9774d1c93f7fa33aee85b04e969cea4e4a1027fd"
   },
   {
-   "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally（The Motley Fool）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   "title": "半導体関連の一角が売られ、60000円の大台割れ【クロージング】（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261228/884733.html"
   },
   {
-   "title": "来週の日経平均見通し（12/28～12/30）（外為どっとコム Market NEXT）",
-   "url": "https://www.gaitame.com/media/entry/2026/12/25/163956"
+   "title": "米国株価指数・週間まとめ 来週はFOMC議事要旨（OANDA）",
+   "url": "https://www.oanda.jp/lab-education/market_news/weekly-usstocks-20261227/"
   },
   {
-   "title": "大納会やＦＯＭＣ議事要旨に注目(スケジュールチェック)（QUICK Money World）",
-   "url": "https://moneyworld.jp/news/detail?id=225760"
-  },
-  {
-   "title": "NYSE & Nasdaq: Christmas 2026（Finance Calendar）",
-   "url": "https://www.financecalendar.com/event/nyse-nasdaq-christmas-2026/"
+   "title": "今週の注目材料：FRB12月会合の議事要旨公表へ（TradingKey）",
+   "url": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262362145-week-ahead-fed-minutes-tesla-deliveries-spacex-launches-year-end-options-roll-tradingkey"
   }
  ]
 }
