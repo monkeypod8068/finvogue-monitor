@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28 19:36",
- "us_date": "2026-12-24",
- "edition": "夕方版",
+ "updated": "2026-12-29 08:06",
+ "us_date": "2026-12-28",
+ "edition": "朝版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -12,16 +12,16 @@
     {
      "label": "S&P500か半導体ETFの60日安値割れ",
      "met": false,
-     "dist": -7.38,
+     "dist": -7.23,
      "alts": [
       {
        "name": "S&P500の60日安値",
-       "dist": -7.38,
+       "dist": -7.23,
        "met": false
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -12.44,
+       "dist": -13.07,
        "met": false
       }
      ]
@@ -29,16 +29,16 @@
     {
      "label": "かつ VIX22以上か期間構造1.0以上",
      "met": false,
-     "dist": 26.25,
+     "dist": 18.28,
      "alts": [
       {
        "name": "VIX22",
-       "dist": 48.45,
+       "dist": 42.58,
        "met": false
       },
       {
        "name": "期間構造1.0",
-       "dist": 26.25,
+       "dist": 18.28,
        "met": false
       }
      ]
@@ -53,28 +53,28 @@
     {
      "label": "信用（HYG/IEF）の60日安値割れ",
      "met": false,
-     "dist": -2.13,
+     "dist": -2.04,
      "alts": []
     },
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
      "met": false,
-     "dist": 26.25,
+     "dist": 18.28,
      "alts": []
     },
     {
      "label": "かつ S&P500の200日線割れか高配当株ETFの50日線割れ",
      "met": false,
-     "dist": -0.12,
+     "dist": -0.32,
      "alts": [
       {
        "name": "S&P500の200日線",
-       "dist": -0.53,
+       "dist": -0.32,
        "met": false
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": -0.12,
+       "dist": -0.37,
        "met": false
       }
      ]
@@ -83,12 +83,7 @@
    "remaining": 3
   }
  ],
- "caution": [
-  {
-   "label": "期間構造が0.97超え（底打ちサイン「逆転の解消」が消える）",
-   "dist": 22.46
-  }
- ],
+ "caution": [],
  "better": {
   "label": "回復局面",
   "need": 3,
@@ -123,7 +118,7 @@
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 6.06,
+    "dist": 4.83,
     "alts": []
    }
   ]
@@ -131,24 +126,25 @@
  "other_good": [
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 17.68
+   "dist": 16.91
   }
  ],
  "heat": [],
  "credit": {
   "low": 0.8238,
-  "now": 0.8417,
-  "ma50": 0.8394,
+  "now": 0.8409,
+  "ma50": 0.8393,
   "pos": 1.0,
-  "to_low": -2.13,
-  "to_ma50": -0.27
+  "to_low": -2.04,
+  "to_ma50": -0.2
  },
  "bottom": {
-  "on": 2,
+  "on": 1,
   "total": 3,
   "seen": 3,
   "done_labels": [
-   "VVIXがVIXより先にピークアウト"
+   "VVIXがVIXより先にピークアウト",
+   "期間構造の逆転が解消"
   ],
   "since": "2026-11-20"
  },

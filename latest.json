@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-28 19:36",
- "edition": "夕方版",
- "us_date": "2026-12-24",
+ "updated": "2026-12-29 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-28",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "東京は日経平均が60,000円割れ。米国株先物は小安く、S&P500が200日線を保てるかが今夜の分かれ目",
+ "headline": "米国株は小幅安で段階1を継続。S&P500は200日線の上を保ち、信用指標も50日線の上で横ばい",
  "summary": [
-  "東京は半導体安で続落。米先物は小安く、段階1の見通し",
-  "S&P500が200日線の上を保ち、高配当株ETFが50日線を守れるか",
-  "S&P500の200日線（約7,391）は先物の水準とほぼ同じ"
+  "米国株は小幅安で段階1を継続。VIXは15台で落ち着いたまま",
+  "S&P500と信用指標が、それぞれ200日線・50日線の上を保てるか",
+  "S&P500の200日線（約7,395）まであと約0.3%"
  ],
- "analysis_html": "<p><b>今日の東京</b>：日経平均は298円安の59,947円と続落し、7営業日ぶりに60,000円を割りました。米国の半導体輸出規制法案への警戒から半導体関連が売られた一方、TOPIXは小幅高で値上がり銘柄が約6割と、下げは指数寄与の大きい銘柄に偏りました。売買代金は約5.1兆円と年末の薄商いです。</p><p><b>寄り付き前の気配</b>：S&amp;P500先物は−0.5%、ナスダック100先物は−1.0%と小安く、ドル円は162円台後半の円安です。</p><p><b>今夜の仮判定</b>：先物の水準（S&amp;P500換算 約7,394）のまま引けても段階1の見通しです。ただしS&amp;P500の200日線（約7,391）とほぼ同じ水準で、高配当株ETFも50日線まであと約0.1%と、ストレスのサインが再点灯しやすい位置です。過去の連動どおりなら、段階2の条件がそろうのはS&amp;P500が約5%下げたときです。</p><p><b>今夜の材料</b>：22:30に11月の財の貿易収支など。中国向けAI半導体の輸出規制を強める法案は、大統領が「署名はしないが成立は容認」と報じられ、半導体株の重荷です。週内は31日早朝にFOMC議事要旨、1日は休場です。</p><h3>今夜のシナリオ</h3><ul><li>S&amp;P500が0〜−0.5%：段階1のまま。200日線の上で引けるかが焦点</li><li>−1%前後：S&amp;P500の200日線割れと高配当株ETFの50日線割れが再点灯。段階は1のまま</li><li>−2〜−3%：信用指標が50日線を割り、回復サインが減る可能性。段階2はまだ遠い</li><li>上昇：段階1のまま。半導体ETFの50日線（あと約6%）までは距離がある</li></ul>",
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は0.16%安の7,418.97、ナスダック総合は0.38%安と小幅に反落しました。米国によるキューバへの攻撃と、中国向け先端半導体の輸出を制限する法律が大統領の署名なしで成立する見通しとなったことが重荷で、大型ハイテク株が指数を押し下げました。一方で半導体ETFは0.7%高で引けました。VIXは15.43と低い水準のまま、信用指標（HYG/IEF）もほぼ横ばいです。米10年債利回りは5%台前半で高止まりしています。</p><p><b>判定</b>：段階1「注意（調整）」を継続。ストレスのサインは半導体ETFの200日線割れ・高値からの下落と、日経平均の200日線割れの3つで変わらず。回復サインは5つ中4つが点灯して回復局面の条件を満たしたままです。底打ちサインはこの局面で3つとも点灯済みです（「期間構造の逆転が解消」は判定期間から外れましたが、点灯済みとして数えます）。</p><p><b>次の分岐点</b>：悪化側ではS&amp;P500の200日線（あと約0.3%）と高配当株ETFの50日線（あと約0.4%）、信用指標の50日線（あと約0.2%）が近く、どれも割れるとサインが再点灯します。回復側は半導体ETFの50日線（あと約5%）が最も近く、回復すれば回復サインが5つそろいます。</p><h3>見ているポイント</h3><ul><li>S&amp;P500の200日線（約7,395）：あと約0.3%</li><li>信用（HYG/IEF）の50日線：あと約0.2%、60日安値：あと約2%</li><li>半導体ETFの50日線：あと約5%（上）</li><li>予定：12/30（水）東証の大納会、12/31（木）日本時間午前4時にFOMC議事要旨、1/1（金）は日米とも休場</li></ul>",
  "checkpoints": [
   {
-   "label": "S&P500の200日線（約7,391）",
-   "distance": "あと約0.5%（下）※先物の水準とほぼ同じ",
+   "label": "信用（HYG/IEF）の50日線",
+   "distance": "あと約0.2%（下）",
+   "meaning": "割れると回復サインが1つ消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,395）",
+   "distance": "あと約0.3%（下）",
    "meaning": "割れると「S&P500が200日線割れ」が再点灯",
    "dir": "bad"
   },
   {
    "label": "高配当株ETFの50日線",
-   "distance": "あと約0.1%（下）",
+   "distance": "あと約0.4%（下）",
    "meaning": "割れると「高配当株ETFが50日線割れ」が再点灯",
-   "dir": "bad"
-  },
-  {
-   "label": "信用（HYG/IEF）の50日線",
-   "distance": "あと約0.3%（下）",
-   "meaning": "割れると回復サインが1つ消える",
    "dir": "bad"
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "label": "半導体ETFの50日線",
-   "distance": "あと約6%（上）",
+   "distance": "あと約5%（上）",
    "meaning": "回復すると回復サインが5つすべて点灯",
    "dir": "good"
   },
@@ -103,7 +103,9 @@
     },
     {
      "label": "期間構造の逆転が解消",
-     "on": true
+     "on": false,
+     "done": true,
+     "since": "12/1"
     },
     {
      "label": "VIXが30超えのあと30を下回る",
@@ -157,20 +159,20 @@
  ],
  "sources": [
   {
-   "title": "日経平均は２日続落、ＴＯＰＩＸは反発＝２８日大引け（ウエルスアドバイザー／Yahoo!ファイナンス）",
-   "url": "https://finance.yahoo.co.jp/news/detail/9774d1c93f7fa33aee85b04e969cea4e4a1027fd"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
   },
   {
-   "title": "半導体関連の一角が売られ、60000円の大台割れ【クロージング】（財経新聞）",
-   "url": "https://www.zaikei.co.jp/article/20261228/884733.html"
+   "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks（AP／WPTF）",
+   "url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/"
   },
   {
-   "title": "米国株価指数・週間まとめ 来週はFOMC議事要旨（OANDA）",
-   "url": "https://www.oanda.jp/lab-education/market_news/weekly-usstocks-20261227/"
+   "title": "U.S. Stocks Fall as Cuba Strike and Chip Law Hit Markets（Eurasia Business News）",
+   "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/"
   },
   {
-   "title": "今週の注目材料：FRB12月会合の議事要旨公表へ（TradingKey）",
-   "url": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262362145-week-ahead-fed-minutes-tesla-deliveries-spacex-launches-year-end-options-roll-tradingkey"
+   "title": "週間金融市場展望と投資戦略【12月28日-1月1日】（TBLアドバイザリー）",
+   "url": "https://tbladvisory.com/2026122801weekly/"
   }
  ]
 }
