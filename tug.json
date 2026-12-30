@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30 19:36",
- "us_date": "2026-12-29",
- "edition": "夕方版",
+ "updated": "2026-12-31 08:06",
+ "us_date": "2026-12-30",
+ "edition": "朝版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -12,16 +12,16 @@
     {
      "label": "S&P500か半導体ETFの60日安値割れ",
      "met": false,
-     "dist": -6.91,
+     "dist": -6.12,
      "alts": [
       {
        "name": "S&P500の60日安値",
-       "dist": -6.91,
+       "dist": -6.12,
        "met": false
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -11.56,
+       "dist": -10.17,
        "met": false
       }
      ]
@@ -29,16 +29,16 @@
     {
      "label": "かつ VIX22以上か期間構造1.0以上",
      "met": false,
-     "dist": 18.65,
+     "dist": 13.67,
      "alts": [
       {
        "name": "VIX22",
-       "dist": 41.48,
+       "dist": 30.8,
        "met": false
       },
       {
        "name": "期間構造1.0",
-       "dist": 18.65,
+       "dist": 13.67,
        "met": false
       }
      ]
@@ -53,13 +53,13 @@
     {
      "label": "信用（HYG/IEF）の60日安値割れ",
      "met": false,
-     "dist": -2.25,
+     "dist": -1.96,
      "alts": []
     },
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
      "met": false,
-     "dist": 18.65,
+     "dist": 13.67,
      "alts": []
     },
     {
@@ -69,13 +69,13 @@
      "alts": [
       {
        "name": "S&P500の200日線",
-       "dist": 0.07,
+       "dist": 0.96,
        "met": true
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": -0.43,
-       "met": false
+       "dist": 0.36,
+       "met": true
       }
      ]
     }
@@ -118,7 +118,7 @@
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 6.22,
+    "dist": 7.4,
     "alts": []
    }
   ]
@@ -126,21 +126,21 @@
  "other_good": [
   {
    "label": "S&P500の200日線回復（ストレスが1つ消える）",
-   "dist": 0.07
+   "dist": 0.96
   },
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 18.99
+   "dist": 20.92
   }
  ],
  "heat": [],
  "credit": {
   "low": 0.8238,
-  "now": 0.8428,
-  "ma50": 0.8392,
+  "now": 0.8403,
+  "ma50": 0.8391,
   "pos": 1.0,
-  "to_low": -2.25,
-  "to_ma50": -0.42
+  "to_low": -1.96,
+  "to_ma50": -0.15
  },
  "bottom": {
   "on": 1,
@@ -154,7 +154,13 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [],
+  "on": [
+   {
+    "key": "schd_weak",
+    "label": "高配当株ETFが50日線割れ",
+    "group": "stress"
+   }
+  ],
   "off": []
  },
  "prev_stage": 1

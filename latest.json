@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-30 19:36",
- "edition": "夕方版",
- "us_date": "2026-12-29",
+ "updated": "2026-12-31 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-30",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "東京は大納会で続伸し6万1060円。米国株先物はほぼ横ばいで、S&P500が200日線を取り戻せるかとFOMC議事要旨が今夜の分かれ目",
+ "headline": "FOMC議事録が追加利上げ観測を強め、S&P500は−0.8%で3日続落。高配当株ETFも50日線を割り、段階1のまま注意のサインが5つに",
  "summary": [
-  "先物の水準のまま引ければ段階1のまま。大きく崩れる気配はない",
-  "S&P500が200日線を取り戻せるかと、FOMC議事要旨後の金利",
-  "S&P500の200日線まであと約0.1%、信用指標の50日線まで約0.4%"
+  "S&P500は−0.8%で3日続落、段階1のまま注意のサインが5つに",
+  "信用指標が50日線の上を保てるか",
+  "信用指標の50日線まであと約0.2%、S&P500の200日線まで約1%"
  ],
- "analysis_html": "<p><b>今日の東京（確定値）</b>：大納会の日経平均は+0.5%の61,060円で続伸し、年末として初めて60,000円台で越年。朝は半導体製造装置株が売られましたが、原油安で自動車・海運などが買われ、プラスに転じました。高配当株50指数のETFも+1.2%と堅調です。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物はほぼ横ばい、ナスダック100先物は+0.2%、原油は約2%安。米10年債利回りは5%台で高止まり。VIXは昨夜の終値（15.55）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準のまま引ければ段階1「注意(調整)」のまま。過去の連動どおりなら、S&amp;P500が約4.5%下げると段階2の条件がそろいます。S&amp;P500が200日線（約7,399）を上回って引けると、ストレスのサインが1つ消えます。</p><p><b>今夜の材料</b>：日本時間28時にFOMC議事要旨（12月の利上げ会合）。追加利上げに前向きなら金利上昇を通じて株の重荷、慎重なら支えになりそうです。年末で商いは薄くなりやすい時期です。</p><h3>今夜のシナリオ</h3><ul><li><b>小動き〜小高い</b>：S&amp;P500が200日線を回復すれば、ストレスのサインは3つに減ります（判定は段階1のまま）。</li><li><b>−2%前後の下げ</b>：過去の連動どおりならVIXは19前後。高配当株ETFが50日線を割り、回復サインの一部が消える可能性があります。段階は1のまま。</li><li><b>−4.5%を超える急落</b>：過去の連動どおりなら段階2の条件がそろいます。今の気配からは遠い水準です。</li></ul>",
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は−0.84%の7,331、ナスダック総合も−0.83%と3日続落しました。12月のFOMC議事録で、ほぼすべての参加者が追加利上げを見込んでいることが分かり、引けにかけて下げ幅を広げました。11業種すべてが下落。半導体ETFは−1.6%で、AI関連株の売りが続きました。米10年債利回りは5.06%で高止まり。VIXは16.82へ上昇しましたが、なお落ち着いた水準です。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」を維持。ストレスのサインに「高配当株ETFが50日線割れ」が加わり5つになりました。これで暴落型（段階3）の条件のうち「S&amp;P500の200日線割れか高配当株ETFの50日線割れ」はそろった状態ですが、信用指標と期間構造の条件はまだ遠い位置です。底打ちサインはこの局面で3つとも点灯済み、回復サインは5つ中4つが点灯したまま。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は信用指標（HYG/IEF）が50日線をあと約0.2%下回ると回復サインが1つ消え、60日安値まではあと約2%。期間構造は0.88で、0.90を超えると回復サインが消えます（あと約2%）。回復側はS&amp;P500の200日線回復まであと約1%、半導体ETFの50日線まであと約7%です。</p><h3>見ているポイント</h3><ul><li>信用指標の50日線（あと約0.2%）と60日安値（あと約2%）</li><li>期間構造の0.90（あと約2%）：超えると回復サインが1つ消える</li><li>S&amp;P500の200日線（あと約1%）</li><li>予定：12/31 米新規失業保険申請件数、1/1 米国休場、1/4 東証の大発会、1/5 米ISM製造業景気指数、1/8 米雇用統計・日本のSQ</li></ul>",
  "checkpoints": [
   {
-   "label": "S&P500の200日線（約7,399）",
-   "distance": "あと約0.1%",
-   "meaning": "回復するとストレスのサインが1つ消える",
-   "dir": "good"
-  },
-  {
    "label": "信用（HYG/IEF）の50日線",
-   "distance": "あと約0.4%",
+   "distance": "あと約0.2%",
    "meaning": "割れると回復サイン「信用の50日線回復」が消える",
    "dir": "bad"
   },
   {
-   "label": "高配当株ETFの50日線",
-   "distance": "あと約0.4%",
-   "meaning": "割れるとストレスのサインが1つ増え、暴落型の条件の1つが重なる",
+   "label": "S&P500の200日線（約7,402）",
+   "distance": "あと約1%",
+   "meaning": "回復するとストレスのサインが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）0.90",
+   "distance": "あと約2%",
+   "meaning": "超えると回復サイン「期間構造の平常化」が消える",
    "dir": "bad"
   },
   {
@@ -38,13 +38,13 @@
   },
   {
    "label": "半導体ETFの50日線",
-   "distance": "あと約6%",
+   "distance": "あと約7%",
    "meaning": "回復すると回復サインが5つすべてそろう",
    "dir": "good"
   },
   {
    "label": "VIX期間構造（VIX/VIX3M）1.0",
-   "distance": "あと約19%",
+   "distance": "あと約14%",
    "meaning": "超えると段階2・3の条件の1つがそろう",
    "dir": "bad"
   }
@@ -83,7 +83,7 @@
     },
     {
      "label": "高配当株ETFが50日線割れ",
-     "on": false
+     "on": true
     },
     {
      "label": "日経平均が200日線割れ",
@@ -159,20 +159,20 @@
  ],
  "sources": [
   {
-   "title": "日経平均サマリー（30日）（OANDA証券）",
-   "url": "https://www.oanda.jp/lab-education/market_news/mn_1051278_202612301752/"
+   "title": "It's a Wrap: Hawkish Fed minutes add to stock market woes（investingLive）",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
   },
   {
-   "title": "日経平均6万1060円で越年、年間上げ幅は過去最大（ATPAGES）",
-   "url": "https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   },
   {
-   "title": "Premarket, December 30, 2026: Fed minutes due with 10-year yield above 5%（PreMarket Daily）",
-   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+   "title": "SPY falls 0.9% on day Fed minutes point to more hikes（Unusual Whales）",
+   "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
   },
   {
-   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited（Investing.com）",
-   "url": "https://uk.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5054696"
+   "title": "2027年1月 カレンダー（日本取引所グループ）",
+   "url": "https://www.jpx.co.jp/calendar/202701.html"
   }
  ]
 }

@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-31 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-30",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "FOMC議事録が追加利上げ観測を強め、S&P500は−0.8%で3日続落。高配当株ETFも50日線を割り、段階1のまま注意のサインが5つに",
+ "summary": [
+  "S&P500は−0.8%で3日続落、段階1のまま注意のサインが5つに",
+  "信用指標が50日線の上を保てるか",
+  "信用指標の50日線まであと約0.2%、S&P500の200日線まで約1%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は−0.84%の7,331、ナスダック総合も−0.83%と3日続落しました。12月のFOMC議事録で、ほぼすべての参加者が追加利上げを見込んでいることが分かり、引けにかけて下げ幅を広げました。11業種すべてが下落。半導体ETFは−1.6%で、AI関連株の売りが続きました。米10年債利回りは5.06%で高止まり。VIXは16.82へ上昇しましたが、なお落ち着いた水準です。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」を維持。ストレスのサインに「高配当株ETFが50日線割れ」が加わり5つになりました。これで暴落型（段階3）の条件のうち「S&amp;P500の200日線割れか高配当株ETFの50日線割れ」はそろった状態ですが、信用指標と期間構造の条件はまだ遠い位置です。底打ちサインはこの局面で3つとも点灯済み、回復サインは5つ中4つが点灯したまま。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は信用指標（HYG/IEF）が50日線をあと約0.2%下回ると回復サインが1つ消え、60日安値まではあと約2%。期間構造は0.88で、0.90を超えると回復サインが消えます（あと約2%）。回復側はS&amp;P500の200日線回復まであと約1%、半導体ETFの50日線まであと約7%です。</p><h3>見ているポイント</h3><ul><li>信用指標の50日線（あと約0.2%）と60日安値（あと約2%）</li><li>期間構造の0.90（あと約2%）：超えると回復サインが1つ消える</li><li>S&amp;P500の200日線（あと約1%）</li><li>予定：12/31 米新規失業保険申請件数、1/1 米国休場、1/4 東証の大発会、1/5 米ISM製造業景気指数、1/8 米雇用統計・日本のSQ</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）の50日線",
+   "distance": "あと約0.2%",
+   "meaning": "割れると回復サイン「信用の50日線回復」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,402）",
+   "distance": "あと約1%",
+   "meaning": "回復するとストレスのサインが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）0.90",
+   "distance": "あと約2%",
+   "meaning": "超えると回復サイン「期間構造の平常化」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "信用（HYG/IEF）の60日安値",
+   "distance": "あと約2%",
+   "meaning": "割れると暴落型（段階3）の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFの50日線",
+   "distance": "あと約7%",
+   "meaning": "回復すると回復サインが5つすべてそろう",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）1.0",
+   "distance": "あと約14%",
+   "meaning": "超えると段階2・3の条件の1つがそろう",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false,
+     "done": true,
+     "since": "11/24"
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false,
+     "done": true,
+     "since": "12/1"
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": true
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "It's a Wrap: Hawkish Fed minutes add to stock market woes（investingLive）",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  },
+  {
+   "title": "SPY falls 0.9% on day Fed minutes point to more hikes（Unusual Whales）",
+   "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+  },
+  {
+   "title": "2027年1月 カレンダー（日本取引所グループ）",
+   "url": "https://www.jpx.co.jp/calendar/202701.html"
+  }
+ ]
+}
