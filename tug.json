@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30 08:06",
+ "updated": "2026-12-30 19:36",
  "us_date": "2026-12-29",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -21,7 +21,7 @@
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -11.53,
+       "dist": -11.56,
        "met": false
       }
      ]
@@ -118,7 +118,7 @@
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 6.26,
+    "dist": 6.22,
     "alts": []
    }
   ]
@@ -130,7 +130,7 @@
   },
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 19.04
+   "dist": 18.99
   }
  ],
  "heat": [],
@@ -154,13 +154,7 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "spx_ma200",
-    "label": "S&P500が200日線割れ",
-    "group": "stress"
-   }
-  ],
+  "on": [],
   "off": []
  },
  "prev_stage": 1

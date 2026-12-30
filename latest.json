@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30 08:06",
- "edition": "朝版",
+ "updated": "2026-12-30 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-29",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "S&P500は小幅続落で200日線をわずかに割り込み、注意のサインが1つ増加。VIXは15台と落ち着いたままで段階1を維持",
+ "headline": "東京は大納会で続伸し6万1060円。米国株先物はほぼ横ばいで、S&P500が200日線を取り戻せるかとFOMC議事要旨が今夜の分かれ目",
  "summary": [
-  "S&P500が200日線を小幅に割り込むも、VIXは15台で段階1を維持",
-  "S&P500が200日線（約7,399）を早く取り戻せるか",
-  "S&P500の200日線まであと約0.1%、信用指標の60日安値まで約2%"
+  "先物の水準のまま引ければ段階1のまま。大きく崩れる気配はない",
+  "S&P500が200日線を取り戻せるかと、FOMC議事要旨後の金利",
+  "S&P500の200日線まであと約0.1%、信用指標の50日線まで約0.4%"
  ],
- "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は−0.34%の7,393と2日続落し、200日線（約7,399）をわずかに下回って引けました。ナスダックも約0.6%安。大型ハイテク株の値下がりが重荷で、中国向けAI半導体の販売を制限する法案が週末に成立する見通しとなったことや、米10年債利回りが5.06%へ上昇したことが嫌気されました。半導体ETFは−1.7%と下げが目立ち、メモリー株の売りが響きました。一方、VIXは15.55とほぼ横ばいで、信用指標（HYG/IEF）も50日線の上で落ち着いています。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」を維持。ストレスのサインに「S&amp;P500が200日線割れ」が加わり4つになりました。底打ちサインはこの局面で3つとも点灯済み、回復サインは5つ中4つが点灯したままです。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は信用指標の60日安値まであと約2%、高配当株ETFの50日線まであと約0.4%。回復側はS&amp;P500の200日線回復まであと約0.1%、半導体ETFの50日線まであと約6%です。</p><h3>見ているポイント</h3><ul><li>S&amp;P500の200日線（あと約0.1%）を取り戻せるか</li><li>高配当株ETFの50日線（あと約0.4%）：割れると暴落型の条件の1つが増える</li><li>信用指標の60日安値（あと約2%）</li><li>予定：12/30 東証の大納会・米FOMC議事録（12月会合分）、1/1 米国休場、1/4 東証の大発会</li></ul>",
+ "analysis_html": "<p><b>今日の東京（確定値）</b>：大納会の日経平均は+0.5%の61,060円で続伸し、年末として初めて60,000円台で越年。朝は半導体製造装置株が売られましたが、原油安で自動車・海運などが買われ、プラスに転じました。高配当株50指数のETFも+1.2%と堅調です。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物はほぼ横ばい、ナスダック100先物は+0.2%、原油は約2%安。米10年債利回りは5%台で高止まり。VIXは昨夜の終値（15.55）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準のまま引ければ段階1「注意(調整)」のまま。過去の連動どおりなら、S&amp;P500が約4.5%下げると段階2の条件がそろいます。S&amp;P500が200日線（約7,399）を上回って引けると、ストレスのサインが1つ消えます。</p><p><b>今夜の材料</b>：日本時間28時にFOMC議事要旨（12月の利上げ会合）。追加利上げに前向きなら金利上昇を通じて株の重荷、慎重なら支えになりそうです。年末で商いは薄くなりやすい時期です。</p><h3>今夜のシナリオ</h3><ul><li><b>小動き〜小高い</b>：S&amp;P500が200日線を回復すれば、ストレスのサインは3つに減ります（判定は段階1のまま）。</li><li><b>−2%前後の下げ</b>：過去の連動どおりならVIXは19前後。高配当株ETFが50日線を割り、回復サインの一部が消える可能性があります。段階は1のまま。</li><li><b>−4.5%を超える急落</b>：過去の連動どおりなら段階2の条件がそろいます。今の気配からは遠い水準です。</li></ul>",
  "checkpoints": [
   {
    "label": "S&P500の200日線（約7,399）",
@@ -19,15 +19,15 @@
    "dir": "good"
   },
   {
-   "label": "高配当株ETFの50日線",
-   "distance": "あと約0.4%",
-   "meaning": "割れるとストレスのサインが1つ増え、暴落型の条件の1つが重なる",
-   "dir": "bad"
-  },
-  {
    "label": "信用（HYG/IEF）の50日線",
    "distance": "あと約0.4%",
    "meaning": "割れると回復サイン「信用の50日線回復」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "高配当株ETFの50日線",
+   "distance": "あと約0.4%",
+   "meaning": "割れるとストレスのサインが1つ増え、暴落型の条件の1つが重なる",
    "dir": "bad"
   },
   {
@@ -159,16 +159,20 @@
  ],
  "sources": [
   {
-   "title": "Stock Market Today Live, December 29, 2026: Tech Stocks Drag the Market Lower（StockTitan）",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+   "title": "日経平均サマリー（30日）（OANDA証券）",
+   "url": "https://www.oanda.jp/lab-education/market_news/mn_1051278_202612301752/"
   },
   {
-   "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market（Toledo Blade / AP）",
-   "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+   "title": "日経平均6万1060円で越年、年間上げ幅は過去最大（ATPAGES）",
+   "url": "https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/"
   },
   {
-   "title": "株式市場の年末年始休み2026-2027（curythm）",
-   "url": "https://curythm.com/blog/nenmatsu-nenshi-kabushiki-shijo/"
+   "title": "Premarket, December 30, 2026: Fed minutes due with 10-year yield above 5%（PreMarket Daily）",
+   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+  },
+  {
+   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited（Investing.com）",
+   "url": "https://uk.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5054696"
   }
  ]
 }
