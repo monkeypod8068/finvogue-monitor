@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31 08:06",
- "edition": "朝版",
+ "updated": "2026-12-31 19:36",
+ "edition": "夕方版",
  "us_date": "2026-12-30",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "FOMC議事録が追加利上げ観測を強め、S&P500は−0.8%で3日続落。高配当株ETFも50日線を割り、段階1のまま注意のサインが5つに",
+ "headline": "東京は年末年始の休場。米国株先物は小安く、原油の急伸と金利上昇の中、信用指標が50日線を保てるかが今夜の分かれ目",
  "summary": [
-  "S&P500は−0.8%で3日続落、段階1のまま注意のサインが5つに",
-  "信用指標が50日線の上を保てるか",
+  "先物の水準のまま引ければ段階1のまま。急変の気配はまだない",
+  "原油高・金利上昇の中で、信用指標が50日線を保てるか",
   "信用指標の50日線まであと約0.2%、S&P500の200日線まで約1%"
  ],
- "analysis_html": "<p><b>昨夜の米国（確定値）</b>：S&amp;P500は−0.84%の7,331、ナスダック総合も−0.83%と3日続落しました。12月のFOMC議事録で、ほぼすべての参加者が追加利上げを見込んでいることが分かり、引けにかけて下げ幅を広げました。11業種すべてが下落。半導体ETFは−1.6%で、AI関連株の売りが続きました。米10年債利回りは5.06%で高止まり。VIXは16.82へ上昇しましたが、なお落ち着いた水準です。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」を維持。ストレスのサインに「高配当株ETFが50日線割れ」が加わり5つになりました。これで暴落型（段階3）の条件のうち「S&amp;P500の200日線割れか高配当株ETFの50日線割れ」はそろった状態ですが、信用指標と期間構造の条件はまだ遠い位置です。底打ちサインはこの局面で3つとも点灯済み、回復サインは5つ中4つが点灯したまま。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は信用指標（HYG/IEF）が50日線をあと約0.2%下回ると回復サインが1つ消え、60日安値まではあと約2%。期間構造は0.88で、0.90を超えると回復サインが消えます（あと約2%）。回復側はS&amp;P500の200日線回復まであと約1%、半導体ETFの50日線まであと約7%です。</p><h3>見ているポイント</h3><ul><li>信用指標の50日線（あと約0.2%）と60日安値（あと約2%）</li><li>期間構造の0.90（あと約2%）：超えると回復サインが1つ消える</li><li>S&amp;P500の200日線（あと約1%）</li><li>予定：12/31 米新規失業保険申請件数、1/1 米国休場、1/4 東証の大発会、1/5 米ISM製造業景気指数、1/8 米雇用統計・日本のSQ</li></ul>",
+ "analysis_html": "<p><b>東京（確定値）</b>：今日は年末年始の休場。年内最終の12/30大納会は日経平均が+0.5%の61,060円で続伸し、年間の上げ幅は過去最大でした。半導体製造装置株は売られましたが、海運・自動車が補いました。高配当株50指数のETFは+1.2%で60日高値を更新しています。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物・ナスダック100先物は約0.3%安。イラン情勢をめぐる報道で原油が約5%急伸し、米10年債利回りも5.1%台へ上昇と伝えられています。VIXは昨夜の終値（16.82）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準（約−0.3%）のまま引ければ段階1「注意(調整)」のまま。過去の連動どおりなら、S&amp;P500が約4%下げると段階2の条件がそろいます。一方、約1%の下げでも、信用指標の50日線回復・期間構造の平常化・VIXの200日線割れといった回復サインが消え、回復局面から外れる目安です。</p><p><b>今夜の材料</b>：日本時間22:30に新規失業保険申請件数（前回は18万件台の低水準）。強ければ利上げ観測と金利上昇で株の重荷、弱ければ金利低下で支えになりそうです。債券市場は短縮取引、元日は休場で、商いは薄くなりやすい日です。</p><h3>今夜のシナリオ</h3><ul><li><b>小動き〜小高い</b>：段階1のまま。S&amp;P500が200日線（約7,402）を上回って引けると、ストレスのサインが1つ消えます。</li><li><b>−1%前後の下げ</b>：段階は1のままですが、過去の連動どおりならVIXは18台半ばへ上がり、回復サインの多くが消える目安です。</li><li><b>−4%を超える急落</b>：過去の連動どおりなら段階2の条件がそろいます。今の気配からは遠い水準です。</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）の50日線",
@@ -25,15 +25,15 @@
    "dir": "good"
   },
   {
-   "label": "VIX期間構造（VIX/VIX3M）0.90",
-   "distance": "あと約2%",
-   "meaning": "超えると回復サイン「期間構造の平常化」が消える",
-   "dir": "bad"
-  },
-  {
    "label": "信用（HYG/IEF）の60日安値",
    "distance": "あと約2%",
    "meaning": "割れると暴落型（段階3）の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）1.0",
+   "distance": "あと約14%",
+   "meaning": "超えると段階2・3の条件の1つがそろう",
    "dir": "bad"
   },
   {
@@ -43,9 +43,9 @@
    "dir": "good"
   },
   {
-   "label": "VIX期間構造（VIX/VIX3M）1.0",
-   "distance": "あと約14%",
-   "meaning": "超えると段階2・3の条件の1つがそろう",
+   "label": "VIX 22",
+   "distance": "あと約31%",
+   "meaning": "超えると段階2の条件の1つがそろう",
    "dir": "bad"
   }
  ],
@@ -159,20 +159,24 @@
  ],
  "sources": [
   {
-   "title": "It's a Wrap: Hawkish Fed minutes add to stock market woes（investingLive）",
-   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+   "title": "今日の日本株ノート 2026年12月30日（日経ノート）",
+   "url": "https://nikkei-note.com/blog/20261230-nikkei/"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes（Yahoo Finance）",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+   "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261230/885077.html"
   },
   {
-   "title": "SPY falls 0.9% on day Fed minutes point to more hikes（Unusual Whales）",
-   "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+   "title": "Oil Jolt Weighs on Stocks and Bonds Into Year-End: Markets Wrap（swissinfo.ch / Bloomberg）",
+   "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
   },
   {
-   "title": "2027年1月 カレンダー（日本取引所グループ）",
-   "url": "https://www.jpx.co.jp/calendar/202701.html"
+   "title": "US Initial Jobless Claims December 31, 2026（Finance Calendar）",
+   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+  },
+  {
+   "title": "New Year's Eve Stock Market 2026: Hours and Holidays（Meyka）",
+   "url": "https://meyka.com/blog/new-years-eve-stock-market-2026/"
   }
  ]
 }

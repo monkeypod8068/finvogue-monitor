@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 08:06",
+ "updated": "2026-12-31 19:36",
  "us_date": "2026-12-30",
- "edition": "朝版",
+ "edition": "夕方版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -154,13 +154,7 @@
  },
  "vix_max60": 35.89,
  "changes": {
-  "on": [
-   {
-    "key": "schd_weak",
-    "label": "高配当株ETFが50日線割れ",
-    "group": "stress"
-   }
-  ],
+  "on": [],
   "off": []
  },
  "prev_stage": 1

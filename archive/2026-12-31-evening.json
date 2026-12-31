@@ -1,0 +1,182 @@
+{
+ "updated": "2026-12-31 19:36",
+ "edition": "夕方版",
+ "us_date": "2026-12-30",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "東京は年末年始の休場。米国株先物は小安く、原油の急伸と金利上昇の中、信用指標が50日線を保てるかが今夜の分かれ目",
+ "summary": [
+  "先物の水準のまま引ければ段階1のまま。急変の気配はまだない",
+  "原油高・金利上昇の中で、信用指標が50日線を保てるか",
+  "信用指標の50日線まであと約0.2%、S&P500の200日線まで約1%"
+ ],
+ "analysis_html": "<p><b>東京（確定値）</b>：今日は年末年始の休場。年内最終の12/30大納会は日経平均が+0.5%の61,060円で続伸し、年間の上げ幅は過去最大でした。半導体製造装置株は売られましたが、海運・自動車が補いました。高配当株50指数のETFは+1.2%で60日高値を更新しています。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物・ナスダック100先物は約0.3%安。イラン情勢をめぐる報道で原油が約5%急伸し、米10年債利回りも5.1%台へ上昇と伝えられています。VIXは昨夜の終値（16.82）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準（約−0.3%）のまま引ければ段階1「注意(調整)」のまま。過去の連動どおりなら、S&amp;P500が約4%下げると段階2の条件がそろいます。一方、約1%の下げでも、信用指標の50日線回復・期間構造の平常化・VIXの200日線割れといった回復サインが消え、回復局面から外れる目安です。</p><p><b>今夜の材料</b>：日本時間22:30に新規失業保険申請件数（前回は18万件台の低水準）。強ければ利上げ観測と金利上昇で株の重荷、弱ければ金利低下で支えになりそうです。債券市場は短縮取引、元日は休場で、商いは薄くなりやすい日です。</p><h3>今夜のシナリオ</h3><ul><li><b>小動き〜小高い</b>：段階1のまま。S&amp;P500が200日線（約7,402）を上回って引けると、ストレスのサインが1つ消えます。</li><li><b>−1%前後の下げ</b>：段階は1のままですが、過去の連動どおりならVIXは18台半ばへ上がり、回復サインの多くが消える目安です。</li><li><b>−4%を超える急落</b>：過去の連動どおりなら段階2の条件がそろいます。今の気配からは遠い水準です。</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）の50日線",
+   "distance": "あと約0.2%",
+   "meaning": "割れると回復サイン「信用の50日線回復」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,402）",
+   "distance": "あと約1%",
+   "meaning": "回復するとストレスのサインが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）の60日安値",
+   "distance": "あと約2%",
+   "meaning": "割れると暴落型（段階3）の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）1.0",
+   "distance": "あと約14%",
+   "meaning": "超えると段階2・3の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFの50日線",
+   "distance": "あと約7%",
+   "meaning": "回復すると回復サインが5つすべてそろう",
+   "dir": "good"
+  },
+  {
+   "label": "VIX 22",
+   "distance": "あと約31%",
+   "meaning": "超えると段階2の条件の1つがそろう",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false,
+     "done": true,
+     "since": "11/24"
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false,
+     "done": true,
+     "since": "12/1"
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "回復サイン",
+   "positive": true,
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": true
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "今日の日本株ノート 2026年12月30日（日経ノート）",
+   "url": "https://nikkei-note.com/blog/20261230-nikkei/"
+  },
+  {
+   "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261230/885077.html"
+  },
+  {
+   "title": "Oil Jolt Weighs on Stocks and Bonds Into Year-End: Markets Wrap（swissinfo.ch / Bloomberg）",
+   "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+  },
+  {
+   "title": "US Initial Jobless Claims December 31, 2026（Finance Calendar）",
+   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+  },
+  {
+   "title": "New Year's Eve Stock Market 2026: Hours and Holidays（Meyka）",
+   "url": "https://meyka.com/blog/new-years-eve-stock-market-2026/"
+  }
+ ]
+}
