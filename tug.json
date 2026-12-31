@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 19:36",
- "us_date": "2026-12-30",
- "edition": "夕方版",
+ "updated": "2027-01-01 08:06",
+ "us_date": "2026-12-31",
+ "edition": "朝版",
  "provisional": false,
  "stage": 1,
  "worse": [
@@ -12,16 +12,16 @@
     {
      "label": "S&P500か半導体ETFの60日安値割れ",
      "met": false,
-     "dist": -6.12,
+     "dist": -5.27,
      "alts": [
       {
        "name": "S&P500の60日安値",
-       "dist": -6.12,
+       "dist": -5.27,
        "met": false
       },
       {
        "name": "半導体ETFの60日安値",
-       "dist": -10.17,
+       "dist": -8.9,
        "met": false
       }
      ]
@@ -29,16 +29,16 @@
     {
      "label": "かつ VIX22以上か期間構造1.0以上",
      "met": false,
-     "dist": 13.67,
+     "dist": 11.93,
      "alts": [
       {
        "name": "VIX22",
-       "dist": 30.8,
+       "dist": 24.36,
        "met": false
       },
       {
        "name": "期間構造1.0",
-       "dist": 13.67,
+       "dist": 11.93,
        "met": false
       }
      ]
@@ -53,13 +53,13 @@
     {
      "label": "信用（HYG/IEF）の60日安値割れ",
      "met": false,
-     "dist": -1.96,
+     "dist": -2.32,
      "alts": []
     },
     {
      "label": "かつ 期間構造の逆転（1.0以上）",
      "met": false,
-     "dist": 13.67,
+     "dist": 11.93,
      "alts": []
     },
     {
@@ -69,12 +69,12 @@
      "alts": [
       {
        "name": "S&P500の200日線",
-       "dist": 0.96,
+       "dist": 1.92,
        "met": true
       },
       {
        "name": "高配当株ETFの50日線",
-       "dist": 0.36,
+       "dist": 0.91,
        "met": true
       }
      ]
@@ -118,7 +118,7 @@
    {
     "label": "半導体ETFの50日線回復",
     "met": false,
-    "dist": 7.4,
+    "dist": 8.39,
     "alts": []
    }
   ]
@@ -126,21 +126,21 @@
  "other_good": [
   {
    "label": "S&P500の200日線回復（ストレスが1つ消える）",
-   "dist": 0.96
+   "dist": 1.92
   },
   {
    "label": "半導体ETFの200日線回復（ストレスが1つ消える）",
-   "dist": 20.92
+   "dist": 22.67
   }
  ],
  "heat": [],
  "credit": {
   "low": 0.8238,
-  "now": 0.8403,
-  "ma50": 0.8391,
+  "now": 0.8433,
+  "ma50": 0.839,
   "pos": 1.0,
-  "to_low": -1.96,
-  "to_ma50": -0.15
+  "to_low": -2.32,
+  "to_ma50": -0.52
  },
  "bottom": {
   "on": 1,

@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-31 19:36",
- "edition": "夕方版",
- "us_date": "2026-12-30",
+ "updated": "2027-01-01 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-31",
  "stage": 1,
  "stage_label": "注意(調整)",
- "headline": "東京は年末年始の休場。米国株先物は小安く、原油の急伸と金利上昇の中、信用指標が50日線を保てるかが今夜の分かれ目",
+ "headline": "年内最終日の米国は原油急伸と10年債利回り5.2%台で続落。段階1を確定し、回復サインは4つを維持",
  "summary": [
-  "先物の水準のまま引ければ段階1のまま。急変の気配はまだない",
-  "原油高・金利上昇の中で、信用指標が50日線を保てるか",
-  "信用指標の50日線まであと約0.2%、S&P500の200日線まで約1%"
+  "米国株は続落、原油急伸と金利上昇で段階1のまま確定",
+  "信用指標が50日線を保てるか、期間構造が0.90未満を保てるか",
+  "信用指標の50日線まであと約0.5%、期間構造の0.90まで約0.8%"
  ],
- "analysis_html": "<p><b>東京（確定値）</b>：今日は年末年始の休場。年内最終の12/30大納会は日経平均が+0.5%の61,060円で続伸し、年間の上げ幅は過去最大でした。半導体製造装置株は売られましたが、海運・自動車が補いました。高配当株50指数のETFは+1.2%で60日高値を更新しています。</p><p><b>寄り付き前の気配（暫定値）</b>：S&amp;P500先物・ナスダック100先物は約0.3%安。イラン情勢をめぐる報道で原油が約5%急伸し、米10年債利回りも5.1%台へ上昇と伝えられています。VIXは昨夜の終値（16.82）で見ています。</p><p><b>今夜の仮判定</b>：先物の水準（約−0.3%）のまま引ければ段階1「注意(調整)」のまま。過去の連動どおりなら、S&amp;P500が約4%下げると段階2の条件がそろいます。一方、約1%の下げでも、信用指標の50日線回復・期間構造の平常化・VIXの200日線割れといった回復サインが消え、回復局面から外れる目安です。</p><p><b>今夜の材料</b>：日本時間22:30に新規失業保険申請件数（前回は18万件台の低水準）。強ければ利上げ観測と金利上昇で株の重荷、弱ければ金利低下で支えになりそうです。債券市場は短縮取引、元日は休場で、商いは薄くなりやすい日です。</p><h3>今夜のシナリオ</h3><ul><li><b>小動き〜小高い</b>：段階1のまま。S&amp;P500が200日線（約7,402）を上回って引けると、ストレスのサインが1つ消えます。</li><li><b>−1%前後の下げ</b>：段階は1のままですが、過去の連動どおりならVIXは18台半ばへ上がり、回復サインの多くが消える目安です。</li><li><b>−4%を超える急落</b>：過去の連動どおりなら段階2の条件がそろいます。今の気配からは遠い水準です。</li></ul>",
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：年内最終日のS&amp;P500は−0.9%の7,265.61で、続落で2026年を終えました。イラン情勢をめぐる報道でWTI原油が+5.6%と急伸し、米10年債利回りは前日比+14bpの5.20%へ上昇。年末の終値が5%を超えるのは2001年以来と報じられています。利上げ観測も重荷で、半導体ETFは−1.4%、VIXは17.69（+5%）に上がりました。信用指標（HYG/IEF）は株と国債がともに下げたため、ほぼ横ばいです。前夜の先物の水準（約−0.3%）より下げは大きくなりましたが、段階は先読みどおり1のままでした。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」を確定。点灯・消灯したシグナルはありません。回復サインは5つ中4つ点灯で回復局面を保ち、底打ちサインはこの局面で3つとも点灯済みです。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は、信用指標の50日線（あと約0.5%）と、期間構造の0.90（あと約0.8%）が近く、割れると回復サインが消えます。段階3の条件となる信用指標の60日安値までは約2.3%。回復側はS&amp;P500の200日線（あと約1.9%）が最も近い分岐点です。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）の50日線：あと約0.5%</li><li>VIX期間構造の0.90：あと約0.8%、VIXの200日線：あと約4.5%</li><li>S&amp;P500の200日線：あと約1.9%</li><li>予定：1/1は米国・日本とも休場。東京は1/4（月）が大発会</li></ul>",
  "checkpoints": [
   {
    "label": "信用（HYG/IEF）の50日線",
-   "distance": "あと約0.2%",
+   "distance": "あと約0.5%",
    "meaning": "割れると回復サイン「信用の50日線回復」が消える",
    "dir": "bad"
   },
   {
-   "label": "S&P500の200日線（約7,402）",
-   "distance": "あと約1%",
+   "label": "VIX期間構造（VIX/VIX3M）0.90",
+   "distance": "あと約0.8%",
+   "meaning": "超えると回復サイン「期間構造の平常化」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,405）",
+   "distance": "あと約1.9%",
    "meaning": "回復するとストレスのサインが1つ消える",
    "dir": "good"
   },
   {
    "label": "信用（HYG/IEF）の60日安値",
-   "distance": "あと約2%",
+   "distance": "あと約2.3%",
    "meaning": "割れると暴落型（段階3）の条件の1つがそろう",
    "dir": "bad"
   },
   {
-   "label": "VIX期間構造（VIX/VIX3M）1.0",
-   "distance": "あと約14%",
-   "meaning": "超えると段階2・3の条件の1つがそろう",
-   "dir": "bad"
-  },
-  {
    "label": "半導体ETFの50日線",
-   "distance": "あと約7%",
+   "distance": "あと約8%",
    "meaning": "回復すると回復サインが5つすべてそろう",
    "dir": "good"
   },
   {
-   "label": "VIX 22",
-   "distance": "あと約31%",
-   "meaning": "超えると段階2の条件の1つがそろう",
+   "label": "VIX期間構造（VIX/VIX3M）1.0",
+   "distance": "あと約12%",
+   "meaning": "超えると段階2・3の条件の1つがそろう",
    "dir": "bad"
   }
  ],
@@ -93,7 +93,6 @@
   },
   {
    "name": "底打ちサイン",
-   "positive": true,
    "signals": [
     {
      "label": "VVIXがVIXより先にピークアウト",
@@ -111,11 +110,11 @@
      "label": "VIXが30超えのあと30を下回る",
      "on": true
     }
-   ]
+   ],
+   "positive": true
   },
   {
    "name": "回復サイン",
-   "positive": true,
    "signals": [
     {
      "label": "期間構造が平常化（0.90未満）",
@@ -137,7 +136,8 @@
      "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
      "on": true
     }
-   ]
+   ],
+   "positive": true
   },
   {
    "name": "天底シグナル",
@@ -159,24 +159,16 @@
  ],
  "sources": [
   {
-   "title": "今日の日本株ノート 2026年12月30日（日経ノート）",
-   "url": "https://nikkei-note.com/blog/20261230-nikkei/"
+   "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone（TipRanks）",
+   "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
   },
   {
-   "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ（財経新聞）",
-   "url": "https://www.zaikei.co.jp/article/20261230/885077.html"
+   "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions（The Tribune）",
+   "url": "https://www.tribuneindia.com/news/business/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions"
   },
   {
-   "title": "Oil Jolt Weighs on Stocks and Bonds Into Year-End: Markets Wrap（swissinfo.ch / Bloomberg）",
-   "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
-  },
-  {
-   "title": "US Initial Jobless Claims December 31, 2026（Finance Calendar）",
-   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
-  },
-  {
-   "title": "New Year's Eve Stock Market 2026: Hours and Holidays（Meyka）",
-   "url": "https://meyka.com/blog/new-years-eve-stock-market-2026/"
+   "title": "大納会2026は何時まで取引できる?大発会2027の日程（BYDFi）",
+   "url": "https://www.bydfi.com/ja-JP/market-intelligence/news/japan-stock-market-final-session-2026-first-session-2027-tokyo-exchange-2913"
   }
  ]
 }

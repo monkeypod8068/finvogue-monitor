@@ -1,0 +1,174 @@
+{
+ "updated": "2027-01-01 08:07",
+ "edition": "朝版",
+ "us_date": "2026-12-31",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "年内最終日の米国は原油急伸と10年債利回り5.2%台で続落。段階1を確定し、回復サインは4つを維持",
+ "summary": [
+  "米国株は続落、原油急伸と金利上昇で段階1のまま確定",
+  "信用指標が50日線を保てるか、期間構造が0.90未満を保てるか",
+  "信用指標の50日線まであと約0.5%、期間構造の0.90まで約0.8%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国（確定値）</b>：年内最終日のS&amp;P500は−0.9%の7,265.61で、続落で2026年を終えました。イラン情勢をめぐる報道でWTI原油が+5.6%と急伸し、米10年債利回りは前日比+14bpの5.20%へ上昇。年末の終値が5%を超えるのは2001年以来と報じられています。利上げ観測も重荷で、半導体ETFは−1.4%、VIXは17.69（+5%）に上がりました。信用指標（HYG/IEF）は株と国債がともに下げたため、ほぼ横ばいです。前夜の先物の水準（約−0.3%）より下げは大きくなりましたが、段階は先読みどおり1のままでした。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」を確定。点灯・消灯したシグナルはありません。回復サインは5つ中4つ点灯で回復局面を保ち、底打ちサインはこの局面で3つとも点灯済みです。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は、信用指標の50日線（あと約0.5%）と、期間構造の0.90（あと約0.8%）が近く、割れると回復サインが消えます。段階3の条件となる信用指標の60日安値までは約2.3%。回復側はS&amp;P500の200日線（あと約1.9%）が最も近い分岐点です。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）の50日線：あと約0.5%</li><li>VIX期間構造の0.90：あと約0.8%、VIXの200日線：あと約4.5%</li><li>S&amp;P500の200日線：あと約1.9%</li><li>予定：1/1は米国・日本とも休場。東京は1/4（月）が大発会</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）の50日線",
+   "distance": "あと約0.5%",
+   "meaning": "割れると回復サイン「信用の50日線回復」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）0.90",
+   "distance": "あと約0.8%",
+   "meaning": "超えると回復サイン「期間構造の平常化」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,405）",
+   "distance": "あと約1.9%",
+   "meaning": "回復するとストレスのサインが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）の60日安値",
+   "distance": "あと約2.3%",
+   "meaning": "割れると暴落型（段階3）の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFの50日線",
+   "distance": "あと約8%",
+   "meaning": "回復すると回復サインが5つすべてそろう",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）1.0",
+   "distance": "あと約12%",
+   "meaning": "超えると段階2・3の条件の1つがそろう",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false,
+     "done": true,
+     "since": "11/24"
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false,
+     "done": true,
+     "since": "12/1"
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ],
+   "positive": true
+  },
+  {
+   "name": "回復サイン",
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": true
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ],
+   "positive": true
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone（TipRanks）",
+   "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+  },
+  {
+   "title": "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions（The Tribune）",
+   "url": "https://www.tribuneindia.com/news/business/us-stocks-fall-on-final-trading-day-of-2026-as-oil-prices-surge-amid-iran-tensions"
+  },
+  {
+   "title": "大納会2026は何時まで取引できる?大発会2027の日程（BYDFi）",
+   "url": "https://www.bydfi.com/ja-JP/market-intelligence/news/japan-stock-market-final-session-2026-first-session-2027-tokyo-exchange-2913"
+  }
+ ]
+}
