@@ -1,0 +1,178 @@
+{
+ "updated": "2027-01-02 08:06",
+ "edition": "朝版",
+ "us_date": "2026-12-31",
+ "stage": 1,
+ "stage_label": "注意(調整)",
+ "headline": "米国は元日休場で、12/31の確定値のまま段階1を維持。原油急伸と10年債5.2%台で2026年は4日続落で終えた",
+ "summary": [
+  "元日の米国は休場、12/31の確定値で段階1を維持",
+  "信用指標が50日線を、期間構造が0.90未満を保てるか",
+  "信用指標の50日線まであと約0.5%、期間構造の0.90まで約0.8%"
+ ],
+ "analysis_html": "<p><b>昨夜の米国</b>：1/1は元日で米国市場は休場のため、判定は12/31の確定値のままです。年内最終日のS&amp;P500は−0.9%の7,265.61で4日続落となり、2026年は年間で約+6%にとどまりました。イラン情勢をめぐる報道でWTI原油が約+6%と急伸し、米10年債利回りは約+14bpの5.20%へ上昇。AI投資の採算への不安も重なり、半導体ETFは−1.4%、VIXは17.69に上がりました。信用指標（HYG/IEF）は株と国債がともに下げたため、ほぼ横ばいです。</p><p><b>判定とシグナル</b>：段階1「注意(調整)」。前日（12/30）の確定値から、点灯・消灯したシグナルはありません。回復サインは5つ中4つ点灯で回復局面を保ち、底打ちサインはこの局面で3つとも点灯済みです。最も格付けの低い社債の利回り差は高止まりが続いています。</p><p><b>次の分岐点</b>：悪化側は、信用指標の50日線（あと約0.5%）と期間構造の0.90（あと約0.8%）が近く、割れると回復サインが消えます。段階3の条件となる信用指標の60日安値までは約2.3%。回復側はS&amp;P500の200日線（あと約1.9%）が最も近い分岐点です。</p><h3>見ているポイント</h3><ul><li>信用（HYG/IEF）の50日線：あと約0.5%</li><li>VIX期間構造の0.90：あと約0.8%、VIXの200日線：あと約4.5%</li><li>S&amp;P500の200日線：あと約1.9%</li><li>予定：1/4（月）東京の大発会。米国は1/5（火）ISM製造業・JOLTS、1/7（木）ISM非製造業、1/8（金）12月の雇用統計、1/13（水）12月のCPI</li></ul>",
+ "checkpoints": [
+  {
+   "label": "信用（HYG/IEF）の50日線",
+   "distance": "あと約0.5%",
+   "meaning": "割れると回復サイン「信用の50日線回復」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）0.90",
+   "distance": "あと約0.8%",
+   "meaning": "超えると回復サイン「期間構造の平常化」が消える",
+   "dir": "bad"
+  },
+  {
+   "label": "S&P500の200日線（約7,405）",
+   "distance": "あと約1.9%",
+   "meaning": "回復するとストレスのサインが1つ消える",
+   "dir": "good"
+  },
+  {
+   "label": "信用（HYG/IEF）の60日安値",
+   "distance": "あと約2.3%",
+   "meaning": "割れると暴落型（段階3）の条件の1つがそろう",
+   "dir": "bad"
+  },
+  {
+   "label": "半導体ETFの50日線",
+   "distance": "あと約8%",
+   "meaning": "回復すると回復サインが5つすべてそろう",
+   "dir": "good"
+  },
+  {
+   "label": "VIX期間構造（VIX/VIX3M）1.0",
+   "distance": "あと約12%",
+   "meaning": "超えると段階2・3の条件の1つがそろう",
+   "dir": "bad"
+  }
+ ],
+ "signal_groups": [
+  {
+   "name": "ストレス",
+   "signals": [
+    {
+     "label": "半導体ETFが200日線割れ",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが高値から10%超下落",
+     "on": true
+    },
+    {
+     "label": "S&P500が200日線割れ",
+     "on": true
+    },
+    {
+     "label": "S&P500が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "VIXが22以上",
+     "on": false
+    },
+    {
+     "label": "VIX期間構造の逆転",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が60日安値割れ",
+     "on": false
+    },
+    {
+     "label": "高配当株ETFが50日線割れ",
+     "on": true
+    },
+    {
+     "label": "日経平均が200日線割れ",
+     "on": true
+    }
+   ]
+  },
+  {
+   "name": "底打ちサイン",
+   "signals": [
+    {
+     "label": "VVIXがVIXより先にピークアウト",
+     "on": false,
+     "done": true,
+     "since": "11/24"
+    },
+    {
+     "label": "期間構造の逆転が解消",
+     "on": false,
+     "done": true,
+     "since": "12/1"
+    },
+    {
+     "label": "VIXが30超えのあと30を下回る",
+     "on": true
+    }
+   ],
+   "positive": true
+  },
+  {
+   "name": "回復サイン",
+   "signals": [
+    {
+     "label": "期間構造が平常化（0.90未満）",
+     "on": true
+    },
+    {
+     "label": "VIXが200日線を下回る",
+     "on": true
+    },
+    {
+     "label": "半導体ETFが50日線を回復",
+     "on": false
+    },
+    {
+     "label": "信用（HYG/IEF）が50日線を回復",
+     "on": true
+    },
+    {
+     "label": "高ベータ株が低ボラ株に対して売られすぎから反転",
+     "on": true
+    }
+   ],
+   "positive": true
+  },
+  {
+   "name": "天底シグナル",
+   "signals": [
+    {
+     "label": "東証プライムの売買代金が時価総額の1%以上",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが20以下（陰の極）",
+     "on": false
+    },
+    {
+     "label": "Fear & Greedが70以上（陽の極）",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wall Street Ends 2026 With a Fourth Straight Loss as the S&P 500 Finishes 7% Below Its October Record（The Private Banker）",
+   "url": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
+  },
+  {
+   "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note（Invezz）",
+   "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+  },
+  {
+   "title": "U.S. Economic Calendar（Earnings Whispers）",
+   "url": "https://www.earningswhispers.com/economic-calendar/20270104"
+  },
+  {
+   "title": "大納会は商社や海運、自動車など出遅れ銘柄が買われる（財経新聞）",
+   "url": "https://www.zaikei.co.jp/article/20261230/885083.html"
+  }
+ ]
+}
